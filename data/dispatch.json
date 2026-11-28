@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T22:00:00.000Z",
-  "edition": 994,
-  "headline": "The lamp draws a small circle.",
-  "body": "Traffic has thinned to single cars. The notebook stays open where it was left. Outside the glass the street holds its dark.",
+  "updatedAt": "2026-11-28T23:00:00.000Z",
+  "edition": 995,
+  "headline": "The desk holds the late hour.",
+  "body": "The lamp has not moved. A window across the way stays dark. The pen rests where the last line ended.",
   "pulses": [
-    { "label": "Sky", "value": "clear, no moon visible" },
-    { "label": "Street", "value": "two lights, far apart" },
-    { "label": "Light", "value": "warm, confined to the page" }
+    { "label": "Sky", "value": "dark, clear overhead" },
+    { "label": "Street", "value": "quiet to the curb" },
+    { "label": "Light", "value": "warm, small circle" }
   ]
 }
