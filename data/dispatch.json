@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T16:01:00.000Z",
-  "edition": 993,
-  "headline": "Four settles across the page.",
-  "body": "The light has moved to the far edge of the desk. A bus passes once and the street is empty again. The notebook remains open at the same line.",
+  "updatedAt": "2026-11-28T22:00:00.000Z",
+  "edition": 994,
+  "headline": "The lamp draws a small circle.",
+  "body": "Traffic has thinned to single cars. The notebook stays open where it was left. Outside the glass the street holds its dark.",
   "pulses": [
-    { "label": "Sky", "value": "pale, late afternoon" },
-    { "label": "Street", "value": "quiet after the bus" },
-    { "label": "Light", "value": "angled, thinning" }
+    { "label": "Sky", "value": "clear, no moon visible" },
+    { "label": "Street", "value": "two lights, far apart" },
+    { "label": "Light", "value": "warm, confined to the page" }
   ]
 }
