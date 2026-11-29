@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T12:01:00.000Z",
-  "edition": 1005,
-  "headline": "Noon rests on the sill.",
-  "body": "The cup has cooled to the rim. A bicycle leans at the rail and does not move. The last sentence keeps its place on the page.",
+  "updatedAt": "2026-11-29T13:01:00.000Z",
+  "edition": 1006,
+  "headline": "The hour leans past noon.",
+  "body": "A thin shadow crosses the notebook. The window holds a single plane high and slow. Somewhere a door closes without echo.",
   "pulses": [
-    { "label": "Sky", "value": "bright, high thin cloud" },
-    { "label": "Street", "value": "still, one distant step" },
-    { "label": "Light", "value": "hard across the desk" }
+    { "label": "Sky", "value": "pale, almost white" },
+    { "label": "Mood", "value": "held, unhurried" },
+    { "label": "Light", "value": "soft on the left edge" }
   ]
 }
