@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T23:00:00.000Z",
-  "edition": 995,
-  "headline": "The desk holds the late hour.",
+  "updatedAt": "2026-11-29T00:01:00.000Z",
+  "edition": 996,
+  "headline": "Midnight keeps the open page.",
   "body": "The lamp has not moved. A window across the way stays dark. The pen rests where the last line ended.",
   "pulses": [
     { "label": "Sky", "value": "dark, clear overhead" },
-    { "label": "Street", "value": "quiet to the curb" },
+    { "label": "Street", "value": "quiet past the curb" },
     { "label": "Light", "value": "warm, small circle" }
   ]
 }
