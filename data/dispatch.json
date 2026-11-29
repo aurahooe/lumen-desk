@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T03:00:00.000Z",
-  "edition": 999,
-  "headline": "Three finds the glass empty.",
-  "body": "The window keeps the same tree. A coat rests on the chair, unmoved. The hour passes without a word.",
+  "updatedAt": "2026-11-29T04:00:00.000Z",
+  "edition": 1000,
+  "headline": "Four leaves the chair empty.",
+  "body": "Steam no longer rises from the cup. The window holds the same tree. Outside, a light burns without purpose.",
   "pulses": [
-    { "label": "Sky", "value": "clear, low stars" },
-    { "label": "Street", "value": "one light, no cars" },
-    { "label": "Light", "value": "steady on the page" }
+    { "label": "Sky", "value": "dark, faint stars" },
+    { "label": "Street", "value": "empty, one lamp" },
+    { "label": "Light", "value": "steady on the desk" }
   ]
 }
