@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T07:00:00.000Z",
-  "edition": 1002,
-  "headline": "Seven lifts the room slightly.",
-  "body": "The lamp has cooled. A car passes and does not return. The page holds the same sentence from last night.",
+  "updatedAt": "2026-11-29T08:00:44.000Z",
+  "edition": 1003,
+  "headline": "Eight holds the window open.",
+  "body": "The radiator ticks once and falls silent. A bicycle rests against the curb, chain still. The sentence from last night has dried into the page.",
   "pulses": [
-    { "label": "Sky", "value": "thin blue, no cloud" },
-    { "label": "Street", "value": "still, one early van" },
-    { "label": "Light", "value": "pale on the sill" }
+    { "label": "Sky", "value": "clear, low pale sun" },
+    { "label": "Street", "value": "empty, frost on the bins" },
+    { "label": "Light", "value": "hard across the desk" }
   ]
 }
