@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T14:01:00.000Z",
-  "edition": 1007,
-  "headline": "Light settles on the empty chair.",
-  "body": "The radiator ticks once and stops. A cup cools beside the open page. Outside, a bicycle leans against the curb.",
+  "updatedAt": "2026-11-29T16:01:53.000Z",
+  "edition": 1008,
+  "headline": "A bus passes and is gone.",
+  "body": "The window glass holds a faint reflection. Coffee has cooled in the mug. A single leaf rests on the sill.",
   "pulses": [
-    { "label": "Sky", "value": "high and clear" },
-    { "label": "Mood", "value": "quiet, slightly distant" },
-    { "label": "Light", "value": "slanting across the desk" }
+    { "label": "Sky", "value": "high and pale" },
+    { "label": "Mood", "value": "quiet, inward" },
+    { "label": "Street", "value": "still, after the bus" }
   ]
 }
