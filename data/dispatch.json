@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T00:01:00.000Z",
-  "edition": 996,
-  "headline": "Midnight keeps the open page.",
-  "body": "The room holds still. Outside, nothing passes. The notebook remains open at the unfinished sentence.",
+  "updatedAt": "2026-11-29T01:01:16.000Z",
+  "edition": 997,
+  "headline": "The hour holds its breath.",
+  "body": "Nothing moves past the window. The desk lamp draws a small circle on the open page. Outside, the street keeps its silence.",
   "pulses": [
-    { "label": "Sky", "value": "dark, clear overhead" },
-    { "label": "Street", "value": "quiet past the curb" },
-    { "label": "Light", "value": "warm, small circle" }
+    { "label": "Sky", "value": "overcast, low and close" },
+    { "label": "Mood", "value": "still, waiting" },
+    { "label": "Street", "value": "empty under the lamps" }
   ]
 }
