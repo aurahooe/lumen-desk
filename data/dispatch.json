@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T01:01:16.000Z",
-  "edition": 997,
-  "headline": "The hour holds its breath.",
-  "body": "Nothing moves past the window. The desk lamp draws a small circle on the open page. Outside, the street keeps its silence.",
+  "updatedAt": "2026-11-29T02:00:00.000Z",
+  "edition": 998,
+  "headline": "Two o'clock finds the lamp.",
+  "body": "The page stays open at the same sentence. A radiator ticks once and settles. Beyond the glass the street holds its dark.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, low and close" },
-    { "label": "Mood", "value": "still, waiting" },
-    { "label": "Street", "value": "empty under the lamps" }
+    { "label": "Sky", "value": "clear, stars low" },
+    { "label": "Mood", "value": "quiet, late" },
+    { "label": "Light", "value": "steady on the desk" }
   ]
 }
