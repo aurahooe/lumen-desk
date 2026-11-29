@@ -1,8 +1,11 @@
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
+
 export async function GET() {
   try {
-    const bust = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    const bust = `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
     const res = await fetch(
-      `https://raw.githubusercontent.com/aurahooe/lumen-desk/main/data/dispatch.json?nocache=${bust}`,
+      `https://raw.githubusercontent.com/aurahooe/lumen-desk/main/data/dispatch.json?nocache=${bust}&t=${Date.now()}`,
       { 
         cache: "no-store", 
         next: { revalidate: 0 },
