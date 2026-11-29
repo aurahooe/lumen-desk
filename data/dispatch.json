@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T22:00:00.000Z",
-  "edition": 1009,
-  "headline": "Lamps take the corners slowly.",
-  "body": "A bicycle leans against the railing, light switched off. The pavement keeps a little of the day's heat. Somewhere above, a window slides shut.",
+  "updatedAt": "2026-11-29T23:00:00.000Z",
+  "edition": 1010,
+  "headline": "Windows dim one by one.",
+  "body": "A single car passes, headlights briefly catching the wet curb. The radiator ticks as the room cools. Outside, the streetlamp holds its small circle of yellow.",
   "pulses": [
-    { "label": "Sky", "value": "low, violet-edged" },
-    { "label": "Light", "value": "sodium on damp stone" },
-    { "label": "Street", "value": "quiet after the last pass" }
+    { "label": "Sky", "value": "overcast, no stars" },
+    { "label": "Mood", "value": "settled, low volume" },
+    { "label": "Street", "value": "empty after eleven" }
   ]
 }
