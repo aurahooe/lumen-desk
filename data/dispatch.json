@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T04:00:00.000Z",
-  "edition": 1000,
-  "headline": "Four leaves the chair empty.",
-  "body": "Steam no longer rises from the cup. The window holds the same tree. Outside, a light burns without purpose.",
+  "updatedAt": "2026-11-29T06:00:00.000Z",
+  "edition": 1001,
+  "headline": "Six finds the glass cold.",
+  "body": "The chair remains empty. A thin line of light crosses the sill. Outside, the lamp still burns without purpose.",
   "pulses": [
-    { "label": "Sky", "value": "dark, faint stars" },
-    { "label": "Street", "value": "empty, one lamp" },
-    { "label": "Light", "value": "steady on the desk" }
+    { "label": "Sky", "value": "pale, no stars" },
+    { "label": "Street", "value": "quiet, distant engine" },
+    { "label": "Light", "value": "low on the desk" }
   ]
 }
