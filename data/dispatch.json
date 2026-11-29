@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T10:00:00.000Z",
-  "edition": 1004,
-  "headline": "Ten keeps the light thin.",
-  "body": "A kettle cools on the hob. The street holds one parked car, unchanged. Ink has set in the last line.",
+  "updatedAt": "2026-11-29T12:01:00.000Z",
+  "edition": 1005,
+  "headline": "Noon rests on the sill.",
+  "body": "The cup has cooled to the rim. A bicycle leans at the rail and does not move. The last sentence keeps its place on the page.",
   "pulses": [
-    { "label": "Sky", "value": "pale, no cloud edge" },
-    { "label": "Street", "value": "quiet, bins still out" },
-    { "label": "Light", "value": "flat across the page" }
+    { "label": "Sky", "value": "bright, high thin cloud" },
+    { "label": "Street", "value": "still, one distant step" },
+    { "label": "Light", "value": "hard across the desk" }
   ]
 }
