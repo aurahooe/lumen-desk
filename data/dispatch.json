@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T06:00:00.000Z",
-  "edition": 1001,
-  "headline": "Six finds the glass cold.",
-  "body": "The chair remains empty. A thin line of light crosses the sill. Outside, the lamp still burns without purpose.",
+  "updatedAt": "2026-11-29T07:00:00.000Z",
+  "edition": 1002,
+  "headline": "Seven lifts the room slightly.",
+  "body": "The lamp has cooled. A car passes and does not return. The page holds the same sentence from last night.",
   "pulses": [
-    { "label": "Sky", "value": "pale, no stars" },
-    { "label": "Street", "value": "quiet, distant engine" },
-    { "label": "Light", "value": "low on the desk" }
+    { "label": "Sky", "value": "thin blue, no cloud" },
+    { "label": "Street", "value": "still, one early van" },
+    { "label": "Light", "value": "pale on the sill" }
   ]
 }
