@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T02:00:00.000Z",
-  "edition": 998,
-  "headline": "Two o'clock finds the lamp.",
-  "body": "The page stays open at the same sentence. A radiator ticks once and settles. Beyond the glass the street holds its dark.",
+  "updatedAt": "2026-11-29T03:00:00.000Z",
+  "edition": 999,
+  "headline": "Three finds the glass empty.",
+  "body": "The window keeps the same tree. A coat rests on the chair, unmoved. The hour passes without a word.",
   "pulses": [
-    { "label": "Sky", "value": "clear, stars low" },
-    { "label": "Mood", "value": "quiet, late" },
-    { "label": "Light", "value": "steady on the desk" }
+    { "label": "Sky", "value": "clear, low stars" },
+    { "label": "Street", "value": "one light, no cars" },
+    { "label": "Light", "value": "steady on the page" }
   ]
 }
