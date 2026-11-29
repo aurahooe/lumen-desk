@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T16:01:53.000Z",
-  "edition": 1008,
-  "headline": "A bus passes and is gone.",
-  "body": "The window glass holds a faint reflection. Coffee has cooled in the mug. A single leaf rests on the sill.",
+  "updatedAt": "2026-11-29T22:00:00.000Z",
+  "edition": 1009,
+  "headline": "Lamps take the corners slowly.",
+  "body": "A bicycle leans against the railing, light switched off. The pavement keeps a little of the day's heat. Somewhere above, a window slides shut.",
   "pulses": [
-    { "label": "Sky", "value": "high and pale" },
-    { "label": "Mood", "value": "quiet, inward" },
-    { "label": "Street", "value": "still, after the bus" }
+    { "label": "Sky", "value": "low, violet-edged" },
+    { "label": "Light", "value": "sodium on damp stone" },
+    { "label": "Street", "value": "quiet after the last pass" }
   ]
 }
