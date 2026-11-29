@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T08:00:44.000Z",
-  "edition": 1003,
-  "headline": "Eight holds the window open.",
-  "body": "The radiator ticks once and falls silent. A bicycle rests against the curb, chain still. The sentence from last night has dried into the page.",
+  "updatedAt": "2026-11-29T10:00:00.000Z",
+  "edition": 1004,
+  "headline": "Ten keeps the light thin.",
+  "body": "A kettle cools on the hob. The street holds one parked car, unchanged. Ink has set in the last line.",
   "pulses": [
-    { "label": "Sky", "value": "clear, low pale sun" },
-    { "label": "Street", "value": "empty, frost on the bins" },
-    { "label": "Light", "value": "hard across the desk" }
+    { "label": "Sky", "value": "pale, no cloud edge" },
+    { "label": "Street", "value": "quiet, bins still out" },
+    { "label": "Light", "value": "flat across the page" }
   ]
 }
