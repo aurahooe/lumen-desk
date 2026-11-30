@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T00:01:00.000Z",
-  "edition": 1011,
-  "headline": "The hour slips by unmarked.",
-  "body": "A page is turned somewhere down the hall. The radiator has gone quiet. Outside, the street holds its breath between lights.",
+  "updatedAt": "2026-11-30T01:01:43.000Z",
+  "edition": 1012,
+  "headline": "The corridor keeps its own hour.",
+  "body": "Steam rises from the cup left cooling. Somewhere a floorboard answers a footstep that never comes. The window shows only the reflection of the lamp.",
   "pulses": [
-    { "label": "Sky", "value": "thin cloud, no moon" },
-    { "label": "Mood", "value": "low, listening" },
-    { "label": "Watch", "value": "one window still lit" }
+    { "label": "Sky", "value": "clear, faint stars" },
+    { "label": "Mood", "value": "held, attentive" },
+    { "label": "Light", "value": "warm pool on paper" }
   ]
 }
