@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T14:06:22.000Z",
-  "edition": 1022,
-  "headline": "The lamp holds against the day.",
-  "body": "Light from the window reaches the edge of the desk. The paper remains unmarked since morning. A car passes and the sound fades.",
+  "updatedAt": "2026-11-30T15:16:00.000Z",
+  "edition": 1023,
+  "headline": "The window takes the afternoon.",
+  "body": "Light falls across the desk and stops at the edge of the page. Outside, a few leaves move without wind. The lamp stays off.",
   "pulses": [
-    { "label": "Sky", "value": "clear, thin clouds" },
-    { "label": "Street", "value": "dry, occasional steps" },
-    { "label": "Light", "value": "angled across the page" }
+    { "label": "Sky", "value": "high, pale blue" },
+    { "label": "Street", "value": "quiet, long shadows" },
+    { "label": "Light", "value": "cool, from the west" }
   ]
 }
