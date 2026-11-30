@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T03:00:00.000Z",
-  "edition": 1014,
-  "headline": "The desk light has not moved.",
-  "body": "Steam rises from the cup left half-finished. The window shows only the reflection of the lamp. Below, the street remains empty.",
+  "updatedAt": "2026-11-30T05:00:00.000Z",
+  "edition": 1015,
+  "headline": "Morning arrives without announcement.",
+  "body": "The lamp still burns, though the sky has lightened. A radiator ticks once and settles. On the page, the last line remains unfinished.",
   "pulses": [
-    { "label": "Sky", "value": "clear above the rooftops" },
-    { "label": "Street", "value": "dry, no footsteps" },
-    { "label": "Light", "value": "fixed on the page" }
+    { "label": "Sky", "value": "pale, no clouds" },
+    { "label": "Street", "value": "wet from earlier rain" },
+    { "label": "Light", "value": "warm against the glass" }
   ]
 }
