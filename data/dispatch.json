@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T07:01:00.000Z",
-  "edition": 1017,
-  "headline": "Seven and the glass is clear.",
-  "body": "The lamp has gone out. A thin line of light sits on the sill. Somewhere a door closes on the landing.",
+  "updatedAt": "2026-11-30T08:01:53Z",
+  "edition": 1018,
+  "headline": "The hour turns without fanfare.",
+  "body": "A bus passes on the road below, then nothing. The glass of the window holds a faint reflection of the lamp. Someone is boiling water in the next room.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, no cloud" },
-    { "label": "Street", "value": "quiet, half dry" },
-    { "label": "Light", "value": "soft across the page" }
+    { "label": "Sky", "value": "flat grey, brightening" },
+    { "label": "Street", "value": "one bus, then quiet" },
+    { "label": "Light", "value": "soft, from the east" }
   ]
 }
