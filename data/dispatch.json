@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T22:01:58.000Z",
-  "edition": 1025,
-  "headline": "The lamp stays dark a little longer.",
-  "body": "Streetlights have claimed the pavement outside. A single car passes, its sound brief and gone. Papers on the desk remain where the afternoon left them.",
+  "updatedAt": "2026-11-30T23:01:00.000Z",
+  "edition": 1026,
+  "headline": "Night settles on the empty street.",
+  "body": "The last of the traffic has thinned to nothing. A radiator ticks once, then falls quiet. Outside, the pavement holds the reflection of a distant lamp.",
   "pulses": [
-    { "label": "Sky", "value": "clear, first stars" },
-    { "label": "Street", "value": "empty, wet gleam" },
-    { "label": "Light", "value": "streetlamp, low yellow" }
+    { "label": "Sky", "value": "dark, high stars" },
+    { "label": "Street", "value": "still, faint sheen" },
+    { "label": "Light", "value": "lamp circle on desk" }
   ]
 }
