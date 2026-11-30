@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T11:00:00.000Z",
-  "edition": 1020,
-  "headline": "The lamp keeps its place.",
-  "body": "A page lies open, unmarked. Outside the street is empty to the next block. The hour turns without noise.",
+  "updatedAt": "2026-11-30T13:00:00.000Z",
+  "edition": 1021,
+  "headline": "The hour settles on the page.",
+  "body": "A thin shadow crosses the desk from the window frame. The lamp remains steady. Outside, the street holds its quiet.",
   "pulses": [
-    { "label": "Sky", "value": "clear, pale" },
-    { "label": "Street", "value": "quiet past the curb" },
-    { "label": "Light", "value": "held to the desk" }
+    { "label": "Sky", "value": "high, pale blue" },
+    { "label": "Street", "value": "still between blocks" },
+    { "label": "Light", "value": "soft along the edge" }
   ]
 }
