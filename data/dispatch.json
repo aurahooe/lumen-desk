@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T10:00:00.000Z",
-  "edition": 1019,
-  "headline": "The kettle ticks once.",
-  "body": "Steam lifts and fades against the glass. Outside the pavement is dry. The lamp stays on, unhurried.",
+  "updatedAt": "2026-11-30T11:00:00.000Z",
+  "edition": 1020,
+  "headline": "The lamp keeps its place.",
+  "body": "A page lies open, unmarked. Outside the street is empty to the next block. The hour turns without noise.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, no cloud" },
-    { "label": "Street", "value": "empty past the corner" },
-    { "label": "Light", "value": "low on the paper" }
+    { "label": "Sky", "value": "clear, pale" },
+    { "label": "Street", "value": "quiet past the curb" },
+    { "label": "Light", "value": "held to the desk" }
   ]
 }
