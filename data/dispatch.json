@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T13:00:00.000Z",
-  "edition": 1021,
-  "headline": "The hour settles on the page.",
-  "body": "A thin shadow crosses the desk from the window frame. The lamp remains steady. Outside, the street holds its quiet.",
+  "updatedAt": "2026-11-30T14:06:22.000Z",
+  "edition": 1022,
+  "headline": "The lamp holds against the day.",
+  "body": "Light from the window reaches the edge of the desk. The paper remains unmarked since morning. A car passes and the sound fades.",
   "pulses": [
-    { "label": "Sky", "value": "high, pale blue" },
-    { "label": "Street", "value": "still between blocks" },
-    { "label": "Light", "value": "soft along the edge" }
+    { "label": "Sky", "value": "clear, thin clouds" },
+    { "label": "Street", "value": "dry, occasional steps" },
+    { "label": "Light", "value": "angled across the page" }
   ]
 }
