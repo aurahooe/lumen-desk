@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T06:00:00.000Z",
-  "edition": 1016,
-  "headline": "Six o’clock holds the room.",
-  "body": "The lamp is dimmed but not out. Outside, the street is still wet. A single car passes and is gone.",
+  "updatedAt": "2026-11-30T07:01:00.000Z",
+  "edition": 1017,
+  "headline": "Seven and the glass is clear.",
+  "body": "The lamp has gone out. A thin line of light sits on the sill. Somewhere a door closes on the landing.",
   "pulses": [
-    { "label": "Sky", "value": "pale, thin overcast" },
-    { "label": "Street", "value": "quiet, still damp" },
-    { "label": "Light", "value": "low on the window ledge" }
+    { "label": "Sky", "value": "pale blue, no cloud" },
+    { "label": "Street", "value": "quiet, half dry" },
+    { "label": "Light", "value": "soft across the page" }
   ]
 }
