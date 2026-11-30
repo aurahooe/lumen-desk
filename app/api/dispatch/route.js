@@ -5,14 +5,15 @@ export async function GET() {
   try {
     const bust = `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
     const res = await fetch(
-      `https://raw.githubusercontent.com/aurahooe/lumen-desk/main/data/dispatch.json?nocache=${bust}&t=${Date.now()}`,
+      `https://raw.githubusercontent.com/aurahooe/lumen-desk/main/data/dispatch.json?nocache=${bust}&t=${Date.now()}&r=${Math.random()}`,
       { 
         cache: "no-store", 
         next: { revalidate: 0 },
         headers: { 
           "Cache-Control": "no-cache, no-store, must-revalidate",
           "Pragma": "no-cache",
-          "Expires": "0"
+          "Expires": "0",
+          "X-No-Cache": "1"
         } 
       }
     );
@@ -23,6 +24,7 @@ export async function GET() {
         "Cache-Control": "no-store, max-age=0, must-revalidate, proxy-revalidate",
         "Pragma": "no-cache",
         "Expires": "0",
+        "CDN-Cache-Control": "no-store",
       },
     });
   } catch {
