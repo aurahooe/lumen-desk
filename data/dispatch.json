@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T23:00:00.000Z",
-  "edition": 1010,
-  "headline": "Windows dim one by one.",
-  "body": "A single car passes, headlights briefly catching the wet curb. The radiator ticks as the room cools. Outside, the streetlamp holds its small circle of yellow.",
+  "updatedAt": "2026-11-30T00:01:00.000Z",
+  "edition": 1011,
+  "headline": "The hour slips by unmarked.",
+  "body": "A page is turned somewhere down the hall. The radiator has gone quiet. Outside, the street holds its breath between lights.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, no stars" },
-    { "label": "Mood", "value": "settled, low volume" },
-    { "label": "Street", "value": "empty after eleven" }
+    { "label": "Sky", "value": "thin cloud, no moon" },
+    { "label": "Mood", "value": "low, listening" },
+    { "label": "Watch", "value": "one window still lit" }
   ]
 }
