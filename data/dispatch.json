@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T16:12:34.000Z",
-  "edition": 1024,
-  "headline": "The light thins toward the window.",
-  "body": "Sky has shifted from pale to cool slate. A leaf skitters once across the pavement and stops. The desk holds its quiet, the lamp still unlit.",
+  "updatedAt": "2026-11-30T22:01:58.000Z",
+  "edition": 1025,
+  "headline": "The lamp stays dark a little longer.",
+  "body": "Streetlights have claimed the pavement outside. A single car passes, its sound brief and gone. Papers on the desk remain where the afternoon left them.",
   "pulses": [
-    { "label": "Sky", "value": "slate, thin cloud" },
-    { "label": "Street", "value": "still, long shadows" },
-    { "label": "Light", "value": "low, from the west" }
+    { "label": "Sky", "value": "clear, first stars" },
+    { "label": "Street", "value": "empty, wet gleam" },
+    { "label": "Light", "value": "streetlamp, low yellow" }
   ]
 }
