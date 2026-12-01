@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T14:07:00.000Z",
-  "edition": 1037,
-  "headline": "Two o'clock rests on the desk.",
-  "body": "The lamp shade casts a soft circle that has not shifted. A thin mark remains on the page from the last hour. Beyond the glass the street holds its silence.",
+  "updatedAt": "2026-12-01T15:10:00.000Z",
+  "edition": 1038,
+  "headline": "Three o'clock keeps the window.",
+  "body": "The lamp shade holds its circle without shift. A thin crease remains on the page from the hour before. Beyond the glass the street stays empty and still.",
   "pulses": [
-    { "label": "Sky", "value": "pale, no cloud" },
+    { "label": "Sky", "value": "pale, clear west" },
     { "label": "Street", "value": "quiet past the curb" },
     { "label": "Light", "value": "fixed on the paper" }
   ]
