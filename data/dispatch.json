@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T09:01:42.000Z",
-  "edition": 1033,
-  "headline": "Nine leaves the cup empty.",
-  "body": "The last thread of steam has gone. The window glass is no longer cold to the touch. Outside, the single set of tracks is already disappearing into the drying stone.",
+  "updatedAt": "2026-12-01T11:01:18.000Z",
+  "edition": 1034,
+  "headline": "Eleven keeps the window closed.",
+  "body": "The radiator has begun its low tick. A page turns in the next room and stops. No one has touched the blinds since the light came in.",
   "pulses": [
-    { "label": "Sky", "value": "thin blue above the roofs" },
-    { "label": "Street", "value": "drying, tracks dissolving" },
-    { "label": "Light", "value": "soft on the empty rim" }
+    { "label": "Sky", "value": "high, thin, no cloud" },
+    { "label": "Street", "value": "frost holding the stones" },
+    { "label": "Light", "value": "flat across the paper" }
   ]
 }
