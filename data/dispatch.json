@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T03:00:00.000Z",
-  "edition": 1029,
-  "headline": "Three o'clock keeps the lamp.",
-  "body": "The room holds its own quiet. A radiator settles with a single tick. Outside, the street has gone still except for one distant light.",
+  "updatedAt": "2026-12-01T04:00:00.000Z",
+  "edition": 1030,
+  "headline": "Four keeps the lamp low.",
+  "body": "The room holds the same quiet. A single page turns and settles. Outside the window the street stays dark to the corner.",
   "pulses": [
     { "label": "Sky", "value": "dark, no moon visible" },
-    { "label": "Street", "value": "empty to the corner" },
-    { "label": "Light", "value": "warm circle on the page" }
+    { "label": "Street", "value": "empty past the curb" },
+    { "label": "Light", "value": "warm circle on the blotter" }
   ]
 }
