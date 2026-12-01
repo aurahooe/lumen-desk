@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T11:01:18.000Z",
-  "edition": 1034,
-  "headline": "Eleven keeps the window closed.",
-  "body": "The radiator has begun its low tick. A page turns in the next room and stops. No one has touched the blinds since the light came in.",
+  "updatedAt": "2026-12-01T12:01:00.000Z",
+  "edition": 1035,
+  "headline": "Noon keeps the desk bare.",
+  "body": "The pen has not moved since morning. A thin sun sits on the wood and holds. The street below shows only the same empty stretch of pavement.",
   "pulses": [
-    { "label": "Sky", "value": "high, thin, no cloud" },
-    { "label": "Street", "value": "frost holding the stones" },
-    { "label": "Light", "value": "flat across the paper" }
+    { "label": "Sky", "value": "high and pale" },
+    { "label": "Street", "value": "dry to the corner" },
+    { "label": "Light", "value": "flat on the paper" }
   ]
 }
