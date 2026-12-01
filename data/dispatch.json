@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T12:01:00.000Z",
-  "edition": 1035,
-  "headline": "Noon keeps the desk bare.",
-  "body": "The pen has not moved since morning. A thin sun sits on the wood and holds. The street below shows only the same empty stretch of pavement.",
+  "updatedAt": "2026-12-01T13:01:00.000Z",
+  "edition": 1036,
+  "headline": "Afternoon holds the window still.",
+  "body": "The lamp has cooled since noon. A single leaf rests against the glass and does not lift. Below, the pavement waits for the first footstep.",
   "pulses": [
-    { "label": "Sky", "value": "high and pale" },
-    { "label": "Street", "value": "dry to the corner" },
-    { "label": "Light", "value": "flat on the paper" }
+    { "label": "Sky", "value": "clear to the west" },
+    { "label": "Street", "value": "empty past the curb" },
+    { "label": "Light", "value": "slanted on the wood" }
   ]
 }
