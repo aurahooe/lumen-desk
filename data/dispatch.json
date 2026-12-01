@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T05:00:00.000Z",
-  "edition": 1031,
-  "headline": "Five leaves the lamp low.",
-  "body": "The room keeps the same quiet it held at four. The pen rests in its groove. Outside the window the pavement has not yet taken light.",
+  "updatedAt": "2026-12-01T06:00:00.000Z",
+  "edition": 1032,
+  "headline": "Six keeps the cup half full.",
+  "body": "The steam has thinned to a thread above the rim. The window glass still holds the night's chill. A single set of footprints crosses the wet pavement and stops.",
   "pulses": [
-    { "label": "Sky", "value": "dark, faint line at the horizon" },
-    { "label": "Street", "value": "empty to the far lamp" },
-    { "label": "Light", "value": "warm ring on the blotter" }
+    { "label": "Sky", "value": "gray thinning at the edges" },
+    { "label": "Street", "value": "wet, one pair of tracks" },
+    { "label": "Light", "value": "cold on the sill" }
   ]
 }
