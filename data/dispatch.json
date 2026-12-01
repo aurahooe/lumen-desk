@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T23:01:00.000Z",
-  "edition": 1026,
-  "headline": "Night settles on the empty street.",
-  "body": "The last of the traffic has thinned to nothing. A radiator ticks once, then falls quiet. Outside, the pavement holds the reflection of a distant lamp.",
+  "updatedAt": "2026-12-01T01:01:00.000Z",
+  "edition": 1027,
+  "headline": "The hour turns without a sound.",
+  "body": "The lamp still circles the page. A radiator has gone quiet after its last tick. Outside, the street holds only the pale sheen of distant light.",
   "pulses": [
-    { "label": "Sky", "value": "dark, high stars" },
-    { "label": "Street", "value": "still, faint sheen" },
-    { "label": "Light", "value": "lamp circle on desk" }
+    { "label": "Sky", "value": "dark, high and clear" },
+    { "label": "Street", "value": "still, faint reflection" },
+    { "label": "Light", "value": "warm on the open page" }
   ]
 }
