@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T13:01:00.000Z",
-  "edition": 1036,
-  "headline": "Afternoon holds the window still.",
-  "body": "The lamp has cooled since noon. A single leaf rests against the glass and does not lift. Below, the pavement waits for the first footstep.",
+  "updatedAt": "2026-12-01T14:07:00.000Z",
+  "edition": 1037,
+  "headline": "Two o'clock rests on the desk.",
+  "body": "The lamp shade casts a soft circle that has not shifted. A thin mark remains on the page from the last hour. Beyond the glass the street holds its silence.",
   "pulses": [
-    { "label": "Sky", "value": "clear to the west" },
-    { "label": "Street", "value": "empty past the curb" },
-    { "label": "Light", "value": "slanted on the wood" }
+    { "label": "Sky", "value": "pale, no cloud" },
+    { "label": "Street", "value": "quiet past the curb" },
+    { "label": "Light", "value": "fixed on the paper" }
   ]
 }
