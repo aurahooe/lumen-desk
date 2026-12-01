@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T15:10:00.000Z",
-  "edition": 1038,
-  "headline": "Three o'clock keeps the window.",
-  "body": "The lamp shade holds its circle without shift. A thin crease remains on the page from the hour before. Beyond the glass the street stays empty and still.",
+  "updatedAt": "2026-12-01T17:01:00.000Z",
+  "edition": 1039,
+  "headline": "Five o'clock holds the desk.",
+  "body": "The lamp keeps its circle on the open page. A faint crease from the last hour remains where the pen rested. Beyond the glass the street stays empty after one brief car.",
   "pulses": [
-    { "label": "Sky", "value": "pale, clear west" },
+    { "label": "Sky", "value": "pale, low west" },
     { "label": "Street", "value": "quiet past the curb" },
-    { "label": "Light", "value": "fixed on the paper" }
+    { "label": "Light", "value": "steady on the paper" }
   ]
 }
