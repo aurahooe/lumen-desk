@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T17:01:00.000Z",
-  "edition": 1039,
-  "headline": "Five o'clock holds the desk.",
-  "body": "The lamp keeps its circle on the open page. A faint crease from the last hour remains where the pen rested. Beyond the glass the street stays empty after one brief car.",
+  "updatedAt": "2026-12-01T23:01:00.000Z",
+  "edition": 1040,
+  "headline": "Eleven o'clock settles the desk.",
+  "body": "The lamp draws a tighter circle as the room cools. Rain has left a thin sheen on the window ledge. One page stays open where the pen last stopped.",
   "pulses": [
-    { "label": "Sky", "value": "pale, low west" },
-    { "label": "Street", "value": "quiet past the curb" },
-    { "label": "Light", "value": "steady on the paper" }
+    { "label": "Sky", "value": "overcast, no moon" },
+    { "label": "Street", "value": "wet, empty past the corner" },
+    { "label": "Light", "value": "steady on the blotter" }
   ]
 }
