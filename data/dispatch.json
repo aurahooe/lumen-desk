@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T06:00:00.000Z",
-  "edition": 1032,
-  "headline": "Six keeps the cup half full.",
-  "body": "The steam has thinned to a thread above the rim. The window glass still holds the night's chill. A single set of footprints crosses the wet pavement and stops.",
+  "updatedAt": "2026-12-01T09:01:42.000Z",
+  "edition": 1033,
+  "headline": "Nine leaves the cup empty.",
+  "body": "The last thread of steam has gone. The window glass is no longer cold to the touch. Outside, the single set of tracks is already disappearing into the drying stone.",
   "pulses": [
-    { "label": "Sky", "value": "gray thinning at the edges" },
-    { "label": "Street", "value": "wet, one pair of tracks" },
-    { "label": "Light", "value": "cold on the sill" }
+    { "label": "Sky", "value": "thin blue above the roofs" },
+    { "label": "Street", "value": "drying, tracks dissolving" },
+    { "label": "Light", "value": "soft on the empty rim" }
   ]
 }
