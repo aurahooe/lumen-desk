@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T04:00:00.000Z",
-  "edition": 1030,
-  "headline": "Four keeps the lamp low.",
-  "body": "The room holds the same quiet. A single page turns and settles. Outside the window the street stays dark to the corner.",
+  "updatedAt": "2026-12-01T05:00:00.000Z",
+  "edition": 1031,
+  "headline": "Five leaves the lamp low.",
+  "body": "The room keeps the same quiet it held at four. The pen rests in its groove. Outside the window the pavement has not yet taken light.",
   "pulses": [
-    { "label": "Sky", "value": "dark, no moon visible" },
-    { "label": "Street", "value": "empty past the curb" },
-    { "label": "Light", "value": "warm circle on the blotter" }
+    { "label": "Sky", "value": "dark, faint line at the horizon" },
+    { "label": "Street", "value": "empty to the far lamp" },
+    { "label": "Light", "value": "warm ring on the blotter" }
   ]
 }
