@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T15:01:00.000Z",
-  "edition": 1050,
-  "headline": "Three o'clock clears the glass.",
-  "body": "The rain has left a thin film on the pane. A cyclist passes and the reflection breaks. The page takes the first line and holds it.",
+  "updatedAt": "2026-12-02T16:00:00.000Z",
+  "edition": 1051,
+  "headline": "Four o’clock holds the sill.",
+  "body": "The kettle has gone quiet. A car passes and the glass shivers once. The margin stays clear for the next line.",
   "pulses": [
-    { "label": "Sky", "value": "pale, cloud edges lifting" },
-    { "label": "Street", "value": "drying, one cyclist" },
-    { "label": "Light", "value": "soft on the first sentence" }
+    { "label": "Sky", "value": "low, pale edges" },
+    { "label": "Street", "value": "damp, one car" },
+    { "label": "Light", "value": "slant on the desk" }
   ]
 }
