@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T03:00:00.000Z",
-  "edition": 1043,
-  "headline": "Three o’clock, the page unmarked.",
-  "body": "The lamp keeps its small circle on the open page. Outside the glass a single set of headlights passes and vanishes. The room holds the same quiet it held at two.",
+  "updatedAt": "2026-12-02T04:00:00.000Z",
+  "edition": 1044,
+  "headline": "Four o’clock holds the desk.",
+  "body": "The lamp’s circle has not moved. Somewhere a pipe knocks once, then nothing. The street below stays black and wet.",
   "pulses": [
-    { "label": "Sky", "value": "dark, no stars visible" },
-    { "label": "Street", "value": "wet, empty after the car" },
-    { "label": "Light", "value": "steady on the paper" }
+    { "label": "Sky", "value": "overcast, no light leak" },
+    { "label": "Street", "value": "empty, one distant brake light" },
+    { "label": "Light", "value": "warm, fixed on the page" }
   ]
 }
