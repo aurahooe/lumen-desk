@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T16:00:00.000Z",
-  "edition": 1051,
-  "headline": "Four o’clock holds the sill.",
-  "body": "The kettle has gone quiet. A car passes and the glass shivers once. The margin stays clear for the next line.",
+  "updatedAt": "2026-12-02T23:00:00.000Z",
+  "edition": 1052,
+  "headline": "Eleven keeps the lamp low.",
+  "body": "The street has gone quiet past the corner. Across the way one window dims and holds. The page takes what light remains.",
   "pulses": [
-    { "label": "Sky", "value": "low, pale edges" },
-    { "label": "Street", "value": "damp, one car" },
-    { "label": "Light", "value": "slant on the desk" }
+    { "label": "Sky", "value": "dark, thin stars" },
+    { "label": "Street", "value": "empty to the end" },
+    { "label": "Light", "value": "low circle on the desk" }
   ]
 }
