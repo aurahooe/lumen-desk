@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T11:00:00.000Z",
-  "edition": 1047,
-  "headline": "Eleven finds the desk unlit.",
-  "body": "Sun reaches the far edge of the table and stops. A single car turns the corner below and is gone. The room keeps the quiet it held at ten.",
+  "updatedAt": "2026-12-02T12:00:00.000Z",
+  "edition": 1048,
+  "headline": "Noon finds the rain already on the glass.",
+  "body": "It starts against the upper pane and does not stop. Below, the pavement takes the dark in one even pass. The desk stays dry, the page unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "bright, thin clouds high" },
-    { "label": "Street", "value": "empty after the one car" },
-    { "label": "Light", "value": "flat across the unmarked page" }
+    { "label": "Sky", "value": "low grey, rain steady now" },
+    { "label": "Street", "value": "wet, empty between the drops" },
+    { "label": "Light", "value": "dimmer across the blotter" }
   ]
 }
