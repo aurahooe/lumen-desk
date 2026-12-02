@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T13:01:00.000Z",
-  "edition": 1049,
-  "headline": "One o'clock keeps the rain on the glass.",
-  "body": "The drops have slowed but not left. A bus passes below and throws a brief sheet of water. The page remains blank where the light reaches it.",
+  "updatedAt": "2026-12-02T15:01:00.000Z",
+  "edition": 1050,
+  "headline": "Three o'clock clears the glass.",
+  "body": "The rain has left a thin film on the pane. A cyclist passes and the reflection breaks. The page takes the first line and holds it.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, rain thinning" },
-    { "label": "Street", "value": "wet, one bus and gone" },
-    { "label": "Light", "value": "grey across the empty sheet" }
+    { "label": "Sky", "value": "pale, cloud edges lifting" },
+    { "label": "Street", "value": "drying, one cyclist" },
+    { "label": "Light", "value": "soft on the first sentence" }
   ]
 }
