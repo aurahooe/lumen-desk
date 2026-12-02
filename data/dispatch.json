@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T00:01:00.000Z",
-  "edition": 1041,
-  "headline": "Midnight turns without a sound.",
-  "body": "The lamp holds its circle while the hour changes. Rain has dried on the ledge. The open page waits for the next mark.",
+  "updatedAt": "2026-12-02T02:00:00.000Z",
+  "edition": 1042,
+  "headline": "Hour two, the room holds.",
+  "body": "The radiator ticks once and settles. Outside, a wet pavement reflects nothing. Pages stay open at the same line.",
   "pulses": [
-    { "label": "Sky", "value": "clear overhead, no moon" },
-    { "label": "Street", "value": "empty, last light out" },
-    { "label": "Light", "value": "low and steady" }
+    { "label": "Sky", "value": "dark, high thin veil" },
+    { "label": "Street", "value": "one distant set of lights" },
+    { "label": "Light", "value": "desk lamp, half shade" }
   ]
 }
