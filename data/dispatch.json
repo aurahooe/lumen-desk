@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T05:00:00.000Z",
-  "edition": 1045,
-  "headline": "Five o’clock keeps the lamp.",
-  "body": "The circle of light has not shifted. A radiator ticks once and settles. Below the window the street stays empty and dark.",
+  "updatedAt": "2026-12-02T06:00:00.000Z",
+  "edition": 1046,
+  "headline": "Six o’clock holds the open page.",
+  "body": "The lamp’s circle stays where it was left. A bus passes once below the window and does not return. The room keeps the same quiet it held at five.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, no break" },
-    { "label": "Street", "value": "still, wet to the curb" },
-    { "label": "Light", "value": "warm, held to the page" }
+    { "label": "Sky", "value": "pale at the edges, still dark" },
+    { "label": "Street", "value": "empty after the single bus" },
+    { "label": "Light", "value": "steady on the unmarked page" }
   ]
 }
