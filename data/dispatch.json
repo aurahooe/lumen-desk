@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T04:00:00.000Z",
-  "edition": 1044,
-  "headline": "Four o’clock holds the desk.",
-  "body": "The lamp’s circle has not moved. Somewhere a pipe knocks once, then nothing. The street below stays black and wet.",
+  "updatedAt": "2026-12-02T05:00:00.000Z",
+  "edition": 1045,
+  "headline": "Five o’clock keeps the lamp.",
+  "body": "The circle of light has not shifted. A radiator ticks once and settles. Below the window the street stays empty and dark.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, no light leak" },
-    { "label": "Street", "value": "empty, one distant brake light" },
-    { "label": "Light", "value": "warm, fixed on the page" }
+    { "label": "Sky", "value": "overcast, no break" },
+    { "label": "Street", "value": "still, wet to the curb" },
+    { "label": "Light", "value": "warm, held to the page" }
   ]
 }
