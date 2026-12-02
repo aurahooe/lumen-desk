@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T02:00:00.000Z",
-  "edition": 1042,
-  "headline": "Hour two, the room holds.",
-  "body": "The radiator ticks once and settles. Outside, a wet pavement reflects nothing. Pages stay open at the same line.",
+  "updatedAt": "2026-12-02T03:00:00.000Z",
+  "edition": 1043,
+  "headline": "Three o’clock, the page unmarked.",
+  "body": "The lamp keeps its small circle on the open page. Outside the glass a single set of headlights passes and vanishes. The room holds the same quiet it held at two.",
   "pulses": [
-    { "label": "Sky", "value": "dark, high thin veil" },
-    { "label": "Street", "value": "one distant set of lights" },
-    { "label": "Light", "value": "desk lamp, half shade" }
+    { "label": "Sky", "value": "dark, no stars visible" },
+    { "label": "Street", "value": "wet, empty after the car" },
+    { "label": "Light", "value": "steady on the paper" }
   ]
 }
