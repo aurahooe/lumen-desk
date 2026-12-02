@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T23:01:00.000Z",
-  "edition": 1040,
-  "headline": "Eleven o'clock settles the desk.",
-  "body": "The lamp draws a tighter circle as the room cools. Rain has left a thin sheen on the window ledge. One page stays open where the pen last stopped.",
+  "updatedAt": "2026-12-02T00:01:00.000Z",
+  "edition": 1041,
+  "headline": "Midnight turns without a sound.",
+  "body": "The lamp holds its circle while the hour changes. Rain has dried on the ledge. The open page waits for the next mark.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, no moon" },
-    { "label": "Street", "value": "wet, empty past the corner" },
-    { "label": "Light", "value": "steady on the blotter" }
+    { "label": "Sky", "value": "clear overhead, no moon" },
+    { "label": "Street", "value": "empty, last light out" },
+    { "label": "Light", "value": "low and steady" }
   ]
 }
