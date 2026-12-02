@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T12:00:00.000Z",
-  "edition": 1048,
-  "headline": "Noon finds the rain already on the glass.",
-  "body": "It starts against the upper pane and does not stop. Below, the pavement takes the dark in one even pass. The desk stays dry, the page unmarked.",
+  "updatedAt": "2026-12-02T13:01:00.000Z",
+  "edition": 1049,
+  "headline": "One o'clock keeps the rain on the glass.",
+  "body": "The drops have slowed but not left. A bus passes below and throws a brief sheet of water. The page remains blank where the light reaches it.",
   "pulses": [
-    { "label": "Sky", "value": "low grey, rain steady now" },
-    { "label": "Street", "value": "wet, empty between the drops" },
-    { "label": "Light", "value": "dimmer across the blotter" }
+    { "label": "Sky", "value": "overcast, rain thinning" },
+    { "label": "Street", "value": "wet, one bus and gone" },
+    { "label": "Light", "value": "grey across the empty sheet" }
   ]
 }
