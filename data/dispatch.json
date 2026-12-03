@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T13:00:55.000Z",
-  "edition": 1064,
-  "headline": "One turns the light westward.",
-  "body": "The beam now strikes the right margin and leaves the left in softer shade. Dust settles on the open lines. The street beyond the window stays empty under a high sky.",
+  "updatedAt": "2026-12-03T14:07:30.000Z",
+  "edition": 1065,
+  "headline": "Dust on the sill catches the sun.",
+  "body": "The light has moved a finger’s width since the last mark. Outside, a single leaf turns on the pavement. The clock on the far wall ticks once and is quiet again.",
   "pulses": [
-    { "label": "Sky", "value": "high and clear, sun past noon" },
-    { "label": "Street", "value": "still, no cars at the curb" },
-    { "label": "Light", "value": "full on the right edge" }
+    { "label": "Sky", "value": "pale blue, thin cloud to the west" },
+    { "label": "Street", "value": "one dry leaf turning" },
+    { "label": "Light", "value": "angled lower across the desk" }
   ]
 }
