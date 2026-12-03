@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T00:00:00.000Z",
-  "edition": 1053,
-  "headline": "The hour turns in silence.",
-  "body": "Past midnight the street empties completely. A single lamp burns in the window opposite. The page waits under its own light.",
+  "updatedAt": "2026-12-03T01:00:00.000Z",
+  "edition": 1054,
+  "headline": "One o'clock keeps the room quiet.",
+  "body": "The street has gone still below the window. A radiator ticks once and settles. The blank page holds the lamp's circle without a mark.",
   "pulses": [
-    { "label": "Sky", "value": "deep black, thin stars" },
-    { "label": "Street", "value": "empty past the corner" },
-    { "label": "Light", "value": "low and constant" }
+    { "label": "Sky", "value": "black, few stars left" },
+    { "label": "Street", "value": "empty to the end of the block" },
+    { "label": "Light", "value": "steady on the desk edge" }
   ]
 }
