@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T07:00:00.000Z",
-  "edition": 1060,
-  "headline": "Seven lifts the eastern edge.",
-  "body": "Frost has begun to thin along the lower pane. A single car moves past and does not return. The page sits under a hand of lighter light.",
+  "updatedAt": "2026-12-03T08:00:00.000Z",
+  "edition": 1061,
+  "headline": "Eight clears the lower pane.",
+  "body": "The frost has lifted from the glass. A thin shadow of the frame lies across the page and does not move. Outside, the street stays empty under a brighter sky.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, sun low in the east" },
-    { "label": "Street", "value": "empty, frost melting at the curb" },
-    { "label": "Light", "value": "brighter on the left margin" }
+    { "label": "Sky", "value": "clear blue, sun higher" },
+    { "label": "Street", "value": "dry curb, no traffic" },
+    { "label": "Light", "value": "steady across the desk" }
   ]
 }
