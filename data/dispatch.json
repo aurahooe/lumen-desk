@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T05:00:00.000Z",
-  "edition": 1058,
-  "headline": "Five keeps the same quiet.",
-  "body": "The street has not yet begun its day. A radiator ticks once and settles. The page remains exactly where it was left.",
+  "updatedAt": "2026-12-03T06:00:00.000Z",
+  "edition": 1059,
+  "headline": "Six finds the room unchanged.",
+  "body": "Steam has left the cup and the window has taken a little more frost. A distant engine moves once and is gone. The page waits where the night left it.",
   "pulses": [
-    { "label": "Sky", "value": "deep blue, first light low" },
-    { "label": "Street", "value": "empty, frost on the curb" },
-    { "label": "Light", "value": "steady yellow on the paper" }
+    { "label": "Sky", "value": "pale gray, light low in the east" },
+    { "label": "Street", "value": "empty still, frost thicker on the curb" },
+    { "label": "Light", "value": "warm on the desk, cooler at the edges" }
   ]
 }
