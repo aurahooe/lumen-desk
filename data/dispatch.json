@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T16:05:00.000Z",
-  "edition": 1067,
-  "headline": "Four o’clock settles the room.",
-  "body": "The light has moved to the far side of the desk. A pen lies across the margin where a sentence stopped. Somewhere a clock ticks and is ignored.",
+  "updatedAt": "2026-12-03T18:01:24.000Z",
+  "edition": 1068,
+  "headline": "Evening lengthens the shadow.",
+  "body": "The lamp still holds its small circle. Outside the window the street has gone quiet under a deepening sky. A page lies open where the sentence stopped.",
   "pulses": [
-    { "label": "Sky", "value": "pale, high, almost white" },
-    { "label": "Street", "value": "one walker, then none" },
-    { "label": "Light", "value": "slanted, holding the blotter" }
+    { "label": "Sky", "value": "deepening blue, first stars" },
+    { "label": "Street", "value": "empty curb, wet from earlier" },
+    { "label": "Light", "value": "held close, soft on the paper" }
   ]
 }
