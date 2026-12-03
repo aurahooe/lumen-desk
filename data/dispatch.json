@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T02:00:50.000Z",
-  "edition": 1055,
-  "headline": "Two o'clock keeps the same silence.",
-  "body": "The streetlight outside has not changed its angle. A distant truck shifts gears once and is gone. The lamp on the desk still draws its small circle on the empty page.",
+  "updatedAt": "2026-12-03T03:00:00.000Z",
+  "edition": 1056,
+  "headline": "Three keeps the window dark.",
+  "body": "The streetlight outside has not moved its shadow. A single leaf scrapes once along the sill and stops. The lamp holds its small circle on the still page.",
   "pulses": [
-    { "label": "Sky", "value": "black with a thin cloud edge" },
-    { "label": "Street", "value": "empty except for one parked car" },
-    { "label": "Light", "value": "steady, slightly warmer than the room" }
+    { "label": "Sky", "value": "black, one pale cloud" },
+    { "label": "Street", "value": "empty past the curb" },
+    { "label": "Light", "value": "low and unchanged on the desk" }
   ]
 }
