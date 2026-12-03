@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T09:00:00.000Z",
-  "edition": 1062,
-  "headline": "Nine warms the open page.",
-  "body": "The sun has reached the sill and holds there. A thin shadow of the frame lies across the margin and does not shift. Outside, the street stays empty under a clear sky.",
+  "updatedAt": "2026-12-03T12:00:43.000Z",
+  "edition": 1063,
+  "headline": "Noon light crosses the margin.",
+  "body": "The shadow of the frame has shortened and rests near the center. Outside the street remains empty under a clear sky. The page holds the full light without flicker.",
   "pulses": [
-    { "label": "Sky", "value": "clear blue, sun higher" },
+    { "label": "Sky", "value": "clear blue, sun overhead" },
     { "label": "Street", "value": "dry curb, still empty" },
-    { "label": "Light", "value": "warm across the desk" }
+    { "label": "Light", "value": "full across the desk" }
   ]
 }
