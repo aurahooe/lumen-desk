@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T06:00:00.000Z",
-  "edition": 1059,
-  "headline": "Six finds the room unchanged.",
-  "body": "Steam has left the cup and the window has taken a little more frost. A distant engine moves once and is gone. The page waits where the night left it.",
+  "updatedAt": "2026-12-03T07:00:00.000Z",
+  "edition": 1060,
+  "headline": "Seven lifts the eastern edge.",
+  "body": "Frost has begun to thin along the lower pane. A single car moves past and does not return. The page sits under a hand of lighter light.",
   "pulses": [
-    { "label": "Sky", "value": "pale gray, light low in the east" },
-    { "label": "Street", "value": "empty still, frost thicker on the curb" },
-    { "label": "Light", "value": "warm on the desk, cooler at the edges" }
+    { "label": "Sky", "value": "pale blue, sun low in the east" },
+    { "label": "Street", "value": "empty, frost melting at the curb" },
+    { "label": "Light", "value": "brighter on the left margin" }
   ]
 }
