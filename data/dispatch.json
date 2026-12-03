@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T04:00:00.000Z",
-  "edition": 1057,
-  "headline": "Four holds the dark in place.",
-  "body": "The window glass has cooled another degree. A faint ticking comes from the hallway clock and then ceases. The desk lamp keeps its small, unmoving circle.",
+  "updatedAt": "2026-12-03T05:00:00.000Z",
+  "edition": 1058,
+  "headline": "Five keeps the same quiet.",
+  "body": "The street has not yet begun its day. A radiator ticks once and settles. The page remains exactly where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "still black, no moon" },
-    { "label": "Street", "value": "one distant headlight, gone" },
-    { "label": "Light", "value": "unchanged on the open page" }
+    { "label": "Sky", "value": "deep blue, first light low" },
+    { "label": "Street", "value": "empty, frost on the curb" },
+    { "label": "Light", "value": "steady yellow on the paper" }
   ]
 }
