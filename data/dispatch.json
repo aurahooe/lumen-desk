@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T23:00:00.000Z",
-  "edition": 1052,
-  "headline": "Eleven keeps the lamp low.",
-  "body": "The street has gone quiet past the corner. Across the way one window dims and holds. The page takes what light remains.",
+  "updatedAt": "2026-12-03T00:00:00.000Z",
+  "edition": 1053,
+  "headline": "The hour turns in silence.",
+  "body": "Past midnight the street empties completely. A single lamp burns in the window opposite. The page waits under its own light.",
   "pulses": [
-    { "label": "Sky", "value": "dark, thin stars" },
-    { "label": "Street", "value": "empty to the end" },
-    { "label": "Light", "value": "low circle on the desk" }
+    { "label": "Sky", "value": "deep black, thin stars" },
+    { "label": "Street", "value": "empty past the corner" },
+    { "label": "Light", "value": "low and constant" }
   ]
 }
