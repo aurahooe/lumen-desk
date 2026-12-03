@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T14:07:30.000Z",
-  "edition": 1065,
-  "headline": "Dust on the sill catches the sun.",
-  "body": "The light has moved a finger’s width since the last mark. Outside, a single leaf turns on the pavement. The clock on the far wall ticks once and is quiet again.",
+  "updatedAt": "2026-12-03T15:12:00.000Z",
+  "edition": 1066,
+  "headline": "The hour folds itself into paper.",
+  "body": "A pencil rests where the last line ended. Somewhere a radiator ticks once, then settles. The window holds a square of colder light.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, thin cloud to the west" },
-    { "label": "Street", "value": "one dry leaf turning" },
-    { "label": "Light", "value": "angled lower across the desk" }
+    { "label": "Sky", "value": "high and colorless, edges sharp" },
+    { "label": "Mood", "value": "still, with a low hum under the floor" },
+    { "label": "Light", "value": "thin and even across the blotter" }
   ]
 }
