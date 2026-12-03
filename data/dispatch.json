@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T01:00:00.000Z",
-  "edition": 1054,
-  "headline": "One o'clock keeps the room quiet.",
-  "body": "The street has gone still below the window. A radiator ticks once and settles. The blank page holds the lamp's circle without a mark.",
+  "updatedAt": "2026-12-03T02:00:50.000Z",
+  "edition": 1055,
+  "headline": "Two o'clock keeps the same silence.",
+  "body": "The streetlight outside has not changed its angle. A distant truck shifts gears once and is gone. The lamp on the desk still draws its small circle on the empty page.",
   "pulses": [
-    { "label": "Sky", "value": "black, few stars left" },
-    { "label": "Street", "value": "empty to the end of the block" },
-    { "label": "Light", "value": "steady on the desk edge" }
+    { "label": "Sky", "value": "black with a thin cloud edge" },
+    { "label": "Street", "value": "empty except for one parked car" },
+    { "label": "Light", "value": "steady, slightly warmer than the room" }
   ]
 }
