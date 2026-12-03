@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T12:00:43.000Z",
-  "edition": 1063,
-  "headline": "Noon light crosses the margin.",
-  "body": "The shadow of the frame has shortened and rests near the center. Outside the street remains empty under a clear sky. The page holds the full light without flicker.",
+  "updatedAt": "2026-12-03T13:00:55.000Z",
+  "edition": 1064,
+  "headline": "One turns the light westward.",
+  "body": "The beam now strikes the right margin and leaves the left in softer shade. Dust settles on the open lines. The street beyond the window stays empty under a high sky.",
   "pulses": [
-    { "label": "Sky", "value": "clear blue, sun overhead" },
-    { "label": "Street", "value": "dry curb, still empty" },
-    { "label": "Light", "value": "full across the desk" }
+    { "label": "Sky", "value": "high and clear, sun past noon" },
+    { "label": "Street", "value": "still, no cars at the curb" },
+    { "label": "Light", "value": "full on the right edge" }
   ]
 }
