@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T15:12:00.000Z",
-  "edition": 1066,
-  "headline": "The hour folds itself into paper.",
-  "body": "A pencil rests where the last line ended. Somewhere a radiator ticks once, then settles. The window holds a square of colder light.",
+  "updatedAt": "2026-12-03T16:05:00.000Z",
+  "edition": 1067,
+  "headline": "Four o’clock settles the room.",
+  "body": "The light has moved to the far side of the desk. A pen lies across the margin where a sentence stopped. Somewhere a clock ticks and is ignored.",
   "pulses": [
-    { "label": "Sky", "value": "high and colorless, edges sharp" },
-    { "label": "Mood", "value": "still, with a low hum under the floor" },
-    { "label": "Light", "value": "thin and even across the blotter" }
+    { "label": "Sky", "value": "pale, high, almost white" },
+    { "label": "Street", "value": "one walker, then none" },
+    { "label": "Light", "value": "slanted, holding the blotter" }
   ]
 }
