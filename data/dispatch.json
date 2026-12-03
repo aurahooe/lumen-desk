@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T03:00:00.000Z",
-  "edition": 1056,
-  "headline": "Three keeps the window dark.",
-  "body": "The streetlight outside has not moved its shadow. A single leaf scrapes once along the sill and stops. The lamp holds its small circle on the still page.",
+  "updatedAt": "2026-12-03T04:00:00.000Z",
+  "edition": 1057,
+  "headline": "Four holds the dark in place.",
+  "body": "The window glass has cooled another degree. A faint ticking comes from the hallway clock and then ceases. The desk lamp keeps its small, unmoving circle.",
   "pulses": [
-    { "label": "Sky", "value": "black, one pale cloud" },
-    { "label": "Street", "value": "empty past the curb" },
-    { "label": "Light", "value": "low and unchanged on the desk" }
+    { "label": "Sky", "value": "still black, no moon" },
+    { "label": "Street", "value": "one distant headlight, gone" },
+    { "label": "Light", "value": "unchanged on the open page" }
   ]
 }
