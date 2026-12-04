@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T13:00:00.000Z",
-  "edition": 1079,
-  "headline": "One o'clock finds the lamp unlit.",
-  "body": "The blotter takes a soft square of light. Outside, leaves move once and settle. The street keeps its own quiet.",
+  "updatedAt": "2026-12-04T14:15:00.000Z",
+  "edition": 1080,
+  "headline": "Two o'clock keeps the room still.",
+  "body": "A stripe of sun crosses the blotter and stops. The chair holds its usual place. Outside, the air moves without sound.",
   "pulses": [
-    { "label": "Sky", "value": "pale and open" },
-    { "label": "Light", "value": "square on the desk" },
-    { "label": "Street", "value": "one bicycle, no sound" }
+    { "label": "Sky", "value": "bright and empty" },
+    { "label": "Light", "value": "thin stripe" },
+    { "label": "Street", "value": "no one passing" }
   ]
 }
