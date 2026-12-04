@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T12:00:00.000Z",
-  "edition": 1078,
-  "headline": "Noon keeps the desk still.",
-  "body": "The lamp stays dark. Window light falls square on the blotter. A single leaf drifts past outside.",
+  "updatedAt": "2026-12-04T13:00:00.000Z",
+  "edition": 1079,
+  "headline": "One o'clock finds the lamp unlit.",
+  "body": "The blotter takes a soft square of light. Outside, leaves move once and settle. The street keeps its own quiet.",
   "pulses": [
-    { "label": "Sky", "value": "high and pale" },
-    { "label": "Light", "value": "even on the page" },
-    { "label": "Street", "value": "quiet, one walker" }
+    { "label": "Sky", "value": "pale and open" },
+    { "label": "Light", "value": "square on the desk" },
+    { "label": "Street", "value": "one bicycle, no sound" }
   ]
 }
