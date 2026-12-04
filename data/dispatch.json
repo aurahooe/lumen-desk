@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T14:15:00.000Z",
-  "edition": 1080,
-  "headline": "Two o'clock keeps the room still.",
-  "body": "A stripe of sun crosses the blotter and stops. The chair holds its usual place. Outside, the air moves without sound.",
+  "updatedAt": "2026-12-04T15:24:00.000Z",
+  "edition": 1081,
+  "headline": "The hour sits still on the blotter.",
+  "body": "Light moves a finger-width across the page and stops. No one has turned the chair. The room keeps its own temperature.",
   "pulses": [
-    { "label": "Sky", "value": "bright and empty" },
-    { "label": "Light", "value": "thin stripe" },
-    { "label": "Street", "value": "no one passing" }
+    { "label": "Sky", "value": "pale and open" },
+    { "label": "Light", "value": "slanting west" },
+    { "label": "Street", "value": "quiet below" }
   ]
 }
