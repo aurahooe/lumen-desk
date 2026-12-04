@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T05:00:00.000Z",
-  "edition": 1074,
-  "headline": "Five finds the room still.",
-  "body": "The last drop has left the sill. A chair has not moved; the half-turned page waits. The radiator has gone quiet.",
+  "updatedAt": "2026-12-04T06:00:00.000Z",
+  "edition": 1075,
+  "headline": "Six finds the room pale.",
+  "body": "The last of the night drains from the sill. The chair has not moved. Somewhere a tap runs once and stops.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, lifting" },
-    { "label": "Street", "value": "gutter slowing" },
-    { "label": "Watch", "value": "hour hand on five" }
+    { "label": "Sky", "value": "pale east, low cloud" },
+    { "label": "Street", "value": "curb still wet" },
+    { "label": "Light", "value": "thin on the glass" }
   ]
 }
