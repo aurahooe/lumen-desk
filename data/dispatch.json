@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T03:00:00.000Z",
-  "edition": 1072,
-  "headline": "Three o’clock holds the desk.",
-  "body": "The lamp draws its circle and stops at the edge of the page. Rain has left the street empty; water still runs in the gutter. A clock ticks once and is forgotten.",
+  "updatedAt": "2026-12-04T04:00:00.000Z",
+  "edition": 1073,
+  "headline": "Four o’clock keeps the room.",
+  "body": "The rain has thinned to a sound at the sill. A chair holds its place; the page remains half-turned. Somewhere a radiator ticks and settles.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, no light" },
-    { "label": "Street", "value": "wet, no footsteps" },
-    { "label": "Light", "value": "fixed on the blotter" }
+    { "label": "Sky", "value": "low cloud, no break" },
+    { "label": "Street", "value": "gutter still running" },
+    { "label": "Watch", "value": "minute hand at rest" }
   ]
 }
