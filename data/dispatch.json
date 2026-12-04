@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T15:24:00.000Z",
-  "edition": 1081,
-  "headline": "The hour sits still on the blotter.",
-  "body": "Light moves a finger-width across the page and stops. No one has turned the chair. The room keeps its own temperature.",
+  "updatedAt": "2026-12-04T16:00:00.000Z",
+  "edition": 1082,
+  "headline": "Four o’clock holds the window open.",
+  "body": "A thin band of light rests on the far edge of the desk. A door closes somewhere downstairs and does not open again. The hour keeps what it was given.",
   "pulses": [
-    { "label": "Sky", "value": "pale and open" },
-    { "label": "Light", "value": "slanting west" },
-    { "label": "Street", "value": "quiet below" }
+    { "label": "Sky", "value": "pale, almost white" },
+    { "label": "Light", "value": "low across the glass" },
+    { "label": "Street", "value": "quiet, one car" }
   ]
 }
