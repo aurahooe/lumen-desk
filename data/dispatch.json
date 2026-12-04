@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T01:00:00.000Z",
-  "edition": 1070,
-  "headline": "After midnight, the room steadies.",
-  "body": "The last train has long gone. Paper holds the crease from an earlier hand. Outside, a wet pavement reflects nothing but the lamps.",
+  "updatedAt": "2026-12-04T02:00:00.000Z",
+  "edition": 1071,
+  "headline": "Two past midnight, the page cools.",
+  "body": "The lamp draws a circle that ends at the edge of the desk. Rain has stopped; the glass still holds its marks. A clock somewhere counts without urgency.",
   "pulses": [
-    { "label": "Sky", "value": "clear, thin stars" },
-    { "label": "Street", "value": "empty, dark between pools" },
-    { "label": "Light", "value": "desk low, ink still wet" }
+    { "label": "Sky", "value": "clouded, no stars" },
+    { "label": "Street", "value": "quiet, pavement drying" },
+    { "label": "Light", "value": "single lamp, paper pale" }
   ]
 }
