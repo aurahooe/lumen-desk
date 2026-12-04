@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T07:00:00.000Z",
-  "edition": 1076,
-  "headline": "Seven keeps the pale light.",
-  "body": "The sill holds the first clear strip. The chair remains where it was left. A bus passes once and is gone.",
+  "updatedAt": "2026-12-04T10:00:00.000Z",
+  "edition": 1077,
+  "headline": "Ten leaves the lamp low.",
+  "body": "The window glass has warmed by a fraction. Papers stay in their stack. A distant engine fades.",
   "pulses": [
-    { "label": "Sky", "value": "east lifting, clear" },
-    { "label": "Street", "value": "curb drying" },
-    { "label": "Light", "value": "thin across the page" }
+    { "label": "Sky", "value": "high thin cloud" },
+    { "label": "Light", "value": "steady on the desk" },
+    { "label": "Street", "value": "one car, then none" }
   ]
 }
