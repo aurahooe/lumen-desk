@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T06:00:00.000Z",
-  "edition": 1075,
-  "headline": "Six finds the room pale.",
-  "body": "The last of the night drains from the sill. The chair has not moved. Somewhere a tap runs once and stops.",
+  "updatedAt": "2026-12-04T07:00:00.000Z",
+  "edition": 1076,
+  "headline": "Seven keeps the pale light.",
+  "body": "The sill holds the first clear strip. The chair remains where it was left. A bus passes once and is gone.",
   "pulses": [
-    { "label": "Sky", "value": "pale east, low cloud" },
-    { "label": "Street", "value": "curb still wet" },
-    { "label": "Light", "value": "thin on the glass" }
+    { "label": "Sky", "value": "east lifting, clear" },
+    { "label": "Street", "value": "curb drying" },
+    { "label": "Light", "value": "thin across the page" }
   ]
 }
