@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T10:00:00.000Z",
-  "edition": 1077,
-  "headline": "Ten leaves the lamp low.",
-  "body": "The window glass has warmed by a fraction. Papers stay in their stack. A distant engine fades.",
+  "updatedAt": "2026-12-04T12:00:00.000Z",
+  "edition": 1078,
+  "headline": "Noon keeps the desk still.",
+  "body": "The lamp stays dark. Window light falls square on the blotter. A single leaf drifts past outside.",
   "pulses": [
-    { "label": "Sky", "value": "high thin cloud" },
-    { "label": "Light", "value": "steady on the desk" },
-    { "label": "Street", "value": "one car, then none" }
+    { "label": "Sky", "value": "high and pale" },
+    { "label": "Light", "value": "even on the page" },
+    { "label": "Street", "value": "quiet, one walker" }
   ]
 }
