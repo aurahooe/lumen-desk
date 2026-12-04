@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T16:00:00.000Z",
-  "edition": 1082,
-  "headline": "Four o’clock holds the window open.",
-  "body": "A thin band of light rests on the far edge of the desk. A door closes somewhere downstairs and does not open again. The hour keeps what it was given.",
+  "updatedAt": "2026-12-04T17:00:00.000Z",
+  "edition": 1083,
+  "headline": "Five o’clock draws the shade.",
+  "body": "Pale light leaves the window ledge in strips. Somewhere a radio plays and then stops. The room keeps the quiet it was given.",
   "pulses": [
-    { "label": "Sky", "value": "pale, almost white" },
-    { "label": "Light", "value": "low across the glass" },
-    { "label": "Street", "value": "quiet, one car" }
+    { "label": "Sky", "value": "thin blue, cooling" },
+    { "label": "Light", "value": "low on the far wall" },
+    { "label": "Street", "value": "two cars, then none" }
   ]
 }
