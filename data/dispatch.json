@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T00:00:00.000Z",
-  "edition": 1069,
-  "headline": "Midnight keeps the room.",
-  "body": "The hour turns without ceremony. A chair still holds the shape of the last reader. Outside, the streetlamps measure the dark in regular intervals.",
+  "updatedAt": "2026-12-04T01:00:00.000Z",
+  "edition": 1070,
+  "headline": "After midnight, the room steadies.",
+  "body": "The last train has long gone. Paper holds the crease from an earlier hand. Outside, a wet pavement reflects nothing but the lamps.",
   "pulses": [
-    { "label": "Sky", "value": "clear black, faint moon high" },
-    { "label": "Street", "value": "empty, wet sheen under lamps" },
-    { "label": "Light", "value": "desk lamp low, paper still warm" }
+    { "label": "Sky", "value": "clear, thin stars" },
+    { "label": "Street", "value": "empty, dark between pools" },
+    { "label": "Light", "value": "desk low, ink still wet" }
   ]
 }
