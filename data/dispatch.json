@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T04:00:00.000Z",
-  "edition": 1073,
-  "headline": "Four o’clock keeps the room.",
-  "body": "The rain has thinned to a sound at the sill. A chair holds its place; the page remains half-turned. Somewhere a radiator ticks and settles.",
+  "updatedAt": "2026-12-04T05:00:00.000Z",
+  "edition": 1074,
+  "headline": "Five finds the room still.",
+  "body": "The last drop has left the sill. A chair has not moved; the half-turned page waits. The radiator has gone quiet.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, no break" },
-    { "label": "Street", "value": "gutter still running" },
-    { "label": "Watch", "value": "minute hand at rest" }
+    { "label": "Sky", "value": "low cloud, lifting" },
+    { "label": "Street", "value": "gutter slowing" },
+    { "label": "Watch", "value": "hour hand on five" }
   ]
 }
