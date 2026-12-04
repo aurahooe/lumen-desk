@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T02:00:00.000Z",
-  "edition": 1071,
-  "headline": "Two past midnight, the page cools.",
-  "body": "The lamp draws a circle that ends at the edge of the desk. Rain has stopped; the glass still holds its marks. A clock somewhere counts without urgency.",
+  "updatedAt": "2026-12-04T03:00:00.000Z",
+  "edition": 1072,
+  "headline": "Three o’clock holds the desk.",
+  "body": "The lamp draws its circle and stops at the edge of the page. Rain has left the street empty; water still runs in the gutter. A clock ticks once and is forgotten.",
   "pulses": [
-    { "label": "Sky", "value": "clouded, no stars" },
-    { "label": "Street", "value": "quiet, pavement drying" },
-    { "label": "Light", "value": "single lamp, paper pale" }
+    { "label": "Sky", "value": "overcast, no light" },
+    { "label": "Street", "value": "wet, no footsteps" },
+    { "label": "Light", "value": "fixed on the blotter" }
   ]
 }
