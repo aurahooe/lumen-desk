@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T06:00:31.000Z",
-  "edition": 1089,
-  "headline": "Six o'clock. The first cars.",
-  "body": "A single window lights across the street. The blotter takes the grey without comment. Somewhere a kettle clicks on.",
+  "updatedAt": "2026-12-05T07:00:00.000Z",
+  "edition": 1090,
+  "headline": "Seven. Paper bag on the curb.",
+  "body": "The first bus has passed. A window opposite stays dark. The desk lamp was switched off without ceremony.",
   "pulses": [
-    { "label": "Sky", "value": "pale edge widening" },
-    { "label": "Street", "value": "two cars, then a bus" },
-    { "label": "Light", "value": "desk lamp still on" }
+    { "label": "Sky", "value": "low light, no cloud" },
+    { "label": "Street", "value": "one figure, paper bag" },
+    { "label": "Light", "value": "lamp cold" }
   ]
 }
