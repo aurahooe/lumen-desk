@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T08:00:00.000Z",
-  "edition": 1091,
-  "headline": "Eight. Milk gone, radio low.",
-  "body": "The kettle cooled an hour ago. Across the street a single window holds light. No one has stepped out yet.",
+  "updatedAt": "2026-12-05T09:00:00.000Z",
+  "edition": 1092,
+  "headline": "Nine. Soft light, no traffic.",
+  "body": "The kettle is cold again. A curtain shifts in the flat opposite. The day has not yet asked for anything.",
   "pulses": [
-    { "label": "Sky", "value": "thin cloud, low sun" },
-    { "label": "Street", "value": "wet flags, empty" },
-    { "label": "Light", "value": "one window still on" }
+    { "label": "Sky", "value": "pale, with thin cloud" },
+    { "label": "Street", "value": "empty, still damp" },
+    { "label": "Light", "value": "one lamp in the window" }
   ]
 }
