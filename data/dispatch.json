@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T03:00:00.000Z",
-  "edition": 1087,
-  "headline": "Three o'clock, rain on the glass.",
-  "body": "The lamp draws a small circle on the blotter. Beyond the window the street shines where the light catches. Nothing asks to be written down.",
+  "updatedAt": "2026-12-05T05:00:00.000Z",
+  "edition": 1088,
+  "headline": "Five o'clock, before the first light.",
+  "body": "The blotter is clear now. A faint grey begins at the edge of the buildings. The room keeps the last of the night.",
   "pulses": [
-    { "label": "Sky", "value": "low and unbroken" },
-    { "label": "Light", "value": "lamp, unwavering" },
-    { "label": "Street", "value": "wet, still" }
+    { "label": "Sky", "value": "dark with a thin pale rim" },
+    { "label": "Mood", "value": "still, held" },
+    { "label": "Street", "value": "one set of headlights, then none" }
   ]
 }
