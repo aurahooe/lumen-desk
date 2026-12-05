@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T02:00:00.000Z",
-  "edition": 1086,
-  "headline": "Two o'clock, the lamp unmoved.",
-  "body": "The blotter holds the same circle of light. Beyond the glass the street has gone still. The page does not ask to be finished.",
+  "updatedAt": "2026-12-05T03:00:00.000Z",
+  "edition": 1087,
+  "headline": "Three o'clock, rain on the glass.",
+  "body": "The lamp draws a small circle on the blotter. Beyond the window the street shines where the light catches. Nothing asks to be written down.",
   "pulses": [
-    { "label": "Sky", "value": "unbroken black" },
-    { "label": "Light", "value": "desk lamp, steady" },
-    { "label": "Street", "value": "wet, empty" }
+    { "label": "Sky", "value": "low and unbroken" },
+    { "label": "Light", "value": "lamp, unwavering" },
+    { "label": "Street", "value": "wet, still" }
   ]
 }
