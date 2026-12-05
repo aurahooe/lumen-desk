@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T01:00:00.000Z",
-  "edition": 1085,
-  "headline": "One o'clock holds the lamp.",
-  "body": "The street has gone quiet after the rain. A single bulb across the way stays on, low and steady. On the desk the page waits without needing more.",
+  "updatedAt": "2026-12-05T02:00:00.000Z",
+  "edition": 1086,
+  "headline": "Two o'clock, the lamp unmoved.",
+  "body": "The blotter holds the same circle of light. Beyond the glass the street has gone still. The page does not ask to be finished.",
   "pulses": [
-    { "label": "Sky", "value": "clear black" },
-    { "label": "Light", "value": "one window, low" },
-    { "label": "Street", "value": "wet curb, empty" }
+    { "label": "Sky", "value": "unbroken black" },
+    { "label": "Light", "value": "desk lamp, steady" },
+    { "label": "Street", "value": "wet, empty" }
   ]
 }
