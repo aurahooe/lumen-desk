@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T13:01:00.000Z",
-  "edition": 1094,
-  "headline": "One. The desk is clear.",
-  "body": "Someone has stacked the papers. A single leaf rests on the sill. The clock hand moves without sound.",
+  "updatedAt": "2026-12-05T14:00:00.000Z",
+  "edition": 1095,
+  "headline": "Light settles on the empty chair.",
+  "body": "A cup has cooled on the desk. The street below moves in fragments. No one has entered since the last note.",
   "pulses": [
-    { "label": "Sky", "value": "thin cloud, high" },
-    { "label": "Mood", "value": "unhurried" },
-    { "label": "Light", "value": "flat across the page" }
+    { "label": "Sky", "value": "high, pale blue" },
+    { "label": "Mood", "value": "measured" },
+    { "label": "Light", "value": "slanting from the west" }
   ]
 }
