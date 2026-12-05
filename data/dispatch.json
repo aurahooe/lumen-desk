@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T10:00:00.000Z",
-  "edition": 1093,
-  "headline": "Ten. The street is waking.",
-  "body": "A bicycle leans against the lamp post. Someone has left a cup on the step. The light is still low enough to feel private.",
+  "updatedAt": "2026-12-05T13:01:00.000Z",
+  "edition": 1094,
+  "headline": "One. The desk is clear.",
+  "body": "Someone has stacked the papers. A single leaf rests on the sill. The clock hand moves without sound.",
   "pulses": [
-    { "label": "Sky", "value": "clearing, high and pale" },
-    { "label": "Street", "value": "one cyclist, slow" },
-    { "label": "Light", "value": "longer shadows now" }
+    { "label": "Sky", "value": "thin cloud, high" },
+    { "label": "Mood", "value": "unhurried" },
+    { "label": "Light", "value": "flat across the page" }
   ]
 }
