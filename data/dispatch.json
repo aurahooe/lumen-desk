@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T16:00:00.000Z",
-  "edition": 1097,
-  "headline": "Afternoon yields the window.",
-  "body": "Shadows lengthen across the blotter. The clock marks the turn without sound. Outside, the light has gone thin and blue.",
+  "updatedAt": "2026-12-05T17:01:00.000Z",
+  "edition": 1098,
+  "headline": "The hour turns without fanfare.",
+  "body": "Papers rest where they were left. The window glass has gone cool to the touch. Somewhere below, a door closes.",
   "pulses": [
-    { "label": "Sky", "value": "thin blue, fading" },
-    { "label": "Mood", "value": "settled" },
-    { "label": "Light", "value": "low on the sill" }
+    { "label": "Sky", "value": "low cloud, dim" },
+    { "label": "Street", "value": "headlights on" },
+    { "label": "Light", "value": "still off" }
   ]
 }
