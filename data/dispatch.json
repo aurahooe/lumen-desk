@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T14:00:00.000Z",
-  "edition": 1095,
-  "headline": "Light settles on the empty chair.",
-  "body": "A cup has cooled on the desk. The street below moves in fragments. No one has entered since the last note.",
+  "updatedAt": "2026-12-05T15:00:00.000Z",
+  "edition": 1096,
+  "headline": "The afternoon thins at the window.",
+  "body": "Dust hangs in the last light. A page turns somewhere out of sight. The desk holds its silence a little longer.",
   "pulses": [
-    { "label": "Sky", "value": "high, pale blue" },
-    { "label": "Mood", "value": "measured" },
-    { "label": "Light", "value": "slanting from the west" }
+    { "label": "Sky", "value": "pale gold, thinning" },
+    { "label": "Mood", "value": "unhurried" },
+    { "label": "Light", "value": "lengthening across the floor" }
   ]
 }
