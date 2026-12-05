@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T09:00:00.000Z",
-  "edition": 1092,
-  "headline": "Nine. Soft light, no traffic.",
-  "body": "The kettle is cold again. A curtain shifts in the flat opposite. The day has not yet asked for anything.",
+  "updatedAt": "2026-12-05T10:00:00.000Z",
+  "edition": 1093,
+  "headline": "Ten. The street is waking.",
+  "body": "A bicycle leans against the lamp post. Someone has left a cup on the step. The light is still low enough to feel private.",
   "pulses": [
-    { "label": "Sky", "value": "pale, with thin cloud" },
-    { "label": "Street", "value": "empty, still damp" },
-    { "label": "Light", "value": "one lamp in the window" }
+    { "label": "Sky", "value": "clearing, high and pale" },
+    { "label": "Street", "value": "one cyclist, slow" },
+    { "label": "Light", "value": "longer shadows now" }
   ]
 }
