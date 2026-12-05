@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T00:00:00.000Z",
-  "edition": 1084,
-  "headline": "Midnight keeps the last lamp.",
-  "body": "The street below is empty of footsteps. A single window across the way stays lit, then dims. Paper on the desk holds the hour without comment.",
+  "updatedAt": "2026-12-05T01:00:00.000Z",
+  "edition": 1085,
+  "headline": "One o'clock holds the lamp.",
+  "body": "The street has gone quiet after the rain. A single bulb across the way stays on, low and steady. On the desk the page waits without needing more.",
   "pulses": [
-    { "label": "Sky", "value": "overcast black" },
-    { "label": "Light", "value": "one window, then none" },
-    { "label": "Street", "value": "empty curb" }
+    { "label": "Sky", "value": "clear black" },
+    { "label": "Light", "value": "one window, low" },
+    { "label": "Street", "value": "wet curb, empty" }
   ]
 }
