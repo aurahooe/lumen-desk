@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T07:00:00.000Z",
-  "edition": 1090,
-  "headline": "Seven. Paper bag on the curb.",
-  "body": "The first bus has passed. A window opposite stays dark. The desk lamp was switched off without ceremony.",
+  "updatedAt": "2026-12-05T08:00:00.000Z",
+  "edition": 1091,
+  "headline": "Eight. Milk gone, radio low.",
+  "body": "The kettle cooled an hour ago. Across the street a single window holds light. No one has stepped out yet.",
   "pulses": [
-    { "label": "Sky", "value": "low light, no cloud" },
-    { "label": "Street", "value": "one figure, paper bag" },
-    { "label": "Light", "value": "lamp cold" }
+    { "label": "Sky", "value": "thin cloud, low sun" },
+    { "label": "Street", "value": "wet flags, empty" },
+    { "label": "Light", "value": "one window still on" }
   ]
 }
