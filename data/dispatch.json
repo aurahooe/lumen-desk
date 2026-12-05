@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T05:00:00.000Z",
-  "edition": 1088,
-  "headline": "Five o'clock, before the first light.",
-  "body": "The blotter is clear now. A faint grey begins at the edge of the buildings. The room keeps the last of the night.",
+  "updatedAt": "2026-12-05T06:00:31.000Z",
+  "edition": 1089,
+  "headline": "Six o'clock. The first cars.",
+  "body": "A single window lights across the street. The blotter takes the grey without comment. Somewhere a kettle clicks on.",
   "pulses": [
-    { "label": "Sky", "value": "dark with a thin pale rim" },
-    { "label": "Mood", "value": "still, held" },
-    { "label": "Street", "value": "one set of headlights, then none" }
+    { "label": "Sky", "value": "pale edge widening" },
+    { "label": "Street", "value": "two cars, then a bus" },
+    { "label": "Light", "value": "desk lamp still on" }
   ]
 }
