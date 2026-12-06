@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T04:00:00.000Z",
-  "edition": 1103,
-  "headline": "Four o’clock finds the desk unchanged.",
-  "body": "Steam lifts once from the cup and vanishes. Outside the glass the street holds its single light. Nothing has been written yet.",
+  "updatedAt": "2026-12-06T05:00:00.000Z",
+  "edition": 1104,
+  "headline": "Five o’clock holds the desk still.",
+  "body": "The lamp has not moved since the last hour. A single car passes below and does not return. The page remains blank.",
   "pulses": [
-    { "label": "Sky", "value": "clear and cold" },
-    { "label": "Street", "value": "wet asphalt, one car" },
+    { "label": "Sky", "value": "clear, pre-dawn" },
+    { "label": "Street", "value": "wet, empty" },
     { "label": "Light", "value": "lamp steady on paper" }
   ]
 }
