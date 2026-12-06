@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T02:00:47.000Z",
-  "edition": 1101,
-  "headline": "Steam lifts from a cooling cup.",
-  "body": "The desk lamp keeps its small amber circle. Outside, the streetlight holds steady over empty pavement. A radiator ticks once and falls silent.",
+  "updatedAt": "2026-12-06T03:00:00.000Z",
+  "edition": 1102,
+  "headline": "Three o’clock holds the room.",
+  "body": "The lamp’s circle has not moved. A single car passes and leaves the street darker. The paper under the hand stays blank.",
   "pulses": [
-    { "label": "Sky", "value": "overcast black" },
-    { "label": "Street", "value": "wet curb" },
-    { "label": "Light", "value": "desk lamp amber" }
+    { "label": "Sky", "value": "low cloud" },
+    { "label": "Street", "value": "empty asphalt" },
+    { "label": "Light", "value": "lamp still amber" }
   ]
 }
