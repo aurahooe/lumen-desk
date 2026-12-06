@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T17:01:00.000Z",
-  "edition": 1098,
-  "headline": "The hour turns without fanfare.",
-  "body": "Papers rest where they were left. The window glass has gone cool to the touch. Somewhere below, a door closes.",
+  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "edition": 1099,
+  "headline": "The night settles its weight.",
+  "body": "A radiator ticks once, then stops. The streetlight holds a small circle of yellow. Somewhere a window goes dark.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, dim" },
-    { "label": "Street", "value": "headlights on" },
-    { "label": "Light", "value": "still off" }
+    { "label": "Sky", "value": "clear, stars faint" },
+    { "label": "Street", "value": "quiet asphalt" },
+    { "label": "Light", "value": "low amber" }
   ]
 }
