@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T14:01:00.000Z",
-  "edition": 1108,
-  "headline": "Fourteen keeps the page open.",
-  "body": "The lamp stays off. Across the glass the cloud is unbroken. A cup sits where it was left.",
+  "updatedAt": "2026-12-06T16:00:00.000Z",
+  "edition": 1109,
+  "headline": "Four holds the glass still.",
+  "body": "The cloud has not broken. A car passes once and does not return. The cup remains where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "low and unbroken" },
-    { "label": "Street", "value": "Sunday thin" },
-    { "label": "Light", "value": "window grey, lamp cold" }
+    { "label": "Sky", "value": "one unbroken sheet" },
+    { "label": "Street", "value": "thinner still" },
+    { "label": "Light", "value": "lower by a degree" }
   ]
 }
