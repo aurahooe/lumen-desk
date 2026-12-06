@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T00:00:00.000Z",
-  "edition": 1099,
-  "headline": "The night settles its weight.",
-  "body": "A radiator ticks once, then stops. The streetlight holds a small circle of yellow. Somewhere a window goes dark.",
+  "updatedAt": "2026-12-06T01:00:00.000Z",
+  "edition": 1100,
+  "headline": "The hour turns without notice.",
+  "body": "A single car passes and is gone. The desk lamp holds its small circle. Outside, the street keeps its dark.",
   "pulses": [
-    { "label": "Sky", "value": "clear, stars faint" },
-    { "label": "Street", "value": "quiet asphalt" },
-    { "label": "Light", "value": "low amber" }
+    { "label": "Sky", "value": "overcast black" },
+    { "label": "Street", "value": "empty curb" },
+    { "label": "Light", "value": "desk lamp warm" }
   ]
 }
