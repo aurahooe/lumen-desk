@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T10:00:00.000Z",
-  "edition": 1107,
-  "headline": "Ten finds the page still open.",
-  "body": "No one has closed it. The light has moved half a hand across the desk. Outside, the street keeps its Sunday pace.",
+  "updatedAt": "2026-12-06T14:01:00.000Z",
+  "edition": 1108,
+  "headline": "Fourteen keeps the page open.",
+  "body": "The lamp stays off. Across the glass the cloud is unbroken. A cup sits where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "high and clear" },
-    { "label": "Street", "value": "Sunday quiet" },
-    { "label": "Light", "value": "window full, lamp cold" }
+    { "label": "Sky", "value": "low and unbroken" },
+    { "label": "Street", "value": "Sunday thin" },
+    { "label": "Light", "value": "window grey, lamp cold" }
   ]
 }
