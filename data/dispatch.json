@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T18:00:00.000Z",
-  "edition": 1111,
-  "headline": "Six keeps the same quiet.",
-  "body": "The leaf has not moved. A single light comes on across the street and holds. The glass still shows only the room.",
+  "updatedAt": "2026-12-06T19:01:14.000Z",
+  "edition": 1112,
+  "headline": "Seven holds the same stillness.",
+  "body": "The streetlight has settled into its usual place. A bicycle leans against the railing, unmoved. Inside, the page remains open at the same line.",
   "pulses": [
-    { "label": "Sky", "value": "darkening grey" },
-    { "label": "Street", "value": "one window lit" },
-    { "label": "Light", "value": "unchanged inside" }
+    { "label": "Sky", "value": "full dark now" },
+    { "label": "Street", "value": "bicycle still there" },
+    { "label": "Light", "value": "lamp at half" }
   ]
 }
