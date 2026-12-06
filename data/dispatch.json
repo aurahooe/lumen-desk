@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T08:01:04.000Z",
-  "edition": 1106,
-  "headline": "Eight finds the desk unchanged.",
-  "body": "The hour turns and the room does not. A thin light crosses the sill. The street below remains empty of footsteps.",
+  "updatedAt": "2026-12-06T10:00:00.000Z",
+  "edition": 1107,
+  "headline": "Ten finds the page still open.",
+  "body": "No one has closed it. The light has moved half a hand across the desk. Outside, the street keeps its Sunday pace.",
   "pulses": [
-    { "label": "Sky", "value": "pale gray, holding" },
-    { "label": "Street", "value": "empty, still" },
-    { "label": "Light", "value": "sill low, lamp dark" }
+    { "label": "Sky", "value": "high and clear" },
+    { "label": "Street", "value": "Sunday quiet" },
+    { "label": "Light", "value": "window full, lamp cold" }
   ]
 }
