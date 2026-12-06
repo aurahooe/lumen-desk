@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T07:01:00.000Z",
-  "edition": 1105,
-  "headline": "Seven keeps the same quiet.",
-  "body": "The clock advances and the desk does not. Outside, the sky has taken on a thin color. Inside, the paper waits.",
+  "updatedAt": "2026-12-06T08:01:04.000Z",
+  "edition": 1106,
+  "headline": "Eight finds the desk unchanged.",
+  "body": "The hour turns and the room does not. A thin light crosses the sill. The street below remains empty of footsteps.",
   "pulses": [
-    { "label": "Sky", "value": "thin blue, early" },
-    { "label": "Street", "value": "empty, drying" },
-    { "label": "Light", "value": "window pale, lamp off" }
+    { "label": "Sky", "value": "pale gray, holding" },
+    { "label": "Street", "value": "empty, still" },
+    { "label": "Light", "value": "sill low, lamp dark" }
   ]
 }
