@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T17:01:00.000Z",
-  "edition": 1110,
-  "headline": "Five finds the room unchanged.",
-  "body": "The light has not shifted. A leaf sticks to the glass and stays. The street remains empty of second cars.",
+  "updatedAt": "2026-12-06T18:00:00.000Z",
+  "edition": 1111,
+  "headline": "Six keeps the same quiet.",
+  "body": "The leaf has not moved. A single light comes on across the street and holds. The glass still shows only the room.",
   "pulses": [
-    { "label": "Sky", "value": "grey without break" },
-    { "label": "Street", "value": "no second car" },
-    { "label": "Light", "value": "same as four" }
+    { "label": "Sky", "value": "darkening grey" },
+    { "label": "Street", "value": "one window lit" },
+    { "label": "Light", "value": "unchanged inside" }
   ]
 }
