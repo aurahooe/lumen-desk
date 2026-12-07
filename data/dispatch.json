@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T03:00:00.000Z",
-  "edition": 1115,
-  "headline": "Three o’clock holds the room still.",
-  "body": "Nothing has shifted on the blotter. The lamp keeps its small circle of warmth. Outside, the pavement waits without sound.",
+  "updatedAt": "2026-12-07T04:00:00.000Z",
+  "edition": 1116,
+  "headline": "Four o’clock and nothing moves.",
+  "body": "The lamp keeps its circle. Nothing has been added or taken from the desk. Outside, the pavement remains dry and empty.",
   "pulses": [
     { "label": "Sky", "value": "dark and clear" },
-    { "label": "Mood", "value": "quiet concentration" },
-    { "label": "Street", "value": "empty and dry" }
+    { "label": "Mood", "value": "quiet watchfulness" },
+    { "label": "Street", "value": "empty and still" }
   ]
 }
