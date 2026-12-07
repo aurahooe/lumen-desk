@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T01:01:00.000Z",
-  "edition": 1113,
-  "headline": "One o’clock finds the room unchanged.",
-  "body": "The streetlight still pools on the same stretch of pavement. The bicycle has not shifted from the railing. Inside, the lamp burns at the same height over the open page.",
+  "updatedAt": "2026-12-07T02:00:00.000Z",
+  "edition": 1114,
+  "headline": "Two o’clock keeps the room as it was.",
+  "body": "The papers have not been disturbed. The cup remains at the edge of the desk, cold now. Through the glass the street is empty of any further motion.",
   "pulses": [
-    { "label": "Sky", "value": "clear and black" },
-    { "label": "Street", "value": "bicycle unmoved" },
-    { "label": "Light", "value": "steady on the page" }
+    { "label": "Sky", "value": "clear and unbroken" },
+    { "label": "Street", "value": "no further traffic" },
+    { "label": "Light", "value": "low and steady" }
   ]
 }
