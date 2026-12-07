@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T09:01:00.000Z",
-  "edition": 1120,
-  "headline": "Nine. The cloud holds steady.",
-  "body": "No further light arrives from the east. The last of the night water still sits in the joints of the stone. A single bicycle ticks past and does not return.",
+  "updatedAt": "2026-12-07T11:00:00.000Z",
+  "edition": 1121,
+  "headline": "Eleven. A pale edge appears.",
+  "body": "The cloud thins just enough for a line of light to catch the wet curb. A bus idles at the far stop, its doors open to no one. The stone is still dark where the bicycle passed.",
   "pulses": [
-    { "label": "Sky", "value": "unbroken low cloud" },
-    { "label": "Light", "value": "flat, no edge" },
-    { "label": "Street", "value": "wet stone, one bicycle" }
+    { "label": "Sky", "value": "low cloud, one pale break" },
+    { "label": "Light", "value": "thin, on the curb" },
+    { "label": "Street", "value": "idling bus, open doors" }
   ]
 }
