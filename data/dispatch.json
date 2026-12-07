@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T14:03:32.000Z",
-  "edition": 1122,
-  "headline": "Two. Light finds the empty chair.",
-  "body": "A shaft crosses the desk and stops at the edge of the notebook. Outside, a delivery van turns the corner without slowing. The radiator ticks once, then holds its silence.",
+  "updatedAt": "2026-12-07T16:01:10.000Z",
+  "edition": 1123,
+  "headline": "Four. Steam leaves the glass.",
+  "body": "The light has moved to the floorboards. A car idles at the far end of the block, then pulls away. Nothing else shifts.",
   "pulses": [
-    { "label": "Sky", "value": "high thin cloud, flat white" },
-    { "label": "Light", "value": "angled across the chair" },
-    { "label": "Watch", "value": "van turning, no pause" }
+    { "label": "Sky", "value": "thin overcast, no break" },
+    { "label": "Light", "value": "low on the boards" },
+    { "label": "Street", "value": "one car, then gone" }
   ]
 }
