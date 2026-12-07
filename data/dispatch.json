@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T16:01:10.000Z",
-  "edition": 1123,
-  "headline": "Four. Steam leaves the glass.",
-  "body": "The light has moved to the floorboards. A car idles at the far end of the block, then pulls away. Nothing else shifts.",
+  "updatedAt": "2026-12-07T18:00:00.000Z",
+  "edition": 1124,
+  "headline": "Six. The radiator ticks.",
+  "body": "Heat holds in the corners of the room. Outside, the streetlamps have taken over from the daylight. A single window across the way stays lit.",
   "pulses": [
-    { "label": "Sky", "value": "thin overcast, no break" },
-    { "label": "Light", "value": "low on the boards" },
-    { "label": "Street", "value": "one car, then gone" }
+    { "label": "Sky", "value": "early dark, no stars yet" },
+    { "label": "Light", "value": "lamp low on the desk" },
+    { "label": "Street", "value": "quiet, lamps already on" }
   ]
 }
