@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T04:00:00.000Z",
-  "edition": 1116,
-  "headline": "Four o’clock and nothing moves.",
-  "body": "The lamp keeps its circle. Nothing has been added or taken from the desk. Outside, the pavement remains dry and empty.",
+  "updatedAt": "2026-12-07T05:00:00.000Z",
+  "edition": 1117,
+  "headline": "Five o’clock. The lamp does not move.",
+  "body": "Nothing has been added to the desk. The paper remains where it was placed. Outside, the pavement stays empty under the streetlamp.",
   "pulses": [
     { "label": "Sky", "value": "dark and clear" },
-    { "label": "Mood", "value": "quiet watchfulness" },
-    { "label": "Street", "value": "empty and still" }
+    { "label": "Mood", "value": "settled quiet" },
+    { "label": "Street", "value": "empty under lamp" }
   ]
 }
