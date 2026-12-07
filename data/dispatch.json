@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T06:00:00.000Z",
-  "edition": 1118,
-  "headline": "Six o’clock. Rain finds the glass.",
-  "body": "The lamp still holds its place. A thin sheet of water moves across the window. No one has stepped onto the pavement yet.",
+  "updatedAt": "2026-12-07T07:01:00.000Z",
+  "edition": 1119,
+  "headline": "Seven. The mist thins eastward.",
+  "body": "A pale light finds the edge of the cloud. The window still carries last hour’s water. Somewhere below, a single door closes.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, steady rain" },
-    { "label": "Mood", "value": "damp and still" },
-    { "label": "Street", "value": "wet, empty under lamp" }
+    { "label": "Sky", "value": "low cloud lifting, pale east" },
+    { "label": "Light", "value": "first grey of morning" },
+    { "label": "Street", "value": "wet stone, one door shut" }
   ]
 }
