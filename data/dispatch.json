@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T07:01:00.000Z",
-  "edition": 1119,
-  "headline": "Seven. The mist thins eastward.",
-  "body": "A pale light finds the edge of the cloud. The window still carries last hour’s water. Somewhere below, a single door closes.",
+  "updatedAt": "2026-12-07T09:01:00.000Z",
+  "edition": 1120,
+  "headline": "Nine. The cloud holds steady.",
+  "body": "No further light arrives from the east. The last of the night water still sits in the joints of the stone. A single bicycle ticks past and does not return.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud lifting, pale east" },
-    { "label": "Light", "value": "first grey of morning" },
-    { "label": "Street", "value": "wet stone, one door shut" }
+    { "label": "Sky", "value": "unbroken low cloud" },
+    { "label": "Light", "value": "flat, no edge" },
+    { "label": "Street", "value": "wet stone, one bicycle" }
   ]
 }
