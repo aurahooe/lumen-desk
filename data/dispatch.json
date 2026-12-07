@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T05:00:00.000Z",
-  "edition": 1117,
-  "headline": "Five o’clock. The lamp does not move.",
-  "body": "Nothing has been added to the desk. The paper remains where it was placed. Outside, the pavement stays empty under the streetlamp.",
+  "updatedAt": "2026-12-07T06:00:00.000Z",
+  "edition": 1118,
+  "headline": "Six o’clock. Rain finds the glass.",
+  "body": "The lamp still holds its place. A thin sheet of water moves across the window. No one has stepped onto the pavement yet.",
   "pulses": [
-    { "label": "Sky", "value": "dark and clear" },
-    { "label": "Mood", "value": "settled quiet" },
-    { "label": "Street", "value": "empty under lamp" }
+    { "label": "Sky", "value": "low cloud, steady rain" },
+    { "label": "Mood", "value": "damp and still" },
+    { "label": "Street", "value": "wet, empty under lamp" }
   ]
 }
