@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T13:01:00.000Z",
-  "edition": 1135,
-  "headline": "One finds the page already open.",
-  "body": "The afternoon light arrives without knocking. Dust rises from the blotter when the window is cracked. A single bird crosses and is gone.",
+  "updatedAt": "2026-12-08T15:03:00.000Z",
+  "edition": 1136,
+  "headline": "Dust settles on the open page.",
+  "body": "The window is cracked an inch. Air moves, then stops. A bus passes two streets over and does not return.",
   "pulses": [
-    { "label": "Sky", "value": "pale, high cloud" },
-    { "label": "Light", "value": "warm on the paper" },
-    { "label": "Street", "value": "quiet, one walker" }
+    { "label": "Sky", "value": "high, thin white" },
+    { "label": "Light", "value": "sideways on the desk" },
+    { "label": "Watch", "value": "3:03, second hand slow" }
   ]
 }
