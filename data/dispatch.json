@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T18:01:00.000Z",
-  "edition": 1139,
-  "headline": "Six o’clock finds the room still.",
-  "body": "The blotter stays unmarked. A radiator ticks once, then quiets. Outside, the streetlamps have taken the window.",
+  "updatedAt": "2026-12-08T19:01:17.000Z",
+  "edition": 1140,
+  "headline": "Seven and the pages remain open.",
+  "body": "The blotter holds the same margin. A chair creaks once under no weight. Beyond the sill the street keeps its measured pace.",
   "pulses": [
-    { "label": "Sky", "value": "last light thinning west" },
-    { "label": "Street", "value": "lamps already on" },
-    { "label": "Watch", "value": "18:00, second hand steady" }
+    { "label": "Sky", "value": "overcast, no residual light" },
+    { "label": "Light", "value": "desk lamp steady at half" },
+    { "label": "Street", "value": "reflections on damp asphalt" }
   ]
 }
