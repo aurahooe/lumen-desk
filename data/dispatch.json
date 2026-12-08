@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T10:00:00.000Z",
-  "edition": 1133,
-  "headline": "Ten clears the lower glass.",
-  "body": "A thin line of melt runs down the pane. The desk lamp remains unlit. Somewhere a radiator ticks once and settles.",
+  "updatedAt": "2026-12-08T11:00:00.000Z",
+  "edition": 1134,
+  "headline": "Eleven rests on the open page.",
+  "body": "Frost has left the lower pane. The desk holds a thin rectangle of light. A car passes once and does not return.",
   "pulses": [
-    { "label": "Sky", "value": "high, almost white" },
-    { "label": "Light", "value": "daylight on the table" },
-    { "label": "Street", "value": "empty, frost thinning" }
+    { "label": "Sky", "value": "clear, pale blue" },
+    { "label": "Light", "value": "sharp on the blotter" },
+    { "label": "Street", "value": "dry, sparse traffic" }
   ]
 }
