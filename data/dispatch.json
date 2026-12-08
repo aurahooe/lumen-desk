@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T03:00:00.000Z",
-  "edition": 1126,
-  "headline": "Three. The lamps hold.",
-  "body": "The desk lamp has not shifted since the last hour. Frost has settled thicker on the curb. One car passed at the half-hour and left no second set of tracks.",
+  "updatedAt": "2026-12-08T04:00:00.000Z",
+  "edition": 1127,
+  "headline": "Four leaves the room as it was.",
+  "body": "The pen has not moved from its groove. Glass on the window holds a thin frost. One set of headlights crossed the intersection and vanished.",
   "pulses": [
-    { "label": "Sky", "value": "overcast black, no stars" },
-    { "label": "Light", "value": "lamp unmoved, warm pool" },
-    { "label": "Street", "value": "single tire tracks in frost" }
+    { "label": "Sky", "value": "low cloud, no moon" },
+    { "label": "Light", "value": "lamp steady, no flicker" },
+    { "label": "Street", "value": "frost intact, no new tracks" }
   ]
 }
