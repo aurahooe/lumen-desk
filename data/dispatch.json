@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T09:00:00.000Z",
-  "edition": 1132,
-  "headline": "Nine holds the quiet.",
-  "body": "Frost remains on the lower panes. The top sheet has not moved since the last turn. A single bird crosses the sky and is gone.",
+  "updatedAt": "2026-12-08T10:00:00.000Z",
+  "edition": 1133,
+  "headline": "Ten clears the lower glass.",
+  "body": "A thin line of melt runs down the pane. The desk lamp remains unlit. Somewhere a radiator ticks once and settles.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high" },
-    { "label": "Light", "value": "soft from the east" },
-    { "label": "Street", "value": "quiet, frost on asphalt" }
+    { "label": "Sky", "value": "high, almost white" },
+    { "label": "Light", "value": "daylight on the table" },
+    { "label": "Street", "value": "empty, frost thinning" }
   ]
 }
