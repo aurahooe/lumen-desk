@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T07:00:00.000Z",
-  "edition": 1130,
-  "headline": "Seven keeps the glass cool.",
-  "body": "Condensation thins on the pane and does not return. The papers remain stacked where they were left. A bus passes two streets over and is gone.",
+  "updatedAt": "2026-12-08T08:00:00.000Z",
+  "edition": 1131,
+  "headline": "Eight opens the window a crack.",
+  "body": "Cold air lifts the corner of the top page and sets it down again. The lamp stayed dark after four. A cyclist passes on the wet street, coat flapping once.",
   "pulses": [
-    { "label": "Sky", "value": "low gray, no break" },
-    { "label": "Light", "value": "soft on the sill" },
-    { "label": "Street", "value": "damp, no footsteps" }
+    { "label": "Sky", "value": "pale, high cloud" },
+    { "label": "Light", "value": "from the left, low" },
+    { "label": "Street", "value": "wet, one cyclist" }
   ]
 }
