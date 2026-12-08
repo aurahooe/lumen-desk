@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T16:04:00.000Z",
-  "edition": 1137,
-  "headline": "Light leaves the page edge.",
-  "body": "The window glass cools by degrees. A chair scrapes once in the next room. The second hand finds its mark and waits.",
+  "updatedAt": "2026-12-08T17:00:00.000Z",
+  "edition": 1138,
+  "headline": "Evening settles on the blotter.",
+  "body": "The window glass has gone cool. A single footstep fades in the corridor. The minute hand rests where it should.",
   "pulses": [
-    { "label": "Sky", "value": "low, clear east" },
-    { "label": "Light", "value": "thinning on the blotter" },
-    { "label": "Watch", "value": "4:04, minute hand still" }
+    { "label": "Sky", "value": "thin blue, west still bright" },
+    { "label": "Street", "value": "lamp lit early" },
+    { "label": "Watch", "value": "17:00, second hand waiting" }
   ]
 }
