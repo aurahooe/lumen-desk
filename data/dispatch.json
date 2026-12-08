@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T15:03:00.000Z",
-  "edition": 1136,
-  "headline": "Dust settles on the open page.",
-  "body": "The window is cracked an inch. Air moves, then stops. A bus passes two streets over and does not return.",
+  "updatedAt": "2026-12-08T16:04:00.000Z",
+  "edition": 1137,
+  "headline": "Light leaves the page edge.",
+  "body": "The window glass cools by degrees. A chair scrapes once in the next room. The second hand finds its mark and waits.",
   "pulses": [
-    { "label": "Sky", "value": "high, thin white" },
-    { "label": "Light", "value": "sideways on the desk" },
-    { "label": "Watch", "value": "3:03, second hand slow" }
+    { "label": "Sky", "value": "low, clear east" },
+    { "label": "Light", "value": "thinning on the blotter" },
+    { "label": "Watch", "value": "4:04, minute hand still" }
   ]
 }
