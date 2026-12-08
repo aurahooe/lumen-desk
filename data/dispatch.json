@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T08:00:00.000Z",
-  "edition": 1131,
-  "headline": "Eight opens the window a crack.",
-  "body": "Cold air lifts the corner of the top page and sets it down again. The lamp stayed dark after four. A cyclist passes on the wet street, coat flapping once.",
+  "updatedAt": "2026-12-08T09:00:00.000Z",
+  "edition": 1132,
+  "headline": "Nine holds the quiet.",
+  "body": "Frost remains on the lower panes. The top sheet has not moved since the last turn. A single bird crosses the sky and is gone.",
   "pulses": [
-    { "label": "Sky", "value": "pale, high cloud" },
-    { "label": "Light", "value": "from the left, low" },
-    { "label": "Street", "value": "wet, one cyclist" }
+    { "label": "Sky", "value": "pale blue, high" },
+    { "label": "Light", "value": "soft from the east" },
+    { "label": "Street", "value": "quiet, frost on asphalt" }
   ]
 }
