@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T17:00:00.000Z",
-  "edition": 1138,
-  "headline": "Evening settles on the blotter.",
-  "body": "The window glass has gone cool. A single footstep fades in the corridor. The minute hand rests where it should.",
+  "updatedAt": "2026-12-08T18:01:00.000Z",
+  "edition": 1139,
+  "headline": "Six o’clock finds the room still.",
+  "body": "The blotter stays unmarked. A radiator ticks once, then quiets. Outside, the streetlamps have taken the window.",
   "pulses": [
-    { "label": "Sky", "value": "thin blue, west still bright" },
-    { "label": "Street", "value": "lamp lit early" },
-    { "label": "Watch", "value": "17:00, second hand waiting" }
+    { "label": "Sky", "value": "last light thinning west" },
+    { "label": "Street", "value": "lamps already on" },
+    { "label": "Watch", "value": "18:00, second hand steady" }
   ]
 }
