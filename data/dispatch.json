@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T06:00:00.000Z",
-  "edition": 1129,
-  "headline": "First light on the wet asphalt.",
-  "body": "The clouds thin enough for a pale wash across the rooftops. One car’s taillights recede down the avenue. The lamp on the desk remains unlit.",
+  "updatedAt": "2026-12-08T07:00:00.000Z",
+  "edition": 1130,
+  "headline": "Seven keeps the glass cool.",
+  "body": "Condensation thins on the pane and does not return. The papers remain stacked where they were left. A bus passes two streets over and is gone.",
   "pulses": [
-    { "label": "Sky", "value": "thin cloud, pale wash" },
-    { "label": "Light", "value": "early ambient, lamp dark" },
-    { "label": "Street", "value": "damp sheen, single car gone" }
+    { "label": "Sky", "value": "low gray, no break" },
+    { "label": "Light", "value": "soft on the sill" },
+    { "label": "Street", "value": "damp, no footsteps" }
   ]
 }
