@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T02:00:00.000Z",
-  "edition": 1125,
-  "headline": "Two. The room keeps watch.",
-  "body": "The radiator has settled into silence. Papers rest where the evening left them. Through the window the street holds its frost under the lamps.",
+  "updatedAt": "2026-12-08T03:00:00.000Z",
+  "edition": 1126,
+  "headline": "Three. The lamps hold.",
+  "body": "The desk lamp has not shifted since the last hour. Frost has settled thicker on the curb. One car passed at the half-hour and left no second set of tracks.",
   "pulses": [
-    { "label": "Sky", "value": "deep black, few stars" },
-    { "label": "Light", "value": "desk lamp unmoved" },
-    { "label": "Street", "value": "empty, frost on the curb" }
+    { "label": "Sky", "value": "overcast black, no stars" },
+    { "label": "Light", "value": "lamp unmoved, warm pool" },
+    { "label": "Street", "value": "single tire tracks in frost" }
   ]
 }
