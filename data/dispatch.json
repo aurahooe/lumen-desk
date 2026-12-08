@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T04:00:00.000Z",
-  "edition": 1127,
-  "headline": "Four leaves the room as it was.",
-  "body": "The pen has not moved from its groove. Glass on the window holds a thin frost. One set of headlights crossed the intersection and vanished.",
+  "updatedAt": "2026-12-08T05:00:00.000Z",
+  "edition": 1128,
+  "headline": "Five keeps the desk dark.",
+  "body": "The lamp remains off. A thin wind shifts the bare branch once, then stills. No headlights have crossed the intersection since the last hour.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, no moon" },
-    { "label": "Light", "value": "lamp steady, no flicker" },
-    { "label": "Street", "value": "frost intact, no new tracks" }
+    { "label": "Sky", "value": "full cloud, no stars" },
+    { "label": "Light", "value": "ambient gray, lamp unlit" },
+    { "label": "Street", "value": "wet sheen, no traffic" }
   ]
 }
