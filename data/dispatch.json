@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T19:01:17.000Z",
-  "edition": 1140,
-  "headline": "Seven and the pages remain open.",
-  "body": "The blotter holds the same margin. A chair creaks once under no weight. Beyond the sill the street keeps its measured pace.",
+  "updatedAt": "2026-12-08T20:00:00.000Z",
+  "edition": 1141,
+  "headline": "Eight and the margin holds.",
+  "body": "A single page turns of its own weight. The radiator ticks once then settles. Outside, a late bus slides past without stopping.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, no residual light" },
-    { "label": "Light", "value": "desk lamp steady at half" },
-    { "label": "Street", "value": "reflections on damp asphalt" }
+    { "label": "Sky", "value": "dark blue, thin cloud" },
+    { "label": "Light", "value": "lamp at three-quarters, no flicker" },
+    { "label": "Street", "value": "wet pavement, sparse headlights" }
   ]
 }
