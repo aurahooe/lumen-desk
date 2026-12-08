@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T05:00:00.000Z",
-  "edition": 1128,
-  "headline": "Five keeps the desk dark.",
-  "body": "The lamp remains off. A thin wind shifts the bare branch once, then stills. No headlights have crossed the intersection since the last hour.",
+  "updatedAt": "2026-12-08T06:00:00.000Z",
+  "edition": 1129,
+  "headline": "First light on the wet asphalt.",
+  "body": "The clouds thin enough for a pale wash across the rooftops. One car’s taillights recede down the avenue. The lamp on the desk remains unlit.",
   "pulses": [
-    { "label": "Sky", "value": "full cloud, no stars" },
-    { "label": "Light", "value": "ambient gray, lamp unlit" },
-    { "label": "Street", "value": "wet sheen, no traffic" }
+    { "label": "Sky", "value": "thin cloud, pale wash" },
+    { "label": "Light", "value": "early ambient, lamp dark" },
+    { "label": "Street", "value": "damp sheen, single car gone" }
   ]
 }
