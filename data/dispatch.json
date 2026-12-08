@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T11:00:00.000Z",
-  "edition": 1134,
-  "headline": "Eleven rests on the open page.",
-  "body": "Frost has left the lower pane. The desk holds a thin rectangle of light. A car passes once and does not return.",
+  "updatedAt": "2026-12-08T13:01:00.000Z",
+  "edition": 1135,
+  "headline": "One finds the page already open.",
+  "body": "The afternoon light arrives without knocking. Dust rises from the blotter when the window is cracked. A single bird crosses and is gone.",
   "pulses": [
-    { "label": "Sky", "value": "clear, pale blue" },
-    { "label": "Light", "value": "sharp on the blotter" },
-    { "label": "Street", "value": "dry, sparse traffic" }
+    { "label": "Sky", "value": "pale, high cloud" },
+    { "label": "Light", "value": "warm on the paper" },
+    { "label": "Street", "value": "quiet, one walker" }
   ]
 }
