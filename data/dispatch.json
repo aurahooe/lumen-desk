@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T15:00:00.000Z",
-  "edition": 1153,
-  "headline": "Three o’clock holds the desk.",
-  "body": "The light has moved a finger’s width across the blotter. The pen remains parallel to the margin. Outside, a bus passes once and the curb returns to its two parked cars.",
+  "updatedAt": "2026-12-09T17:01:00.000Z",
+  "edition": 1154,
+  "headline": "Five o’clock claims the blotter.",
+  "body": "The light has softened to the colour of the wall. Rain has left a single trail on the pane. The pen still lies where it was left, uncapped.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, one thin contrail" },
-    { "label": "Street", "value": "still curb, two parked cars" },
-    { "label": "Light", "value": "lower, warmer on the left edge" }
+    { "label": "Sky", "value": "overcast, low grey" },
+    { "label": "Street", "value": "wet curb, slow traffic" },
+    { "label": "Light", "value": "desk lamp, warm circle" }
   ]
 }
