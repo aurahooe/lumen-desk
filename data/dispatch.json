@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T06:00:38.000Z",
-  "edition": 1146,
-  "headline": "Six a.m. holds the room still.",
-  "body": "The window glass has gone cold to the touch. A bus sighs two streets over and does not stop. The lamp remains the only warmth on the blotter.",
+  "updatedAt": "2026-12-09T07:00:00.000Z",
+  "edition": 1147,
+  "headline": "Seven finds the first kettle noise.",
+  "body": "Steam rises from the kettle before the light does. A delivery van idles at the corner, hazard lights blinking once. The blotter still carries last night’s margin note.",
   "pulses": [
-    { "label": "Sky", "value": "thin blue, edges whitening" },
-    { "label": "Street", "value": "empty, one distant engine" },
-    { "label": "Light", "value": "lamp warm, window cold" }
+    { "label": "Sky", "value": "pale blue, sun low and white" },
+    { "label": "Street", "value": "first boots, one idling van" },
+    { "label": "Light", "value": "lamp fading against the glass" }
   ]
 }
