@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T08:00:00.000Z",
-  "edition": 1148,
-  "headline": "Eight turns the lamp fully off.",
-  "body": "The window takes the work the lamp left. Steam from the second cup clouds the glass for a moment, then clears. On the blotter the margin note from seven is already drying.",
+  "updatedAt": "2026-12-09T10:00:00.000Z",
+  "edition": 1149,
+  "headline": "Ten keeps the lamp where it is.",
+  "body": "Steam has left the glass. A bicycle ticks past on the street without a bell. The note from seven holds its place on the blotter.",
   "pulses": [
-    { "label": "Sky", "value": "high white, thin cloud edge" },
-    { "label": "Street", "value": "footsteps only, van gone" },
+    { "label": "Sky", "value": "clear, sun on upper brick" },
+    { "label": "Street", "value": "one bicycle, no bell" },
     { "label": "Light", "value": "window full, lamp dark" }
   ]
 }
