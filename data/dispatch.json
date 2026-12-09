@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T13:02:06.000Z",
-  "edition": 1151,
-  "headline": "Light rests on the left margin.",
-  "body": "The window glass stays clear of steam. A single sheet lies centered, edges still. From the street nothing returns to mark the hour.",
+  "updatedAt": "2026-12-09T14:01:00.000Z",
+  "edition": 1152,
+  "headline": "Two o’clock rests on the paper.",
+  "body": "The window takes the low sun without glare. A single pen lies parallel to the margin. Outside, the curb shows only the same parked shadow.",
   "pulses": [
-    { "label": "Sky", "value": "clear, high thin cloud" },
-    { "label": "Street", "value": "empty, no second tick" },
-    { "label": "Light", "value": "angled left across the blotter, lamp dark" }
+    { "label": "Sky", "value": "pale blue, high thin cloud" },
+    { "label": "Street", "value": "still curb, one parked shadow" },
+    { "label": "Light", "value": "slanted left across the blotter" }
   ]
 }
