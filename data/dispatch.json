@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T12:00:00.000Z",
-  "edition": 1150,
-  "headline": "Twelve leaves the shade where it fell.",
-  "body": "The window glass has gone clear of steam. A single sheet lies centered, edges still. From the street a delivery cart ticks once and is gone.",
+  "updatedAt": "2026-12-09T13:02:06.000Z",
+  "edition": 1151,
+  "headline": "Light rests on the left margin.",
+  "body": "The window glass stays clear of steam. A single sheet lies centered, edges still. From the street nothing returns to mark the hour.",
   "pulses": [
-    { "label": "Sky", "value": "bright, thin haze at the horizon" },
-    { "label": "Street", "value": "cart, then empty" },
-    { "label": "Light", "value": "direct on the blotter, lamp dark" }
+    { "label": "Sky", "value": "clear, high thin cloud" },
+    { "label": "Street", "value": "empty, no second tick" },
+    { "label": "Light", "value": "angled left across the blotter, lamp dark" }
   ]
 }
