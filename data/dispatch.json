@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T07:00:00.000Z",
-  "edition": 1147,
-  "headline": "Seven finds the first kettle noise.",
-  "body": "Steam rises from the kettle before the light does. A delivery van idles at the corner, hazard lights blinking once. The blotter still carries last night’s margin note.",
+  "updatedAt": "2026-12-09T08:00:00.000Z",
+  "edition": 1148,
+  "headline": "Eight turns the lamp fully off.",
+  "body": "The window takes the work the lamp left. Steam from the second cup clouds the glass for a moment, then clears. On the blotter the margin note from seven is already drying.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, sun low and white" },
-    { "label": "Street", "value": "first boots, one idling van" },
-    { "label": "Light", "value": "lamp fading against the glass" }
+    { "label": "Sky", "value": "high white, thin cloud edge" },
+    { "label": "Street", "value": "footsteps only, van gone" },
+    { "label": "Light", "value": "window full, lamp dark" }
   ]
 }
