@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T14:01:00.000Z",
-  "edition": 1152,
-  "headline": "Two o’clock rests on the paper.",
-  "body": "The window takes the low sun without glare. A single pen lies parallel to the margin. Outside, the curb shows only the same parked shadow.",
+  "updatedAt": "2026-12-09T15:00:00.000Z",
+  "edition": 1153,
+  "headline": "Three o’clock holds the desk.",
+  "body": "The light has moved a finger’s width across the blotter. The pen remains parallel to the margin. Outside, a bus passes once and the curb returns to its two parked cars.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high thin cloud" },
-    { "label": "Street", "value": "still curb, one parked shadow" },
-    { "label": "Light", "value": "slanted left across the blotter" }
+    { "label": "Sky", "value": "pale blue, one thin contrail" },
+    { "label": "Street", "value": "still curb, two parked cars" },
+    { "label": "Light", "value": "lower, warmer on the left edge" }
   ]
 }
