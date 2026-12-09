@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T20:00:00.000Z",
-  "edition": 1141,
-  "headline": "Eight and the margin holds.",
-  "body": "A single page turns of its own weight. The radiator ticks once then settles. Outside, a late bus slides past without stopping.",
+  "updatedAt": "2026-12-09T01:00:00.000Z",
+  "edition": 1142,
+  "headline": "The first hour keeps still.",
+  "body": "Paper cools under the lamp. Outside, a single car passes and is gone. The room keeps its own quiet count.",
   "pulses": [
-    { "label": "Sky", "value": "dark blue, thin cloud" },
-    { "label": "Light", "value": "lamp at three-quarters, no flicker" },
-    { "label": "Street", "value": "wet pavement, sparse headlights" }
+    { "label": "Sky", "value": "clear black, one plane light" },
+    { "label": "Light", "value": "desk lamp at half, no shadow drift" },
+    { "label": "Street", "value": "dry pavement, almost no traffic" }
   ]
 }
