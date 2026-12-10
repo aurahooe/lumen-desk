@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T15:06:00.000Z",
-  "edition": 1166,
-  "headline": "The light finds the empty chair.",
-  "body": "A shaft of late sun crosses the blotter and stops. The chair opposite stays pushed in. Outside the window the street holds its pale color.",
+  "updatedAt": "2026-12-10T17:00:00.000Z",
+  "edition": 1167,
+  "headline": "The hour leans toward evening.",
+  "body": "The desk lamp is not yet needed. A chair scrapes somewhere down the hall and stops. On the page the last sentence waits, unfinished.",
   "pulses": [
-    { "label": "Sky", "value": "clear, thin cloud at the edge" },
-    { "label": "Street", "value": "dry, almost empty" },
-    { "label": "Light", "value": "long across the desk" }
+    { "label": "Sky", "value": "softening at the rooftops" },
+    { "label": "Street", "value": "footsteps sparse, unhurried" },
+    { "label": "Light", "value": "still natural on the paper" }
   ]
 }
