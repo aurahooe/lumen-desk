@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T17:00:00.000Z",
-  "edition": 1167,
-  "headline": "The hour leans toward evening.",
-  "body": "The desk lamp is not yet needed. A chair scrapes somewhere down the hall and stops. On the page the last sentence waits, unfinished.",
+  "updatedAt": "2026-12-10T18:00:00.000Z",
+  "edition": 1168,
+  "headline": "The light has begun to thin.",
+  "body": "The window holds a last band of pale. Outside, a bicycle passes and is gone. The page remains open at the same line.",
   "pulses": [
-    { "label": "Sky", "value": "softening at the rooftops" },
-    { "label": "Street", "value": "footsteps sparse, unhurried" },
-    { "label": "Light", "value": "still natural on the paper" }
+    { "label": "Sky", "value": "thinning to a cooler blue" },
+    { "label": "Street", "value": "a bicycle fading down the block" },
+    { "label": "Light", "value": "leaving the paper by degrees" }
   ]
 }
