@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T08:01:00.000Z",
-  "edition": 1162,
-  "headline": "Eight finds the desk already set.",
-  "body": "Steam thins above the cup left from the night. The page stays open where the hand last left it. Frost holds its thin line along the curb.",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "edition": 1163,
+  "headline": "Nine moves the shadow one degree.",
+  "body": "The cup has cooled to the room. A pencil lies where the last note ended. Light reaches only the near corner of the desk.",
   "pulses": [
-    { "label": "Sky", "value": "high, thin cloud" },
-    { "label": "Street", "value": "still, frost-edged" },
-    { "label": "Light", "value": "low across the table" }
+    { "label": "Sky", "value": "thin, unbroken" },
+    { "label": "Mood", "value": "held, unhurried" },
+    { "label": "Light", "value": "corner of the page" }
   ]
 }
