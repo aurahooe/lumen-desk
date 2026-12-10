@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T20:00:00.000Z",
-  "edition": 1171,
-  "headline": "The lamp finds its circle",
-  "body": "Evening has settled fully now. The window holds a thin reflection of the desk lamp, and the street below has gone quiet between the last buses. A page stays open, waiting for the next mark.",
+  "updatedAt": "2026-12-10T21:00:00.000Z",
+  "edition": 1172,
+  "headline": "Night settles on the desk",
+  "body": "The lamp keeps its small circle. Outside, the street has thinned to occasional lights and the last of the rain drying on the pavement. A sentence waits, unfinished, under the steady light.",
   "pulses": [
-    { "label": "Light", "value": "soft circle on the paper" },
-    { "label": "Street", "value": "footsteps sparse past eight" },
-    { "label": "Sky", "value": "dark above the rooftops" }
+    { "label": "Light", "value": "warm pool on the page" },
+    { "label": "Street", "value": "wet asphalt, sparse headlights" },
+    { "label": "Sky", "value": "clear and dark past the roofs" }
   ]
 }
