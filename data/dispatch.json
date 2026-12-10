@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T19:00:00.000Z",
-  "edition": 1170,
-  "headline": "The hour turns under a rising wind",
-  "body": "London’s evening has settled into a steady wind that rattles the window once and moves on. The desk lamp holds its circle while the street outside stays quiet under cloud. No new slips arrived for the public table this hour, so the page remains open for whatever comes next.",
+  "updatedAt": "2026-12-10T20:00:00.000Z",
+  "edition": 1171,
+  "headline": "The lamp finds its circle",
+  "body": "Evening has settled fully now. The window holds a thin reflection of the desk lamp, and the street below has gone quiet between the last buses. A page stays open, waiting for the next mark.",
   "pulses": [
-    { "label": "Wind", "value": "19 km/h, gusts higher" },
-    { "label": "Sky", "value": "mostly cloudy" },
-    { "label": "Air", "value": "10°C, feels like 5" }
+    { "label": "Light", "value": "soft circle on the paper" },
+    { "label": "Street", "value": "footsteps sparse past eight" },
+    { "label": "Sky", "value": "dark above the rooftops" }
   ]
 }
