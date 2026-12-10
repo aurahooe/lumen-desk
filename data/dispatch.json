@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T02:00:00.000Z",
-  "edition": 1157,
-  "headline": "Two a.m. leaves everything where it is.",
-  "body": "The sheet of paper has not been turned. Outside, the wet asphalt holds no moving light. The lamp's circle remains fixed on the far wall.",
+  "updatedAt": "2026-12-10T03:00:00.000Z",
+  "edition": 1158,
+  "headline": "Three o'clock keeps the same silence.",
+  "body": "The lamp still draws its circle on the wall. Outside the window the street remains empty, the asphalt still wet from earlier. No car has passed; the paper stays unturned.",
   "pulses": [
-    { "label": "Sky", "value": "black, clear" },
+    { "label": "Sky", "value": "black, no stars visible" },
     { "label": "Street", "value": "wet, still empty" },
-    { "label": "Light", "value": "small circle, unmoving" }
+    { "label": "Light", "value": "fixed circle on the wall" }
   ]
 }
