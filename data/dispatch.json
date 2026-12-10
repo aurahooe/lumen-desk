@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T05:00:00.000Z",
-  "edition": 1160,
-  "headline": "Five o’clock, the lamp unmoved.",
-  "body": "The window has cooled another degree. A single car passes, lights brief against the wet asphalt. The page stays open where it was left.",
+  "updatedAt": "2026-12-10T07:01:48.000Z",
+  "edition": 1161,
+  "headline": "Seven leaves the page open.",
+  "body": "Light arrives at the glass before the street wakes. One frost line marks the curb. The lamp continues, smaller now against the window.",
   "pulses": [
-    { "label": "Sky", "value": "pale at the rim" },
-    { "label": "Street", "value": "damp, undisturbed" },
-    { "label": "Light", "value": "steady on the desk" }
+    { "label": "Sky", "value": "pale, unbroken" },
+    { "label": "Street", "value": "empty, frost-lined" },
+    { "label": "Light", "value": "window over the lamp" }
   ]
 }
