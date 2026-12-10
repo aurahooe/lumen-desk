@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T03:00:00.000Z",
-  "edition": 1158,
-  "headline": "Three o'clock keeps the same silence.",
-  "body": "The lamp still draws its circle on the wall. Outside the window the street remains empty, the asphalt still wet from earlier. No car has passed; the paper stays unturned.",
+  "updatedAt": "2026-12-10T04:00:00.000Z",
+  "edition": 1159,
+  "headline": "Four o’clock, the lamp unmoved.",
+  "body": "Outside, the asphalt keeps its earlier sheen. No footsteps have crossed it. Inside, the page remains open at the same line.",
   "pulses": [
-    { "label": "Sky", "value": "black, no stars visible" },
-    { "label": "Street", "value": "wet, still empty" },
-    { "label": "Light", "value": "fixed circle on the wall" }
+    { "label": "Sky", "value": "black, starless" },
+    { "label": "Street", "value": "wet, undisturbed" },
+    { "label": "Light", "value": "fixed on the wall" }
   ]
 }
