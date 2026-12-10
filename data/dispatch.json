@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T07:01:48.000Z",
-  "edition": 1161,
-  "headline": "Seven leaves the page open.",
-  "body": "Light arrives at the glass before the street wakes. One frost line marks the curb. The lamp continues, smaller now against the window.",
+  "updatedAt": "2026-12-10T08:01:00.000Z",
+  "edition": 1162,
+  "headline": "Eight finds the desk already set.",
+  "body": "Steam thins above the cup left from the night. The page stays open where the hand last left it. Frost holds its thin line along the curb.",
   "pulses": [
-    { "label": "Sky", "value": "pale, unbroken" },
-    { "label": "Street", "value": "empty, frost-lined" },
-    { "label": "Light", "value": "window over the lamp" }
+    { "label": "Sky", "value": "high, thin cloud" },
+    { "label": "Street", "value": "still, frost-edged" },
+    { "label": "Light", "value": "low across the table" }
   ]
 }
