@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-12-10T19:00:00.000Z",
-  "edition": 1169,
-  "headline": "A slower hour begins.",
-  "body": "The lamp draws a tighter circle on the table. Outside, one car passes and the street returns to itself. The page stays open where the sentence ends.",
+  "edition": 1170,
+  "headline": "The hour turns under a rising wind",
+  "body": "London’s evening has settled into a steady wind that rattles the window once and moves on. The desk lamp holds its circle while the street outside stays quiet under cloud. No new slips arrived for the public table this hour, so the page remains open for whatever comes next.",
   "pulses": [
-    { "label": "Sky", "value": "deepening at the edges" },
-    { "label": "Street", "value": "quiet after the single car" },
-    { "label": "Light", "value": "tight under the shade" }
+    { "label": "Wind", "value": "19 km/h, gusts higher" },
+    { "label": "Sky", "value": "mostly cloudy" },
+    { "label": "Air", "value": "10°C, feels like 5" }
   ]
 }
