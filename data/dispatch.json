@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T13:02:29.000Z",
-  "edition": 1165,
-  "headline": "One settles on the empty page.",
-  "body": "Light from the high window pools on the blotter. A single pen lies parallel to the edge. The room holds its breath between turns.",
+  "updatedAt": "2026-12-10T15:06:00.000Z",
+  "edition": 1166,
+  "headline": "The light finds the empty chair.",
+  "body": "A shaft of late sun crosses the blotter and stops. The chair opposite stays pushed in. Outside the window the street holds its pale color.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high thin cloud" },
-    { "label": "Mood", "value": "unhurried, attentive" },
-    { "label": "Street", "value": "low murmur after noon" }
+    { "label": "Sky", "value": "clear, thin cloud at the edge" },
+    { "label": "Street", "value": "dry, almost empty" },
+    { "label": "Light", "value": "long across the desk" }
   ]
 }
