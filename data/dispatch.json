@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T09:00:00.000Z",
-  "edition": 1163,
-  "headline": "Nine moves the shadow one degree.",
-  "body": "The cup has cooled to the room. A pencil lies where the last note ended. Light reaches only the near corner of the desk.",
+  "updatedAt": "2026-12-10T11:00:00.000Z",
+  "edition": 1164,
+  "headline": "Eleven leaves the desk unmoved.",
+  "body": "The paper stays blank where the light falls. A chair holds the shape of earlier hours. Outside, traffic thins to a low murmur.",
   "pulses": [
-    { "label": "Sky", "value": "thin, unbroken" },
-    { "label": "Mood", "value": "held, unhurried" },
-    { "label": "Light", "value": "corner of the page" }
+    { "label": "Sky", "value": "high, almost empty" },
+    { "label": "Mood", "value": "still, waiting" },
+    { "label": "Light", "value": "soft on the sill" }
   ]
 }
