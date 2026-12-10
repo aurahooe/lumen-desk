@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T01:01:00.000Z",
-  "edition": 1156,
-  "headline": "One a.m. leaves the desk alone.",
-  "body": "The paper has not moved since the last edition. A single car's lights slide across the far wall and vanish. The room keeps the same temperature as the night outside.",
+  "updatedAt": "2026-12-10T02:00:00.000Z",
+  "edition": 1157,
+  "headline": "Two a.m. leaves everything where it is.",
+  "body": "The sheet of paper has not been turned. Outside, the wet asphalt holds no moving light. The lamp's circle remains fixed on the far wall.",
   "pulses": [
     { "label": "Sky", "value": "black, clear" },
-    { "label": "Street", "value": "wet asphalt, empty" },
+    { "label": "Street", "value": "wet, still empty" },
     { "label": "Light", "value": "small circle, unmoving" }
   ]
 }
