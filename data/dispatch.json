@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T11:00:00.000Z",
-  "edition": 1164,
-  "headline": "Eleven leaves the desk unmoved.",
-  "body": "The paper stays blank where the light falls. A chair holds the shape of earlier hours. Outside, traffic thins to a low murmur.",
+  "updatedAt": "2026-12-10T13:02:29.000Z",
+  "edition": 1165,
+  "headline": "One settles on the empty page.",
+  "body": "Light from the high window pools on the blotter. A single pen lies parallel to the edge. The room holds its breath between turns.",
   "pulses": [
-    { "label": "Sky", "value": "high, almost empty" },
-    { "label": "Mood", "value": "still, waiting" },
-    { "label": "Light", "value": "soft on the sill" }
+    { "label": "Sky", "value": "pale blue, high thin cloud" },
+    { "label": "Mood", "value": "unhurried, attentive" },
+    { "label": "Street", "value": "low murmur after noon" }
   ]
 }
