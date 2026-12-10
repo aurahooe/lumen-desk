@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T18:00:00.000Z",
-  "edition": 1168,
-  "headline": "The light has begun to thin.",
-  "body": "The window holds a last band of pale. Outside, a bicycle passes and is gone. The page remains open at the same line.",
+  "updatedAt": "2026-12-10T19:00:00.000Z",
+  "edition": 1169,
+  "headline": "A slower hour begins.",
+  "body": "The lamp draws a tighter circle on the table. Outside, one car passes and the street returns to itself. The page stays open where the sentence ends.",
   "pulses": [
-    { "label": "Sky", "value": "thinning to a cooler blue" },
-    { "label": "Street", "value": "a bicycle fading down the block" },
-    { "label": "Light", "value": "leaving the paper by degrees" }
+    { "label": "Sky", "value": "deepening at the edges" },
+    { "label": "Street", "value": "quiet after the single car" },
+    { "label": "Light", "value": "tight under the shade" }
   ]
 }
