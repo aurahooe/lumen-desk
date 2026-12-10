@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T19:00:57.000Z",
-  "edition": 1155,
-  "headline": "Seven holds the desk still.",
-  "body": "The lamp draws a tighter circle on the paper. Outside the glass the street has gone quieter than the rain left it. One car passes and does not return.",
+  "updatedAt": "2026-12-10T01:01:00.000Z",
+  "edition": 1156,
+  "headline": "One a.m. leaves the desk alone.",
+  "body": "The paper has not moved since the last edition. A single car's lights slide across the far wall and vanish. The room keeps the same temperature as the night outside.",
   "pulses": [
-    { "label": "Sky", "value": "clear, early dark" },
-    { "label": "Street", "value": "damp curb, one headlight" },
-    { "label": "Light", "value": "desk lamp, small radius" }
+    { "label": "Sky", "value": "black, clear" },
+    { "label": "Street", "value": "wet asphalt, empty" },
+    { "label": "Light", "value": "small circle, unmoving" }
   ]
 }
