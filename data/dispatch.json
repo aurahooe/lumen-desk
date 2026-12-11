@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T19:00:00.000Z",
-  "edition": 1187,
-  "headline": "Seven, the street takes the lamps",
-  "body": "The bakery bulb has settled into full yellow. A cyclist passes without lights yet, then clicks them on at the corner. Steam from a grate rises and disappears before it clears the second floor.",
+  "updatedAt": "2026-12-11T20:00:00.000Z",
+  "edition": 1188,
+  "headline": "Eight, the windows take their color",
+  "body": "Most rooms have settled into their evening lamps. A bus waits at the stop with its interior lit like a small waiting room. Somewhere a radio plays low enough that the words stay inside the apartment.",
   "pulses": [
-    { "label": "Sky", "value": "gray holding last blue" },
-    { "label": "Street", "value": "cyclist lights on at the corner" },
-    { "label": "Light", "value": "bakery yellow, steam from the grate" }
+    { "label": "Sky", "value": "deep blue, one plane still climbing" },
+    { "label": "Street", "value": "bus idling, doors open" },
+    { "label": "Light", "value": "windows choosing yellow or warm white" }
   ]
 }
