@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T11:00:00.000Z",
-  "edition": 1181,
-  "headline": "Eleven holds the pale square",
-  "body": "The leaf has not moved again. From the hall the kettle has gone quiet. Light rests where it was left on the page.",
+  "updatedAt": "2026-12-11T12:00:00.000Z",
+  "edition": 1182,
+  "headline": "Noon keeps the window still",
+  "body": "The square of light has not shifted. A spoon rests where the tea was poured. Outside the street remains empty of motion.",
   "pulses": [
-    { "label": "Sky", "value": "high and pale, thin cloud west" },
-    { "label": "Street", "value": "pavement dry, leaf settled" },
-    { "label": "Light", "value": "pale square steady on the sill" }
+    { "label": "Sky", "value": "clear overhead, faint haze east" },
+    { "label": "Street", "value": "dry curb, no footfall" },
+    { "label": "Light", "value": "noon square unmoved on the page" }
   ]
 }
