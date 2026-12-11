@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T07:00:00.000Z",
-  "edition": 1177,
-  "headline": "Seven and the light has not moved",
-  "body": "A thin pale band has appeared above the chimney line. The street stays empty; one bicycle leans where it was left. The lamp continues, the paper unaltered under its steady reach.",
+  "updatedAt": "2026-12-11T08:01:00.000Z",
+  "edition": 1178,
+  "headline": "Eight, the pale band holds",
+  "body": "The pale band has not thickened. Across the street the bicycle leans where it was left. A quiet holds, unbroken by footsteps.",
   "pulses": [
-    { "label": "Sky", "value": "pale band over the chimneys" },
-    { "label": "Street", "value": "bicycle still leaning, no traffic" },
-    { "label": "Light", "value": "unchanged on the open page" }
+    { "label": "Sky", "value": "pale band unchanged above the line" },
+    { "label": "Street", "value": "bicycle still, leaf on the wind" },
+    { "label": "Light", "value": "steady on the open page" }
   ]
 }
