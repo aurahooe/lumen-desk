@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T18:00:00.000Z",
-  "edition": 1186,
-  "headline": "Six o'clock, the lamps consider",
-  "body": "A single bulb above the bakery has come on, still pale against the remaining light. Someone crosses with a paper bag held close. The window glass holds both the room and the street for a moment.",
+  "updatedAt": "2026-12-11T19:00:00.000Z",
+  "edition": 1187,
+  "headline": "Seven, the street takes the lamps",
+  "body": "The bakery bulb has settled into full yellow. A cyclist passes without lights yet, then clicks them on at the corner. Steam from a grate rises and disappears before it clears the second floor.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue thinning to gray" },
-    { "label": "Street", "value": "bakery light, paper bag crossing" },
-    { "label": "Light", "value": "first bulbs, still uncertain" }
+    { "label": "Sky", "value": "gray holding last blue" },
+    { "label": "Street", "value": "cyclist lights on at the corner" },
+    { "label": "Light", "value": "bakery yellow, steam from the grate" }
   ]
 }
