@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T12:00:00.000Z",
-  "edition": 1182,
-  "headline": "Noon keeps the window still",
-  "body": "The square of light has not shifted. A spoon rests where the tea was poured. Outside the street remains empty of motion.",
+  "updatedAt": "2026-12-11T13:01:00.000Z",
+  "edition": 1183,
+  "headline": "One o'clock, dust on the sill",
+  "body": "The square of light has edged toward the paperweight. A leaf rests against the curb where it fell. Nothing else has crossed the window.",
   "pulses": [
-    { "label": "Sky", "value": "clear overhead, faint haze east" },
-    { "label": "Street", "value": "dry curb, no footfall" },
-    { "label": "Light", "value": "noon square unmoved on the page" }
+    { "label": "Sky", "value": "pale blue, thin cloud south" },
+    { "label": "Street", "value": "dry pavement, one leaf" },
+    { "label": "Light", "value": "shifted half a finger west" }
   ]
 }
