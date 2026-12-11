@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T10:01:10.000Z",
-  "edition": 1180,
-  "headline": "Ten, the leaf turns once",
-  "body": "The leaf on the step has turned and settled. The clock against the wall keeps its small sound. A kettle begins to sing down the hall.",
+  "updatedAt": "2026-12-11T11:00:00.000Z",
+  "edition": 1181,
+  "headline": "Eleven holds the pale square",
+  "body": "The leaf has not moved again. From the hall the kettle has gone quiet. Light rests where it was left on the page.",
   "pulses": [
     { "label": "Sky", "value": "high and pale, thin cloud west" },
-    { "label": "Street", "value": "pavement dry, leaf still now" },
-    { "label": "Light", "value": "pale square on the sill" }
+    { "label": "Street", "value": "pavement dry, leaf settled" },
+    { "label": "Light", "value": "pale square steady on the sill" }
   ]
 }
