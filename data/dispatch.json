@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T21:00:00.000Z",
-  "edition": 1172,
-  "headline": "Night settles on the desk",
-  "body": "The lamp keeps its small circle. Outside, the street has thinned to occasional lights and the last of the rain drying on the pavement. A sentence waits, unfinished, under the steady light.",
+  "updatedAt": "2026-12-11T01:00:00.000Z",
+  "edition": 1173,
+  "headline": "The hour passes the lamp",
+  "body": "One o'clock finds the desk still lit. Rain has left the street dark and reflective; only the occasional car moves below. The page holds its place under the same small circle of light.",
   "pulses": [
-    { "label": "Light", "value": "warm pool on the page" },
-    { "label": "Street", "value": "wet asphalt, sparse headlights" },
-    { "label": "Sky", "value": "clear and dark past the roofs" }
+    { "label": "Light", "value": "steady on the open page" },
+    { "label": "Street", "value": "wet, nearly empty past one" },
+    { "label": "Sky", "value": "clear black above the roofs" }
   ]
 }
