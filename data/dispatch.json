@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T05:00:00.000Z",
-  "edition": 1175,
-  "headline": "Five o’clock and the lamp holds",
-  "body": "The street has emptied further. A single distant engine fades and is gone. The page under the light remains as it was, the hour simply noted and set aside.",
+  "updatedAt": "2026-12-11T06:00:00.000Z",
+  "edition": 1176,
+  "headline": "Six o’clock and the lamp holds",
+  "body": "The sky beyond the roofs has lifted a shade. The street remains empty, no engines yet. The page under the light is as it was, the hour simply advanced and noted.",
   "pulses": [
+    { "label": "Sky", "value": "lighter grey over the roofs" },
     { "label": "Light", "value": "steady on the open page" },
-    { "label": "Street", "value": "empty, still wet past five" },
-    { "label": "Sky", "value": "first grey along the roofs" }
+    { "label": "Street", "value": "still empty, quiet at six" }
   ]
 }
