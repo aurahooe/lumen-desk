@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T16:01:00.000Z",
-  "edition": 1185,
-  "headline": "Four o'clock, the window cools",
-  "body": "The light has left the paperweight and sits on the far edge of the desk. Outside, a delivery van idles with its side door open. The room keeps the earlier warmth for a little while longer.",
+  "updatedAt": "2026-12-11T18:00:00.000Z",
+  "edition": 1186,
+  "headline": "Six o'clock, the lamps consider",
+  "body": "A single bulb above the bakery has come on, still pale against the remaining light. Someone crosses with a paper bag held close. The window glass holds both the room and the street for a moment.",
   "pulses": [
-    { "label": "Sky", "value": "soft gray, low cloud thickening" },
-    { "label": "Street", "value": "van idling, door ajar" },
-    { "label": "Light", "value": "cooler, pulled to the right" }
+    { "label": "Sky", "value": "pale blue thinning to gray" },
+    { "label": "Street", "value": "bakery light, paper bag crossing" },
+    { "label": "Light", "value": "first bulbs, still uncertain" }
   ]
 }
