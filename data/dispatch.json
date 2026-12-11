@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T15:01:00.000Z",
-  "edition": 1184,
-  "headline": "Three o'clock, dust on the sill",
-  "body": "The square of light has moved past the paperweight. A bicycle leans against the railing, still. Nothing else has crossed the window.",
+  "updatedAt": "2026-12-11T16:01:00.000Z",
+  "edition": 1185,
+  "headline": "Four o'clock, the window cools",
+  "body": "The light has left the paperweight and sits on the far edge of the desk. Outside, a delivery van idles with its side door open. The room keeps the earlier warmth for a little while longer.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high thin cloud" },
-    { "label": "Street", "value": "quiet curb, one bicycle" },
-    { "label": "Light", "value": "lower by a finger, warmer" }
+    { "label": "Sky", "value": "soft gray, low cloud thickening" },
+    { "label": "Street", "value": "van idling, door ajar" },
+    { "label": "Light", "value": "cooler, pulled to the right" }
   ]
 }
