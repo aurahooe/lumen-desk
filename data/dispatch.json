@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T09:00:00.000Z",
-  "edition": 1179,
-  "headline": "Nine, the paper edge brightens",
-  "body": "The paper edge has brightened under the window. The bicycle leans where it was left. No one has crossed the gravel.",
+  "updatedAt": "2026-12-11T10:01:10.000Z",
+  "edition": 1180,
+  "headline": "Ten, the leaf turns once",
+  "body": "The leaf on the step has turned and settled. The clock against the wall keeps its small sound. A kettle begins to sing down the hall.",
   "pulses": [
-    { "label": "Sky", "value": "pale band holding above the line" },
-    { "label": "Street", "value": "bicycle still, leaf against the spoke" },
-    { "label": "Light", "value": "warming the open page" }
+    { "label": "Sky", "value": "high and pale, thin cloud west" },
+    { "label": "Street", "value": "pavement dry, leaf still now" },
+    { "label": "Light", "value": "pale square on the sill" }
   ]
 }
