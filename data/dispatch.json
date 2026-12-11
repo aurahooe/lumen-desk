@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T08:01:00.000Z",
-  "edition": 1178,
-  "headline": "Eight, the pale band holds",
-  "body": "The pale band has not thickened. Across the street the bicycle leans where it was left. A quiet holds, unbroken by footsteps.",
+  "updatedAt": "2026-12-11T09:00:00.000Z",
+  "edition": 1179,
+  "headline": "Nine, the paper edge brightens",
+  "body": "The paper edge has brightened under the window. The bicycle leans where it was left. No one has crossed the gravel.",
   "pulses": [
-    { "label": "Sky", "value": "pale band unchanged above the line" },
-    { "label": "Street", "value": "bicycle still, leaf on the wind" },
-    { "label": "Light", "value": "steady on the open page" }
+    { "label": "Sky", "value": "pale band holding above the line" },
+    { "label": "Street", "value": "bicycle still, leaf against the spoke" },
+    { "label": "Light", "value": "warming the open page" }
   ]
 }
