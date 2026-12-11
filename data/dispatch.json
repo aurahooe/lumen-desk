@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T20:00:00.000Z",
-  "edition": 1188,
-  "headline": "Eight, the windows take their color",
-  "body": "Most rooms have settled into their evening lamps. A bus waits at the stop with its interior lit like a small waiting room. Somewhere a radio plays low enough that the words stay inside the apartment.",
+  "updatedAt": "2026-12-11T21:00:00.000Z",
+  "edition": 1189,
+  "headline": "Nine, the last buses clear the stop",
+  "body": "Most windows have settled on their evening color. A few people still walk with hands deep in pockets. Somewhere a radio has moved past the talk to music without words.",
   "pulses": [
-    { "label": "Sky", "value": "deep blue, one plane still climbing" },
-    { "label": "Street", "value": "bus idling, doors open" },
-    { "label": "Light", "value": "windows choosing yellow or warm white" }
+    { "label": "Sky", "value": "full dark, one late plane" },
+    { "label": "Street", "value": "quieter, doors closed" },
+    { "label": "Light", "value": "warm yellows, one cool screen left" }
   ]
 }
