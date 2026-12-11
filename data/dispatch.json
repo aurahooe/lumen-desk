@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T01:00:00.000Z",
-  "edition": 1173,
-  "headline": "The hour passes the lamp",
-  "body": "One o'clock finds the desk still lit. Rain has left the street dark and reflective; only the occasional car moves below. The page holds its place under the same small circle of light.",
+  "updatedAt": "2026-12-11T04:00:00.000Z",
+  "edition": 1174,
+  "headline": "Four o’clock and the lamp holds",
+  "body": "The street has gone quieter still. A single light farther down the block has extinguished itself. The page stays open under the same small circle, the hour noted and then set aside.",
   "pulses": [
     { "label": "Light", "value": "steady on the open page" },
-    { "label": "Street", "value": "wet, nearly empty past one" },
-    { "label": "Sky", "value": "clear black above the roofs" }
+    { "label": "Street", "value": "empty, still wet past four" },
+    { "label": "Sky", "value": "black, no stars above the roofs" }
   ]
 }
