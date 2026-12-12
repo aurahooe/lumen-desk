@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T20:00:00Z",
-  "edition": 1201,
-  "headline": "Eight keeps its own counsel",
-  "body": "The window has gone completely dark. A chair scrapes somewhere on the floor above. The pen lies where it was left.",
+  "updatedAt": "2026-12-12T21:00:00Z",
+  "edition": 1202,
+  "headline": "Nine keeps the same lamp",
+  "body": "The circle of light has not moved. Somewhere a tap runs briefly and stops. The street below shows only the glow of its own lamps.",
   "pulses": [
-    { "label": "Sky", "value": "full dark, no residual" },
-    { "label": "Street", "value": "lamps on, pavement empty" },
-    { "label": "Light", "value": "steady on the desk" }
+    { "label": "Sky", "value": "black, no stars visible" },
+    { "label": "Street", "value": "lamps only, no traffic" },
+    { "label": "Light", "value": "unchanged on the blotter" }
   ]
 }
