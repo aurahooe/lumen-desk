@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T10:00:00.000Z",
-  "edition": 1195,
-  "headline": "Ten, the leaf has not shifted",
-  "body": "Sun clears the upper frame. The small leaf stays on the tire. The desk holds the same cup, steam gone.",
+  "updatedAt": "2026-12-12T12:00:52Z",
+  "edition": 1196,
+  "headline": "Noon, the leaf holds",
+  "body": "Sun sits high above the frame. The small leaf has not moved from the tire. The cup on the desk is cold now, rim catching light.",
   "pulses": [
-    { "label": "Sky", "value": "clear, sun high" },
-    { "label": "Street", "value": "none passing" },
-    { "label": "Light", "value": "full on the desk" }
+    { "label": "Sky", "value": "clear, overhead" },
+    { "label": "Street", "value": "empty, faint engine" },
+    { "label": "Light", "value": "sharp on the rim" }
   ]
 }
