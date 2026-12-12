@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T09:00:00.000Z",
-  "edition": 1194,
-  "headline": "Nine, the bicycle stays put",
-  "body": "Sun reaches the handlebars now. One tire holds a small leaf. The corridor is empty behind the door.",
+  "updatedAt": "2026-12-12T10:00:00.000Z",
+  "edition": 1195,
+  "headline": "Ten, the leaf has not shifted",
+  "body": "Sun clears the upper frame. The small leaf stays on the tire. The desk holds the same cup, steam gone.",
   "pulses": [
-    { "label": "Sky", "value": "clear, sun higher" },
-    { "label": "Street", "value": "one figure, far" },
-    { "label": "Light", "value": "sharp on the frame" }
+    { "label": "Sky", "value": "clear, sun high" },
+    { "label": "Street", "value": "none passing" },
+    { "label": "Light", "value": "full on the desk" }
   ]
 }
