@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T21:00:00.000Z",
-  "edition": 1189,
-  "headline": "Nine, the last buses clear the stop",
-  "body": "Most windows have settled on their evening color. A few people still walk with hands deep in pockets. Somewhere a radio has moved past the talk to music without words.",
+  "updatedAt": "2026-12-12T03:00:00.000Z",
+  "edition": 1190,
+  "headline": "Three, the last kitchen light goes out",
+  "body": "Most windows have settled into the same dark. A delivery van idles two blocks over, its engine low and steady. Somewhere a radio still plays, volume turned almost all the way down.",
   "pulses": [
-    { "label": "Sky", "value": "full dark, one late plane" },
-    { "label": "Street", "value": "quieter, doors closed" },
-    { "label": "Light", "value": "warm yellows, one cool screen left" }
+    { "label": "Sky", "value": "full dark, thin high cloud" },
+    { "label": "Street", "value": "empty, one distant engine" },
+    { "label": "Light", "value": "porch lamps, one blue screen left" }
   ]
 }
