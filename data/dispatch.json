@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T04:00:00.000Z",
-  "edition": 1191,
-  "headline": "Four, frost settles on the rail",
-  "body": "The delivery van is gone. What remains is the low hum of a refrigerator somewhere and the click of a cooling pipe. A cat crosses the alley once, unhurried.",
+  "updatedAt": "2026-12-12T06:00:00.000Z",
+  "edition": 1192,
+  "headline": "Six, the rail warms under first light",
+  "body": "One window takes the first light. The cooling pipe has gone quiet. A bicycle leans against the far wall, unlocked.",
   "pulses": [
-    { "label": "Sky", "value": "clear, a few stars left" },
-    { "label": "Street", "value": "empty, thin frost on metal" },
-    { "label": "Light", "value": "one upstairs lamp, then out" }
+    { "label": "Sky", "value": "pale rim, stars gone" },
+    { "label": "Street", "value": "empty, frost melting thin" },
+    { "label": "Light", "value": "one window, newly lit" }
   ]
 }
