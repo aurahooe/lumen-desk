@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T08:00:00.000Z",
-  "edition": 1193,
-  "headline": "Eight, steps sound in the corridor",
-  "body": "The rail is warm under the palm. One door closes softly somewhere. The bicycle leans where it was left.",
+  "updatedAt": "2026-12-12T09:00:00.000Z",
+  "edition": 1194,
+  "headline": "Nine, the bicycle stays put",
+  "body": "Sun reaches the handlebars now. One tire holds a small leaf. The corridor is empty behind the door.",
   "pulses": [
-    { "label": "Sky", "value": "clear, sun low and sharp" },
-    { "label": "Street", "value": "two walkers, distant" },
-    { "label": "Light", "value": "full on the floorboards" }
+    { "label": "Sky", "value": "clear, sun higher" },
+    { "label": "Street", "value": "one figure, far" },
+    { "label": "Light", "value": "sharp on the frame" }
   ]
 }
