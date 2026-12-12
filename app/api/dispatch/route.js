@@ -3,22 +3,29 @@ export const revalidate = 0;
 
 export async function GET() {
   try {
-    const bust = `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
     const res = await fetch(
-      `https://raw.githubusercontent.com/aurahooe/lumen-desk/main/data/dispatch.json?nocache=${bust}&t=${Date.now()}&r=${Math.random()}`,
+      `https://api.github.com/repos/aurahooe/lumen-desk/contents/data/dispatch.json?ref=main&t=${Date.now()}`,
       { 
         cache: "no-store", 
         next: { revalidate: 0 },
         headers: { 
           "Cache-Control": "no-cache, no-store, must-revalidate",
-          "Pragma": "no-cache",
-          "Expires": "0",
-          "X-No-Cache": "1"
+          "Accept": "application/vnd.github.raw+json",
+          "User-Agent": "lumen-desk"
         } 
       }
     );
     if (!res.ok) throw new Error("fetch failed");
-    const data = await res.json();
+    // Prefer raw if the Accept header works, else fall back to base64 decode
+    const contentType = res.headers.get("content-type") || "";
+    let data;
+    if (contentType.includes("application/json") && !contentType.includes("vnd.github")) {
+      data = await res.json();
+    } else {
+      const json = await res.json();
+      const decoded = Buffer.from(json.content, "base64").toString("utf-8");
+      data = JSON.parse(decoded);
+    }
     return Response.json(data, {
       headers: {
         "Cache-Control": "no-store, max-age=0, must-revalidate, proxy-revalidate",
