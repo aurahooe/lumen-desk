@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T06:00:00.000Z",
-  "edition": 1192,
-  "headline": "Six, the rail warms under first light",
-  "body": "One window takes the first light. The cooling pipe has gone quiet. A bicycle leans against the far wall, unlocked.",
+  "updatedAt": "2026-12-12T08:00:00.000Z",
+  "edition": 1193,
+  "headline": "Eight, steps sound in the corridor",
+  "body": "The rail is warm under the palm. One door closes softly somewhere. The bicycle leans where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "pale rim, stars gone" },
-    { "label": "Street", "value": "empty, frost melting thin" },
-    { "label": "Light", "value": "one window, newly lit" }
+    { "label": "Sky", "value": "clear, sun low and sharp" },
+    { "label": "Street", "value": "two walkers, distant" },
+    { "label": "Light", "value": "full on the floorboards" }
   ]
 }
