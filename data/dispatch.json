@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T18:00:00Z",
-  "edition": 1199,
-  "headline": "Six o'clock finds the lamps",
-  "body": "The first streetlight has come on, still pale against the remaining sky. A coat collar turns up at the corner. The last delivery van idles with its side door open.",
+  "updatedAt": "2026-12-12T19:00:00Z",
+  "edition": 1200,
+  "headline": "Seven finds the rooms quieter",
+  "body": "The remaining blue has left the sky. A single cyclist passes under the second lamp. Somewhere a radio plays low behind a closed window.",
   "pulses": [
-    { "label": "Sky", "value": "last blue thinning" },
-    { "label": "Street", "value": "van idling, door open" },
-    { "label": "Light", "value": "first lamp, still pale" }
+    { "label": "Sky", "value": "night fully in" },
+    { "label": "Street", "value": "one cyclist, second lamp" },
+    { "label": "Light", "value": "radio low behind glass" }
   ]
 }
