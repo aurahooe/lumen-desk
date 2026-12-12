@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T16:00:00Z",
-  "edition": 1198,
-  "headline": "Four o'clock, the glass cools",
-  "body": "The pane has lost the last of its afternoon heat. A bicycle leans against the post outside, chain still. Dust settles longer across the sill.",
+  "updatedAt": "2026-12-12T18:00:00Z",
+  "edition": 1199,
+  "headline": "Six o'clock finds the lamps",
+  "body": "The first streetlight has come on, still pale against the remaining sky. A coat collar turns up at the corner. The last delivery van idles with its side door open.",
   "pulses": [
-    { "label": "Sky", "value": "thin blue, cooling" },
-    { "label": "Street", "value": "one bike, still" },
-    { "label": "Light", "value": "longer on the sill" }
+    { "label": "Sky", "value": "last blue thinning" },
+    { "label": "Street", "value": "van idling, door open" },
+    { "label": "Light", "value": "first lamp, still pale" }
   ]
 }
