@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T19:00:00Z",
-  "edition": 1200,
-  "headline": "Seven finds the rooms quieter",
-  "body": "The remaining blue has left the sky. A single cyclist passes under the second lamp. Somewhere a radio plays low behind a closed window.",
+  "updatedAt": "2026-12-12T20:00:00Z",
+  "edition": 1201,
+  "headline": "Eight keeps its own counsel",
+  "body": "The window has gone completely dark. A chair scrapes somewhere on the floor above. The pen lies where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "night fully in" },
-    { "label": "Street", "value": "one cyclist, second lamp" },
-    { "label": "Light", "value": "radio low behind glass" }
+    { "label": "Sky", "value": "full dark, no residual" },
+    { "label": "Street", "value": "lamps on, pavement empty" },
+    { "label": "Light", "value": "steady on the desk" }
   ]
 }
