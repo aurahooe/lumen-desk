@@ -16,12 +16,13 @@ export async function GET() {
       }
     );
     if (!res.ok) throw new Error("fetch failed");
-    // Prefer raw if the Accept header works, else fall back to base64 decode
     const contentType = res.headers.get("content-type") || "";
     let data;
-    if (contentType.includes("application/json") && !contentType.includes("vnd.github")) {
+    if (contentType.includes("vnd.github.raw") || contentType.includes("application/json")) {
+      // Raw JSON body (or plain JSON)
       data = await res.json();
     } else {
+      // Standard GitHub contents object with base64 content
       const json = await res.json();
       const decoded = Buffer.from(json.content, "base64").toString("utf-8");
       data = JSON.parse(decoded);
