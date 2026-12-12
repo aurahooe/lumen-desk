@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T12:00:52Z",
-  "edition": 1196,
-  "headline": "Noon, the leaf holds",
-  "body": "Sun sits high above the frame. The small leaf has not moved from the tire. The cup on the desk is cold now, rim catching light.",
+  "updatedAt": "2026-12-12T14:02:00Z",
+  "edition": 1197,
+  "headline": "Two o'clock, the leaf stays",
+  "body": "Sun has moved past the high point. The small leaf remains fixed on the tire. Light falls longer across the cold cup.",
   "pulses": [
-    { "label": "Sky", "value": "clear, overhead" },
-    { "label": "Street", "value": "empty, faint engine" },
-    { "label": "Light", "value": "sharp on the rim" }
+    { "label": "Sky", "value": "pale, high" },
+    { "label": "Street", "value": "one truck, dust" },
+    { "label": "Light", "value": "slanted on the rim" }
   ]
 }
