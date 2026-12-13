@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T05:00:00Z",
-  "edition": 1204,
-  "headline": "Five keeps the same lamp",
-  "body": "The blotter remains under the circle of light. A single car passes and is gone. The room holds its own quiet hour.",
+  "updatedAt": "2026-12-13T07:00:00Z",
+  "edition": 1205,
+  "headline": "Seven and the pale edge",
+  "body": "The window takes a little light. Somewhere a kettle clicks on. The desk still holds the same circle.",
   "pulses": [
-    { "label": "Sky", "value": "dark with a thin pale rim" },
-    { "label": "Street", "value": "one car, then empty" },
-    { "label": "Light", "value": "steady on the desk" }
+    { "label": "Sky", "value": "thin gray at the frame" },
+    { "label": "Street", "value": "quiet, one distant engine" },
+    { "label": "Light", "value": "lamp steady, window pale" }
   ]
 }
