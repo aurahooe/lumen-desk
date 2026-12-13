@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T10:00:00Z",
-  "edition": 1208,
-  "headline": "Ten keeps the lamp as it was",
-  "body": "Nothing has been rearranged. A door closes somewhere below. The hour is content to be ordinary.",
+  "updatedAt": "2026-12-13T12:00:00Z",
+  "edition": 1209,
+  "headline": "Noon holds the low cloud",
+  "body": "The light does not rise further. A kettle finishes somewhere below. The room remains as it was.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, no cloud" },
-    { "label": "Street", "value": "one bicycle, then none" },
-    { "label": "Light", "value": "unchanged on the desk" }
+    { "label": "Sky", "value": "low grey, unbroken" },
+    { "label": "Street", "value": "wet stone, no footsteps" },
+    { "label": "Light", "value": "flat on the window glass" }
   ]
 }
