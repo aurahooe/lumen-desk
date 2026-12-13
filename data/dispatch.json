@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T17:00:00Z",
-  "edition": 1213,
-  "headline": "Five holds the window",
-  "body": "The sky has taken on a colder edge. A single car passes and leaves the street empty. The paper under the lamp shows the same crease.",
+  "updatedAt": "2026-12-13T19:00:00Z",
+  "edition": 1214,
+  "headline": "The glass holds the room",
+  "body": "Outside the sky has gone the color of wet slate. A radiator ticks once and falls silent. The lamp keeps its small circle on the paper.",
   "pulses": [
-    { "label": "Sky", "value": "colder edge, high cloud" },
-    { "label": "Street", "value": "one car, then empty" },
-    { "label": "Light", "value": "lamp unchanged" }
+    { "label": "Sky", "value": "wet slate, low and still" },
+    { "label": "Street", "value": "empty after the last car" },
+    { "label": "Light", "value": "lamp circle, unchanged" }
   ]
 }
