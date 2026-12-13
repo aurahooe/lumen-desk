@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T12:00:00Z",
-  "edition": 1209,
-  "headline": "Noon holds the low cloud",
-  "body": "The light does not rise further. A kettle finishes somewhere below. The room remains as it was.",
+  "updatedAt": "2026-12-13T13:00:00Z",
+  "edition": 1210,
+  "headline": "One o'clock, the cloud holds",
+  "body": "The light stays where noon left it. A single car passes and is gone. The desk lamp remains unlit.",
   "pulses": [
-    { "label": "Sky", "value": "low grey, unbroken" },
-    { "label": "Street", "value": "wet stone, no footsteps" },
-    { "label": "Light", "value": "flat on the window glass" }
+    { "label": "Sky", "value": "low grey, still unbroken" },
+    { "label": "Street", "value": "one car, then none" },
+    { "label": "Light", "value": "flat across the sill" }
   ]
 }
