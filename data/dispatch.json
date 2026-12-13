@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T20:00:00Z",
-  "edition": 1215,
-  "headline": "The hour turns without fanfare",
-  "body": "Streetlights hold their orange at the far end of the block. Inside, the page remains open to the same paragraph. A train passes three streets over and is gone.",
+  "updatedAt": "2026-12-13T22:00:00Z",
+  "edition": 1216,
+  "headline": "Ten holds the quiet desk",
+  "body": "Outside the window the street stays dark. The crease in the paper has not shifted. A radiator clicks once and falls still.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, no moon" },
-    { "label": "Street", "value": "wet pavement, one reflection" },
-    { "label": "Light", "value": "desk lamp, steady amber" }
+    { "label": "Sky", "value": "clear, thin stars" },
+    { "label": "Street", "value": "empty, no cars" },
+    { "label": "Light", "value": "lamp fixed on the page" }
   ]
 }
