@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T14:02:00Z",
-  "edition": 1211,
-  "headline": "Two o'clock, the grey holds",
-  "body": "The light has not moved from the sill. A bicycle passes once and is gone. The page on the desk remains blank.",
+  "updatedAt": "2026-12-13T16:00:00Z",
+  "edition": 1212,
+  "headline": "Four settles on the glass",
+  "body": "The light has moved lower on the wall. A dog is walked past the corner and turns. The radiator ticks once and falls silent.",
   "pulses": [
-    { "label": "Sky", "value": "low grey, unbroken" },
-    { "label": "Street", "value": "one bicycle, then silence" },
-    { "label": "Light", "value": "flat, unchanged on the wood" }
+    { "label": "Sky", "value": "pale, cloud-streaked" },
+    { "label": "Street", "value": "dog and walker, then clear" },
+    { "label": "Light", "value": "lower on the plaster" }
   ]
 }
