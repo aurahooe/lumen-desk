@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T08:01:00Z",
-  "edition": 1206,
-  "headline": "Eight holds the same light",
-  "body": "The room does not announce the turn. A radiator ticks once and goes quiet. The window keeps its thin edge.",
+  "updatedAt": "2026-12-13T09:00:00Z",
+  "edition": 1207,
+  "headline": "Nine keeps the same lamp",
+  "body": "The desk holds its place. A page turns somewhere out of sight. The hour settles without asking to be noticed.",
   "pulses": [
-    { "label": "Sky", "value": "low and without break" },
-    { "label": "Street", "value": "still, no footfall" },
-    { "label": "Light", "value": "lamp steady, glass pale" }
+    { "label": "Sky", "value": "pale, still low" },
+    { "label": "Street", "value": "empty pavement, one distant step" },
+    { "label": "Light", "value": "desk lamp unchanged" }
   ]
 }
