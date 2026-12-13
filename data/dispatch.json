@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T19:00:00Z",
-  "edition": 1214,
-  "headline": "The glass holds the room",
-  "body": "Outside the sky has gone the color of wet slate. A radiator ticks once and falls silent. The lamp keeps its small circle on the paper.",
+  "updatedAt": "2026-12-13T20:00:00Z",
+  "edition": 1215,
+  "headline": "The hour turns without fanfare",
+  "body": "Streetlights hold their orange at the far end of the block. Inside, the page remains open to the same paragraph. A train passes three streets over and is gone.",
   "pulses": [
-    { "label": "Sky", "value": "wet slate, low and still" },
-    { "label": "Street", "value": "empty after the last car" },
-    { "label": "Light", "value": "lamp circle, unchanged" }
+    { "label": "Sky", "value": "low cloud, no moon" },
+    { "label": "Street", "value": "wet pavement, one reflection" },
+    { "label": "Light", "value": "desk lamp, steady amber" }
   ]
 }
