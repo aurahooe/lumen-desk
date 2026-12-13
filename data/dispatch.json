@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T21:00:00Z",
-  "edition": 1202,
-  "headline": "Nine keeps the same lamp",
-  "body": "The circle of light has not moved. Somewhere a tap runs briefly and stops. The street below shows only the glow of its own lamps.",
+  "updatedAt": "2026-12-13T04:00:00Z",
+  "edition": 1203,
+  "headline": "Four keeps the same lamp",
+  "body": "The circle of light has not shifted. A radiator ticks once and settles. Outside, the street remains empty of footsteps.",
   "pulses": [
-    { "label": "Sky", "value": "black, no stars visible" },
-    { "label": "Street", "value": "lamps only, no traffic" },
-    { "label": "Light", "value": "unchanged on the blotter" }
+    { "label": "Sky", "value": "black with a thin grey edge" },
+    { "label": "Street", "value": "empty, one distant engine" },
+    { "label": "Light", "value": "steady on the blotter" }
   ]
 }
