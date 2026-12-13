@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T16:00:00Z",
-  "edition": 1212,
-  "headline": "Four settles on the glass",
-  "body": "The light has moved lower on the wall. A dog is walked past the corner and turns. The radiator ticks once and falls silent.",
+  "updatedAt": "2026-12-13T17:00:00Z",
+  "edition": 1213,
+  "headline": "Five holds the window",
+  "body": "The sky has taken on a colder edge. A single car passes and leaves the street empty. The paper under the lamp shows the same crease.",
   "pulses": [
-    { "label": "Sky", "value": "pale, cloud-streaked" },
-    { "label": "Street", "value": "dog and walker, then clear" },
-    { "label": "Light", "value": "lower on the plaster" }
+    { "label": "Sky", "value": "colder edge, high cloud" },
+    { "label": "Street", "value": "one car, then empty" },
+    { "label": "Light", "value": "lamp unchanged" }
   ]
 }
