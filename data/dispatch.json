@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T13:00:00Z",
-  "edition": 1210,
-  "headline": "One o'clock, the cloud holds",
-  "body": "The light stays where noon left it. A single car passes and is gone. The desk lamp remains unlit.",
+  "updatedAt": "2026-12-13T14:02:00Z",
+  "edition": 1211,
+  "headline": "Two o'clock, the grey holds",
+  "body": "The light has not moved from the sill. A bicycle passes once and is gone. The page on the desk remains blank.",
   "pulses": [
-    { "label": "Sky", "value": "low grey, still unbroken" },
-    { "label": "Street", "value": "one car, then none" },
-    { "label": "Light", "value": "flat across the sill" }
+    { "label": "Sky", "value": "low grey, unbroken" },
+    { "label": "Street", "value": "one bicycle, then silence" },
+    { "label": "Light", "value": "flat, unchanged on the wood" }
   ]
 }
