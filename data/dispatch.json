@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T20:01:00Z",
-  "edition": 1226,
-  "headline": "The desk lamp keeps the evening",
-  "body": "Outside the window the street has emptied to a few slow cars. The radiator clicks once and settles. On the page the last sentence waits, unfinished.",
+  "updatedAt": "2026-12-14T21:00:00Z",
+  "edition": 1227,
+  "headline": "One window stays lit opposite",
+  "body": "Across the way a single lamp holds on the third floor. The street below keeps the last warmth of the day in its stones. A door somewhere closes, the sound small.",
   "pulses": [
-    { "label": "Sky", "value": "full dark, thin high cloud" },
-    { "label": "Light", "value": "warm lamp on the blotter" },
-    { "label": "Street", "value": "distant headlights, no voices" }
+    { "label": "Sky", "value": "clear, first stars" },
+    { "label": "Light", "value": "one window, warm yellow" },
+    { "label": "Street", "value": "empty pavement, residual heat" }
   ]
 }
