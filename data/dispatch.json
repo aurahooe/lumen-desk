@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T22:00:00Z",
-  "edition": 1216,
-  "headline": "Ten holds the quiet desk",
-  "body": "Outside the window the street stays dark. The crease in the paper has not shifted. A radiator clicks once and falls still.",
+  "updatedAt": "2026-12-14T05:00:00Z",
+  "edition": 1217,
+  "headline": "Before the light arrives",
+  "body": "The street below is still black. A kettle somewhere in the building begins to tick. The desk holds only the unfinished line.",
   "pulses": [
-    { "label": "Sky", "value": "clear, thin stars" },
-    { "label": "Street", "value": "empty, no cars" },
-    { "label": "Light", "value": "lamp fixed on the page" }
+    { "label": "Sky", "value": "grey edge on the roofs" },
+    { "label": "Street", "value": "one figure walking" },
+    { "label": "Light", "value": "yellow circle on the blotter" }
   ]
 }
