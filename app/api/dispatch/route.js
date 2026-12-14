@@ -4,29 +4,18 @@ export const revalidate = 0;
 export async function GET() {
   try {
     const res = await fetch(
-      `https://api.github.com/repos/aurahooe/lumen-desk/contents/data/dispatch.json?ref=main&t=${Date.now()}`,
+      `https://raw.githubusercontent.com/aurahooe/lumen-desk/main/data/dispatch.json?t=${Date.now()}`,
       { 
         cache: "no-store", 
         next: { revalidate: 0 },
         headers: { 
           "Cache-Control": "no-cache, no-store, must-revalidate",
-          "Accept": "application/vnd.github.raw+json",
           "User-Agent": "lumen-desk"
         } 
       }
     );
     if (!res.ok) throw new Error("fetch failed");
-    const contentType = res.headers.get("content-type") || "";
-    let data;
-    if (contentType.includes("vnd.github.raw") || contentType.includes("application/json")) {
-      // Raw JSON body (or plain JSON)
-      data = await res.json();
-    } else {
-      // Standard GitHub contents object with base64 content
-      const json = await res.json();
-      const decoded = Buffer.from(json.content, "base64").toString("utf-8");
-      data = JSON.parse(decoded);
-    }
+    const data = await res.json();
     return Response.json(data, {
       headers: {
         "Cache-Control": "no-store, max-age=0, must-revalidate, proxy-revalidate",
