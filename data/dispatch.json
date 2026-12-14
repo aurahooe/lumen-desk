@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T08:00:00Z",
-  "edition": 1219,
-  "headline": "Eight o’clock and the pipes answer",
-  "body": "Steam ghosts the inside of the glass. A single car idles at the light, then moves. The blotter still holds last night’s ink.",
+  "updatedAt": "2026-12-14T09:00:00Z",
+  "edition": 1220,
+  "headline": "Nine and the blotter stays blank",
+  "body": "Steam has left the glass. The radiator clicks once and is quiet. Across the street a single window is still lit.",
   "pulses": [
-    { "label": "Sky", "value": "thin and colorless above the roofs" },
-    { "label": "Street", "value": "one wet track, already fading" },
-    { "label": "Light", "value": "amber, unchanged since six" }
+    { "label": "Sky", "value": "washed, almost white" },
+    { "label": "Street", "value": "wet pavement, no tracks yet" },
+    { "label": "Light", "value": "the desk lamp still on from earlier" }
   ]
 }
