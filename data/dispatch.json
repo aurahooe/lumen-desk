@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T10:00:00Z",
-  "edition": 1221,
-  "headline": "Ten and the blotter waits",
-  "body": "The lamp has cooled. A thin bar of pale light crosses the desk from the east window. Outside, the pavement is drying and no one has crossed yet.",
+  "updatedAt": "2026-12-14T11:00:45Z",
+  "edition": 1222,
+  "headline": "Eleven and the blotter dries",
+  "body": "The window light has thickened. A single car passes below and the engine fades before the corner. On the desk the blotter shows the hour’s first mark.",
   "pulses": [
-    { "label": "Sky", "value": "high, pale, thin cloud" },
-    { "label": "Light", "value": "desk lamp off, window light only" },
-    { "label": "Street", "value": "drying pavement, distant engine" }
+    { "label": "Sky", "value": "pale, higher, thin cloud" },
+    { "label": "Light", "value": "window only, lamp still off" },
+    { "label": "Street", "value": "one car, then quiet" }
   ]
 }
