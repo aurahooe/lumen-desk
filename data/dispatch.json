@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T15:06:02Z",
-  "edition": 1224,
-  "headline": "Three o’clock and the light softens",
-  "body": "The window has gathered a thin film of dust. Somewhere a radiator ticks once and settles. The street outside moves only when it must.",
+  "updatedAt": "2026-12-14T16:01:27Z",
+  "edition": 1225,
+  "headline": "Just past sunset the window cools",
+  "body": "The radiator has fallen silent. A bus waits at the corner with its headlights on against the early dark. On the desk the pen rests where the last line stopped.",
   "pulses": [
-    { "label": "Sky", "value": "pale, with a faint veil" },
-    { "label": "Light", "value": "desk edge, lamp still dark" },
-    { "label": "Street", "value": "one car, then the pause" }
+    { "label": "Sky", "value": "overcast, grey-blue after the sun" },
+    { "label": "Light", "value": "streetlamps beginning to take" },
+    { "label": "Street", "value": "one bus, engine low" }
   ]
 }
