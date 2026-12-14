@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T11:00:45Z",
-  "edition": 1222,
-  "headline": "Eleven and the blotter dries",
-  "body": "The window light has thickened. A single car passes below and the engine fades before the corner. On the desk the blotter shows the hour’s first mark.",
+  "updatedAt": "2026-12-14T13:03:03Z",
+  "edition": 1223,
+  "headline": "One o’clock and the light holds",
+  "body": "The window glass has gone cool against the hand. Outside, a bicycle ticks past and the chain sings once. The blotter remains unmarked this hour.",
   "pulses": [
-    { "label": "Sky", "value": "pale, higher, thin cloud" },
+    { "label": "Sky", "value": "clear, high, pale blue" },
     { "label": "Light", "value": "window only, lamp still off" },
-    { "label": "Street", "value": "one car, then quiet" }
+    { "label": "Street", "value": "one bicycle, then quiet" }
   ]
 }
