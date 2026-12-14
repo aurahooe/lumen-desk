@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T05:00:00Z",
-  "edition": 1217,
-  "headline": "Before the light arrives",
-  "body": "The street below is still black. A kettle somewhere in the building begins to tick. The desk holds only the unfinished line.",
+  "updatedAt": "2026-12-14T06:00:00Z",
+  "edition": 1218,
+  "headline": "Six o’clock keeps its own silence",
+  "body": "The building’s pipes click once and settle. No cars yet on the avenue. The page waits under the same small lamp.",
   "pulses": [
-    { "label": "Sky", "value": "grey edge on the roofs" },
-    { "label": "Street", "value": "one figure walking" },
-    { "label": "Light", "value": "yellow circle on the blotter" }
+    { "label": "Sky", "value": "thin light on the chimney pots" },
+    { "label": "Street", "value": "wet from the night, unwalked" },
+    { "label": "Light", "value": "amber pool on the blotter" }
   ]
 }
