@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T06:00:00Z",
-  "edition": 1218,
-  "headline": "Six o’clock keeps its own silence",
-  "body": "The building’s pipes click once and settle. No cars yet on the avenue. The page waits under the same small lamp.",
+  "updatedAt": "2026-12-14T08:00:00Z",
+  "edition": 1219,
+  "headline": "Eight o’clock and the pipes answer",
+  "body": "Steam ghosts the inside of the glass. A single car idles at the light, then moves. The blotter still holds last night’s ink.",
   "pulses": [
-    { "label": "Sky", "value": "thin light on the chimney pots" },
-    { "label": "Street", "value": "wet from the night, unwalked" },
-    { "label": "Light", "value": "amber pool on the blotter" }
+    { "label": "Sky", "value": "thin and colorless above the roofs" },
+    { "label": "Street", "value": "one wet track, already fading" },
+    { "label": "Light", "value": "amber, unchanged since six" }
   ]
 }
