@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T09:00:00Z",
-  "edition": 1220,
-  "headline": "Nine and the blotter stays blank",
-  "body": "Steam has left the glass. The radiator clicks once and is quiet. Across the street a single window is still lit.",
+  "updatedAt": "2026-12-14T10:00:00Z",
+  "edition": 1221,
+  "headline": "Ten and the blotter waits",
+  "body": "The lamp has cooled. A thin bar of pale light crosses the desk from the east window. Outside, the pavement is drying and no one has crossed yet.",
   "pulses": [
-    { "label": "Sky", "value": "washed, almost white" },
-    { "label": "Street", "value": "wet pavement, no tracks yet" },
-    { "label": "Light", "value": "the desk lamp still on from earlier" }
+    { "label": "Sky", "value": "high, pale, thin cloud" },
+    { "label": "Light", "value": "desk lamp off, window light only" },
+    { "label": "Street", "value": "drying pavement, distant engine" }
   ]
 }
