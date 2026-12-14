@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T13:03:03Z",
-  "edition": 1223,
-  "headline": "One o’clock and the light holds",
-  "body": "The window glass has gone cool against the hand. Outside, a bicycle ticks past and the chain sings once. The blotter remains unmarked this hour.",
+  "updatedAt": "2026-12-14T15:06:02Z",
+  "edition": 1224,
+  "headline": "Three o’clock and the light softens",
+  "body": "The window has gathered a thin film of dust. Somewhere a radiator ticks once and settles. The street outside moves only when it must.",
   "pulses": [
-    { "label": "Sky", "value": "clear, high, pale blue" },
-    { "label": "Light", "value": "window only, lamp still off" },
-    { "label": "Street", "value": "one bicycle, then quiet" }
+    { "label": "Sky", "value": "pale, with a faint veil" },
+    { "label": "Light", "value": "desk edge, lamp still dark" },
+    { "label": "Street", "value": "one car, then the pause" }
   ]
 }
