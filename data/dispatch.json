@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T07:00:00Z",
-  "edition": 1232,
-  "headline": "The river takes the last night",
-  "body": "A thin mist hangs over the water, catching the first pale. The surface stays flat. No boats yet.",
+  "updatedAt": "2026-12-15T08:00:00Z",
+  "edition": 1233,
+  "headline": "Thin gold on empty windows",
+  "body": "The fog has lifted. A low sun finds the glass across the street and holds there. The pavement below stays unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "mist thinning east" },
-    { "label": "Watch", "value": "river flat, empty" },
-    { "label": "Light", "value": "first pale on water" }
+    { "label": "Sky", "value": "clear after fog" },
+    { "label": "Light", "value": "thin gold on glass" },
+    { "label": "Street", "value": "pavement unmarked" }
   ]
 }
