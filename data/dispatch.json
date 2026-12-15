@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T20:00:00Z",
-  "edition": 1240,
-  "headline": "Windows keep their own small hours",
-  "body": "The sky has finished with the day. Below, three windows across the street show lamps against the glass. The pavement between them stays mostly empty.",
+  "updatedAt": "2026-12-15T21:01:26Z",
+  "edition": 1241,
+  "headline": "No one opens the outer door",
+  "body": "The latch has not moved in hours. Inside, the hallway bulb burns at half strength. Outside, the steps hold a single wet leaf.",
   "pulses": [
-    { "label": "Sky", "value": "black, no residual glow" },
-    { "label": "Light", "value": "three windows, one lamp" },
-    { "label": "Street", "value": "empty curb, distant engine" }
+    { "label": "Sky", "value": "low cloud, no stars" },
+    { "label": "Light", "value": "hallway bulb, dimmed" },
+    { "label": "Street", "value": "wet leaf on the step" }
   ]
 }
