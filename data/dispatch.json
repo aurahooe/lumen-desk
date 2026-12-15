@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T14:01:00Z",
-  "edition": 1237,
-  "headline": "Two rests low on the sill",
-  "body": "The afternoon light has thinned and now only reaches the near edge of the blotter. A cup left earlier has cooled. Below the street holds a single parked car and no one walking.",
+  "updatedAt": "2026-12-15T17:01:00Z",
+  "edition": 1238,
+  "headline": "Light withdraws from the blotter",
+  "body": "The afternoon has settled into a quieter hour. The lamp remains unlit while the window cools. Below, the street holds its parked cars and no footsteps.",
   "pulses": [
-    { "label": "Sky", "value": "high, pale blue" },
-    { "label": "Light", "value": "thin across the desk" },
-    { "label": "Street", "value": "one car, still" }
+    { "label": "Sky", "value": "pale, cooling toward blue" },
+    { "label": "Light", "value": "thin, still natural" },
+    { "label": "Street", "value": "still cars, no one walking" }
   ]
 }
