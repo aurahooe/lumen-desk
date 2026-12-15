@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T10:00:00Z",
-  "edition": 1235,
-  "headline": "Ten o'clock light drops a floor",
-  "body": "The sun has moved enough that the upper windows no longer hold it alone. Across the street the mid-level glass has taken on a cooler tone. A bicycle remains where the shade reaches the curb.",
+  "updatedAt": "2026-12-15T11:00:00Z",
+  "edition": 1236,
+  "headline": "Eleven clears the upper glass",
+  "body": "The light has moved past the window frame and now lies flat across the desk. A single sheet turns at the edge where the draft finds it. Outside the street remains empty after the last van.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high" },
-    { "label": "Light", "value": "mid-window cooling" },
-    { "label": "Street", "value": "bicycle in shade" }
+    { "label": "Sky", "value": "high, pale blue" },
+    { "label": "Light", "value": "full on the blotter" },
+    { "label": "Street", "value": "empty after the van" }
   ]
 }
