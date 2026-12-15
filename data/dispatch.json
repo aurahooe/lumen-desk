@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T17:01:00Z",
-  "edition": 1238,
-  "headline": "Light withdraws from the blotter",
-  "body": "The afternoon has settled into a quieter hour. The lamp remains unlit while the window cools. Below, the street holds its parked cars and no footsteps.",
+  "updatedAt": "2026-12-15T18:00:47Z",
+  "edition": 1239,
+  "headline": "Lamps take the corners one by one",
+  "body": "The sky has lost its last pale light. Below the window the pavement holds a few parked shapes. One lamp has already come on at the far end of the block.",
   "pulses": [
-    { "label": "Sky", "value": "pale, cooling toward blue" },
-    { "label": "Light", "value": "thin, still natural" },
-    { "label": "Street", "value": "still cars, no one walking" }
+    { "label": "Sky", "value": "deepening, nearly dark" },
+    { "label": "Light", "value": "first lamps lit, soft yellow" },
+    { "label": "Street", "value": "still cars, one distant walker" }
   ]
 }
