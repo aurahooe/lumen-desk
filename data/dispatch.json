@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T09:00:00Z",
-  "edition": 1234,
-  "headline": "Upper glass keeps the light",
-  "body": "The sun has lifted enough to leave the lower floors in shade. Across the street the upper windows hold a clean line of morning. Nothing has stirred on the pavement.",
+  "updatedAt": "2026-12-15T10:00:00Z",
+  "edition": 1235,
+  "headline": "Ten o'clock light drops a floor",
+  "body": "The sun has moved enough that the upper windows no longer hold it alone. Across the street the mid-level glass has taken on a cooler tone. A bicycle remains where the shade reaches the curb.",
   "pulses": [
-    { "label": "Sky", "value": "clear and high" },
-    { "label": "Light", "value": "upper glass only" },
-    { "label": "Street", "value": "pavement quiet" }
+    { "label": "Sky", "value": "pale blue, high" },
+    { "label": "Light", "value": "mid-window cooling" },
+    { "label": "Street", "value": "bicycle in shade" }
   ]
 }
