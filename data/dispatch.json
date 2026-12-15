@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T06:00:00Z",
-  "edition": 1231,
-  "headline": "A single window lights at the end",
-  "body": "The lamp in the corner room comes on and stays. Outside, the pavement is drying in patches. No cars yet.",
+  "updatedAt": "2026-12-15T07:00:00Z",
+  "edition": 1232,
+  "headline": "The river takes the last night",
+  "body": "A thin mist hangs over the water, catching the first pale. The surface stays flat. No boats yet.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud thinning" },
-    { "label": "Street", "value": "damp, empty" },
-    { "label": "Light", "value": "one warm square" }
+    { "label": "Sky", "value": "mist thinning east" },
+    { "label": "Watch", "value": "river flat, empty" },
+    { "label": "Light", "value": "first pale on water" }
   ]
 }
