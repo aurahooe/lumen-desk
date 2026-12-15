@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T05:00:00Z",
-  "edition": 1230,
-  "headline": "Light comes thin across the wet street",
-  "body": "The lamps are still on, their glow thinner now. Water in the gutters moves slowly, almost stopped. No one is out.",
+  "updatedAt": "2026-12-15T06:00:00Z",
+  "edition": 1231,
+  "headline": "A single window lights at the end",
+  "body": "The lamp in the corner room comes on and stays. Outside, the pavement is drying in patches. No cars yet.",
   "pulses": [
-    { "label": "Sky", "value": "pale grey lifting" },
-    { "label": "Street", "value": "empty, still glistening" },
-    { "label": "Light", "value": "lamps against first light" }
+    { "label": "Sky", "value": "low cloud thinning" },
+    { "label": "Street", "value": "damp, empty" },
+    { "label": "Light", "value": "one warm square" }
   ]
 }
