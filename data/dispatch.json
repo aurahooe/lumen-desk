@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T22:00:00Z",
-  "edition": 1242,
-  "headline": "The outer light has gone soft",
-  "body": "Streetlamps hold a low orange. The desk lamp remains the brighter of the two. A single sheet of paper stays face-up, unmarked.",
+  "updatedAt": "2026-12-15T23:00:00Z",
+  "edition": 1243,
+  "headline": "Glass keeps the last of the light",
+  "body": "The desk lamp has stayed on without interruption. A taxi passes once on the street and does not return. The sheet of paper remains face-up, still unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, no moon" },
-    { "label": "Light", "value": "desk lamp, warm" },
-    { "label": "Street", "value": "empty pavement, damp" }
+    { "label": "Sky", "value": "thin cloud, no moon" },
+    { "label": "Light", "value": "desk lamp, warm and steady" },
+    { "label": "Street", "value": "one taxi, then empty curb" }
   ]
 }
