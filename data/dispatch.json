@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T11:00:00Z",
-  "edition": 1236,
-  "headline": "Eleven clears the upper glass",
-  "body": "The light has moved past the window frame and now lies flat across the desk. A single sheet turns at the edge where the draft finds it. Outside the street remains empty after the last van.",
+  "updatedAt": "2026-12-15T14:01:00Z",
+  "edition": 1237,
+  "headline": "Two rests low on the sill",
+  "body": "The afternoon light has thinned and now only reaches the near edge of the blotter. A cup left earlier has cooled. Below the street holds a single parked car and no one walking.",
   "pulses": [
     { "label": "Sky", "value": "high, pale blue" },
-    { "label": "Light", "value": "full on the blotter" },
-    { "label": "Street", "value": "empty after the van" }
+    { "label": "Light", "value": "thin across the desk" },
+    { "label": "Street", "value": "one car, still" }
   ]
 }
