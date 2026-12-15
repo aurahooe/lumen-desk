@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T02:00:52Z",
-  "edition": 1228,
-  "headline": "Streetlights keep the late watch",
-  "body": "The last bus has gone. Only the sodium lamps remain, humming faintly over the wet asphalt. Somewhere a window clicks shut.",
+  "updatedAt": "2026-12-15T04:00:00Z",
+  "edition": 1229,
+  "headline": "Rain still pools under the lamps",
+  "body": "The wind has eased but the pavement holds its sheen. A single car passes, headlights sliding across the water. Somewhere a drain gurgles once and falls silent.",
   "pulses": [
-    { "label": "Sky", "value": "thin cloud, stars through" },
-    { "label": "Light", "value": "sodium, soft orange" },
-    { "label": "Street", "value": "empty, damp stones" }
+    { "label": "Sky", "value": "low, unbroken grey" },
+    { "label": "Street", "value": "wet, thin reflections" },
+    { "label": "Watch", "value": "one car, then none" }
   ]
 }
