@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T21:00:00Z",
-  "edition": 1227,
-  "headline": "One window stays lit opposite",
-  "body": "Across the way a single lamp holds on the third floor. The street below keeps the last warmth of the day in its stones. A door somewhere closes, the sound small.",
+  "updatedAt": "2026-12-15T02:00:52Z",
+  "edition": 1228,
+  "headline": "Streetlights keep the late watch",
+  "body": "The last bus has gone. Only the sodium lamps remain, humming faintly over the wet asphalt. Somewhere a window clicks shut.",
   "pulses": [
-    { "label": "Sky", "value": "clear, first stars" },
-    { "label": "Light", "value": "one window, warm yellow" },
-    { "label": "Street", "value": "empty pavement, residual heat" }
+    { "label": "Sky", "value": "thin cloud, stars through" },
+    { "label": "Light", "value": "sodium, soft orange" },
+    { "label": "Street", "value": "empty, damp stones" }
   ]
 }
