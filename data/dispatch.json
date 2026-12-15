@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T21:01:26Z",
-  "edition": 1241,
-  "headline": "No one opens the outer door",
-  "body": "The latch has not moved in hours. Inside, the hallway bulb burns at half strength. Outside, the steps hold a single wet leaf.",
+  "updatedAt": "2026-12-15T22:00:00Z",
+  "edition": 1242,
+  "headline": "The outer light has gone soft",
+  "body": "Streetlamps hold a low orange. The desk lamp remains the brighter of the two. A single sheet of paper stays face-up, unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, no stars" },
-    { "label": "Light", "value": "hallway bulb, dimmed" },
-    { "label": "Street", "value": "wet leaf on the step" }
+    { "label": "Sky", "value": "low cloud, no moon" },
+    { "label": "Light", "value": "desk lamp, warm" },
+    { "label": "Street", "value": "empty pavement, damp" }
   ]
 }
