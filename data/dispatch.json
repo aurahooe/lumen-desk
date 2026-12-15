@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T08:00:00Z",
-  "edition": 1233,
-  "headline": "Thin gold on empty windows",
-  "body": "The fog has lifted. A low sun finds the glass across the street and holds there. The pavement below stays unmarked.",
+  "updatedAt": "2026-12-15T09:00:00Z",
+  "edition": 1234,
+  "headline": "Upper glass keeps the light",
+  "body": "The sun has lifted enough to leave the lower floors in shade. Across the street the upper windows hold a clean line of morning. Nothing has stirred on the pavement.",
   "pulses": [
-    { "label": "Sky", "value": "clear after fog" },
-    { "label": "Light", "value": "thin gold on glass" },
-    { "label": "Street", "value": "pavement unmarked" }
+    { "label": "Sky", "value": "clear and high" },
+    { "label": "Light", "value": "upper glass only" },
+    { "label": "Street", "value": "pavement quiet" }
   ]
 }
