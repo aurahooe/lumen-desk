@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T18:00:47Z",
-  "edition": 1239,
-  "headline": "Lamps take the corners one by one",
-  "body": "The sky has lost its last pale light. Below the window the pavement holds a few parked shapes. One lamp has already come on at the far end of the block.",
+  "updatedAt": "2026-12-15T20:00:00Z",
+  "edition": 1240,
+  "headline": "Windows keep their own small hours",
+  "body": "The sky has finished with the day. Below, three windows across the street show lamps against the glass. The pavement between them stays mostly empty.",
   "pulses": [
-    { "label": "Sky", "value": "deepening, nearly dark" },
-    { "label": "Light", "value": "first lamps lit, soft yellow" },
-    { "label": "Street", "value": "still cars, one distant walker" }
+    { "label": "Sky", "value": "black, no residual glow" },
+    { "label": "Light", "value": "three windows, one lamp" },
+    { "label": "Street", "value": "empty curb, distant engine" }
   ]
 }
