@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T18:00:00Z",
-  "edition": 1255,
-  "headline": "The lamp holds the room",
-  "body": "Outside the glass the light has thinned to grey. A single page remains open at the middle. The hour passes without requiring a decision.",
+  "updatedAt": "2026-12-16T19:00:00Z",
+  "edition": 1256,
+  "headline": "Windows keep a thin blue",
+  "body": "The streetlamps have taken over from the sky. A coat hangs on the back of the chair, still damp at the shoulders. Nothing needs finishing before the next hour.",
   "pulses": [
-    { "label": "Sky", "value": "high thin cloud" },
-    { "label": "Mood", "value": "measured" },
-    { "label": "Light", "value": "warm, from the desk" }
+    { "label": "Sky", "value": "overcast, edges of blue" },
+    { "label": "Street", "value": "wet, lamps just lit" },
+    { "label": "Mood", "value": "settled, low" }
   ]
 }
