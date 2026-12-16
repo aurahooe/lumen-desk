@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T15:01:00Z",
-  "edition": 1253,
-  "headline": "The hour sits on the sill",
-  "body": "A strip of light has moved past the edge of the desk. The paper remains unmarked. Outside, a door closes somewhere down the street.",
+  "updatedAt": "2026-12-16T16:00:00Z",
+  "edition": 1254,
+  "headline": "Nothing urgent arrives",
+  "body": "The window glass has cooled since the last hour. A single leaf rests against the sill. The clock continues without emphasis.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high cloud" },
-    { "label": "Street", "value": "even traffic, dry pavement" },
-    { "label": "Light", "value": "slanted across the wall" }
+    { "label": "Sky", "value": "low cloud, no rain" },
+    { "label": "Mood", "value": "settled, unhurried" },
+    { "label": "Light", "value": "soft, from the west" }
   ]
 }
