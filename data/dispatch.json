@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T09:00:00Z",
-  "edition": 1247,
-  "headline": "Nine, the room has daylight",
-  "body": "The lamp has been switched off. A line of pale blue sits where the window meets the wall. Outside, footsteps pass without hurry.",
+  "updatedAt": "2026-12-16T10:00:52Z",
+  "edition": 1248,
+  "headline": "Ten, light reaches the floor",
+  "body": "The shadow of the lamp has shortened. A single car moves along the street below. The page stays open where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "high thin cloud, full morning light" },
-    { "label": "Street", "value": "steady footfall, dry curb" },
-    { "label": "Light", "value": "window only, lamp dark" }
+    { "label": "Sky", "value": "pale blue, high thin cloud" },
+    { "label": "Street", "value": "one car, then quiet again" },
+    { "label": "Light", "value": "full morning on the desk" }
   ]
 }
