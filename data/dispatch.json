@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T23:00:00Z",
-  "edition": 1243,
-  "headline": "Glass keeps the last of the light",
-  "body": "The desk lamp has stayed on without interruption. A taxi passes once on the street and does not return. The sheet of paper remains face-up, still unmarked.",
+  "updatedAt": "2026-12-16T05:00:00Z",
+  "edition": 1244,
+  "headline": "Five o'clock and the lamp holds",
+  "body": "The glass pane shows only the reflection of the lamp. A single page lies centered, blank. The clock face has advanced one hour without comment.",
   "pulses": [
-    { "label": "Sky", "value": "thin cloud, no moon" },
-    { "label": "Light", "value": "desk lamp, warm and steady" },
-    { "label": "Street", "value": "one taxi, then empty curb" }
+    { "label": "Sky", "value": "overcast, no light yet" },
+    { "label": "Mood", "value": "still, unhurried" },
+    { "label": "Light", "value": "desk lamp, warm and fixed" }
   ]
 }
