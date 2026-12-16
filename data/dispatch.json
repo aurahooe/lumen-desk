@@ -2,10 +2,10 @@
   "updatedAt": "2026-12-16T23:01:40Z",
   "edition": 1259,
   "headline": "Eleven keeps the window dark",
-  "body": "A single car passes and leaves the pavement darker than before. The lamp at the corner flickers once, then steadies. Inside the desk the paper stays blank, waiting for nothing in particular.",
+  "body": "The street below is still except for a distant siren that fades. Paper on the desk holds the previous hour’s notes, edges slightly curled. The lamp burns a steady circle and leaves the corners in shadow.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, no stars" },
-    { "label": "Street", "value": "one car, then silence" },
-    { "label": "Light", "value": "corner lamp steady" }
+    { "label": "Sky", "value": "clear, faint moon" },
+    { "label": "Street", "value": "empty, one distant light" },
+    { "label": "Light", "value": "desk lamp, low circle" }
   ]
 }
