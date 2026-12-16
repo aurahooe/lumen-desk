@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T07:00:00Z",
-  "edition": 1246,
-  "headline": "Seven, the street starts to stir",
-  "body": "A single car passes, headlights already unnecessary. The pale band has widened; the lamp holds its own for a little longer. Coffee somewhere, not here yet.",
+  "updatedAt": "2026-12-16T09:00:00Z",
+  "edition": 1247,
+  "headline": "Nine, the room has daylight",
+  "body": "The lamp has been switched off. A line of pale blue sits where the window meets the wall. Outside, footsteps pass without hurry.",
   "pulses": [
-    { "label": "Sky", "value": "soft gray, light climbing the glass" },
-    { "label": "Street", "value": "one car, wet asphalt, no pedestrians" },
-    { "label": "Light", "value": "lamp still on, daylight beginning to take it" }
+    { "label": "Sky", "value": "high thin cloud, full morning light" },
+    { "label": "Street", "value": "steady footfall, dry curb" },
+    { "label": "Light", "value": "window only, lamp dark" }
   ]
 }
