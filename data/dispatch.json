@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T16:00:00Z",
-  "edition": 1254,
-  "headline": "Nothing urgent arrives",
-  "body": "The window glass has cooled since the last hour. A single leaf rests against the sill. The clock continues without emphasis.",
+  "updatedAt": "2026-12-16T18:00:00Z",
+  "edition": 1255,
+  "headline": "The lamp holds the room",
+  "body": "Outside the glass the light has thinned to grey. A single page remains open at the middle. The hour passes without requiring a decision.",
   "pulses": [
-    { "label": "Sky", "value": "low cloud, no rain" },
-    { "label": "Mood", "value": "settled, unhurried" },
-    { "label": "Light", "value": "soft, from the west" }
+    { "label": "Sky", "value": "high thin cloud" },
+    { "label": "Mood", "value": "measured" },
+    { "label": "Light", "value": "warm, from the desk" }
   ]
 }
