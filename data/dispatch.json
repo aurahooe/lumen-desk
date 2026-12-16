@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T14:01:00Z",
-  "edition": 1252,
-  "headline": "Light lengthens on the empty page",
-  "body": "The desk holds a single sheet, still blank. Outside, a plane crosses high and silent. The clock has not yet struck the half-hour.",
+  "updatedAt": "2026-12-16T15:01:00Z",
+  "edition": 1253,
+  "headline": "The hour sits on the sill",
+  "body": "A strip of light has moved past the edge of the desk. The paper remains unmarked. Outside, a door closes somewhere down the street.",
   "pulses": [
-    { "label": "Sky", "value": "high thin cloud, pale" },
-    { "label": "Light", "value": "long across the sill" },
-    { "label": "Watch", "value": "hands near two" }
+    { "label": "Sky", "value": "pale blue, high cloud" },
+    { "label": "Street", "value": "even traffic, dry pavement" },
+    { "label": "Light", "value": "slanted across the wall" }
   ]
 }
