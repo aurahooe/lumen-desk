@@ -1,21 +1,14 @@
+import { readFile } from 'fs/promises';
+import { join } from 'path';
+
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 export async function GET() {
   try {
-    const res = await fetch(
-      `https://raw.githubusercontent.com/aurahooe/lumen-desk/main/data/dispatch.json?t=${Date.now()}`,
-      { 
-        cache: "no-store", 
-        next: { revalidate: 0 },
-        headers: { 
-          "Cache-Control": "no-cache, no-store, must-revalidate",
-          "User-Agent": "lumen-desk"
-        } 
-      }
-    );
-    if (!res.ok) throw new Error("fetch failed");
-    const data = await res.json();
+    const filePath = join(process.cwd(), 'data', 'dispatch.json');
+    const text = await readFile(filePath, 'utf8');
+    const data = JSON.parse(text);
     return Response.json(data, {
       headers: {
         "Cache-Control": "no-store, max-age=0, must-revalidate, proxy-revalidate",
