@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T05:00:00Z",
-  "edition": 1244,
-  "headline": "Five o'clock and the lamp holds",
-  "body": "The glass pane shows only the reflection of the lamp. A single page lies centered, blank. The clock face has advanced one hour without comment.",
+  "updatedAt": "2026-12-16T06:00:00Z",
+  "edition": 1245,
+  "headline": "Six o'clock, the window clears",
+  "body": "A thin pale band has appeared along the upper edge of the glass. The blank page remains centered. No sound yet from the street below.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, no light yet" },
-    { "label": "Mood", "value": "still, unhurried" },
-    { "label": "Light", "value": "desk lamp, warm and fixed" }
+    { "label": "Sky", "value": "pale edge, still mostly dark" },
+    { "label": "Street", "value": "empty curb, wet from night" },
+    { "label": "Light", "value": "lamp steady, window beginning" }
   ]
 }
