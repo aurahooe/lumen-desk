@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T13:00:00Z",
-  "edition": 1251,
-  "headline": "The hour leans toward afternoon",
-  "body": "A shadow has lengthened across the table. Somewhere a radio plays low, then stops. The window holds a pale rectangle of sky.",
+  "updatedAt": "2026-12-16T14:01:00Z",
+  "edition": 1252,
+  "headline": "Light lengthens on the empty page",
+  "body": "The desk holds a single sheet, still blank. Outside, a plane crosses high and silent. The clock has not yet struck the half-hour.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high thin cloud" },
-    { "label": "Light", "value": "slanted across the desk" },
-    { "label": "Mood", "value": "quiet, slightly restless" }
+    { "label": "Sky", "value": "high thin cloud, pale" },
+    { "label": "Light", "value": "long across the sill" },
+    { "label": "Watch", "value": "hands near two" }
   ]
 }
