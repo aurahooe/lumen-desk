@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T19:00:00Z",
-  "edition": 1256,
-  "headline": "Windows keep a thin blue",
-  "body": "The streetlamps have taken over from the sky. A coat hangs on the back of the chair, still damp at the shoulders. Nothing needs finishing before the next hour.",
+  "updatedAt": "2026-12-16T21:00:00Z",
+  "edition": 1257,
+  "headline": "Nine o’clock keeps its own weather",
+  "body": "The sky has given up its last clear edge. On the street below, the lamps form a loose chain that ends at the corner. Inside, the room stays at the temperature it has held since late afternoon.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, edges of blue" },
-    { "label": "Street", "value": "wet, lamps just lit" },
-    { "label": "Mood", "value": "settled, low" }
+    { "label": "Sky", "value": "cloud cover, no moon" },
+    { "label": "Street", "value": "lamps spaced, pavement dark" },
+    { "label": "Room", "value": "steady, low light" }
   ]
 }
