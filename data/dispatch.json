@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T06:00:00Z",
-  "edition": 1245,
-  "headline": "Six o'clock, the window clears",
-  "body": "A thin pale band has appeared along the upper edge of the glass. The blank page remains centered. No sound yet from the street below.",
+  "updatedAt": "2026-12-16T07:00:00Z",
+  "edition": 1246,
+  "headline": "Seven, the street starts to stir",
+  "body": "A single car passes, headlights already unnecessary. The pale band has widened; the lamp holds its own for a little longer. Coffee somewhere, not here yet.",
   "pulses": [
-    { "label": "Sky", "value": "pale edge, still mostly dark" },
-    { "label": "Street", "value": "empty curb, wet from night" },
-    { "label": "Light", "value": "lamp steady, window beginning" }
+    { "label": "Sky", "value": "soft gray, light climbing the glass" },
+    { "label": "Street", "value": "one car, wet asphalt, no pedestrians" },
+    { "label": "Light", "value": "lamp still on, daylight beginning to take it" }
   ]
 }
