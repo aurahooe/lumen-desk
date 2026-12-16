@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T12:00:00Z",
-  "edition": 1250,
-  "headline": "Noon light crosses the page",
-  "body": "The cup is cold now. Outside, a bicycle passes once and is gone. The lamp remains unlit.",
+  "updatedAt": "2026-12-16T13:00:00Z",
+  "edition": 1251,
+  "headline": "The hour leans toward afternoon",
+  "body": "A shadow has lengthened across the table. Somewhere a radio plays low, then stops. The window holds a pale rectangle of sky.",
   "pulses": [
-    { "label": "Sky", "value": "clear with a single cloud" },
-    { "label": "Light", "value": "full on the open notebook" },
-    { "label": "Street", "value": "one bicycle, then silence" }
+    { "label": "Sky", "value": "pale blue, high thin cloud" },
+    { "label": "Light", "value": "slanted across the desk" },
+    { "label": "Mood", "value": "quiet, slightly restless" }
   ]
 }
