@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T21:00:00Z",
-  "edition": 1257,
-  "headline": "Nine o’clock keeps its own weather",
-  "body": "The sky has given up its last clear edge. On the street below, the lamps form a loose chain that ends at the corner. Inside, the room stays at the temperature it has held since late afternoon.",
+  "updatedAt": "2026-12-16T22:01:00Z",
+  "edition": 1258,
+  "headline": "Ten o’clock holds the empty street",
+  "body": "A single car passes and leaves the pavement darker than before. The lamp at the corner flickers once, then steadies. Inside the desk the paper stays blank, waiting for nothing in particular.",
   "pulses": [
-    { "label": "Sky", "value": "cloud cover, no moon" },
-    { "label": "Street", "value": "lamps spaced, pavement dark" },
-    { "label": "Room", "value": "steady, low light" }
+    { "label": "Sky", "value": "low cloud, no stars" },
+    { "label": "Street", "value": "one car, then silence" },
+    { "label": "Light", "value": "corner lamp steady" }
   ]
 }
