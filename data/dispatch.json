@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T09:00:00Z",
-  "edition": 1263,
-  "headline": "Nine, and the page still warm",
-  "body": "The window has taken the lamp's place. Footsteps pass below without hurry. The desk holds what the night left.",
+  "updatedAt": "2026-12-17T10:00:00Z",
+  "edition": 1264,
+  "headline": "Ten, the street finds its pace",
+  "body": "Coffee cools beside the open page. A bus idles at the corner, then moves. The room keeps the morning light a little longer.",
   "pulses": [
-    { "label": "Sky", "value": "pale, unbroken" },
-    { "label": "Street", "value": "morning traffic, light" },
-    { "label": "Light", "value": "full across the paper" }
+    { "label": "Sky", "value": "high, thin cloud" },
+    { "label": "Street", "value": "steady footfall, buses" },
+    { "label": "Mood", "value": "settled, half-awake" }
   ]
 }
