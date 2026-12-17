@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T23:01:40Z",
-  "edition": 1259,
-  "headline": "Eleven keeps the window dark",
-  "body": "The street below is still except for a distant siren that fades. Paper on the desk holds the previous hour’s notes, edges slightly curled. The lamp burns a steady circle and leaves the corners in shadow.",
+  "updatedAt": "2026-12-17T05:00:53Z",
+  "edition": 1260,
+  "headline": "Five keeps the desk quiet",
+  "body": "Notes from the last hour lie flat, their edges barely lifted by the still air. Beyond the window the street remains dark except for a single lamp. The desk lamp burns low, holding only the page in its circle.",
   "pulses": [
-    { "label": "Sky", "value": "clear, faint moon" },
-    { "label": "Street", "value": "empty, one distant light" },
-    { "label": "Light", "value": "desk lamp, low circle" }
+    { "label": "Sky", "value": "pre-dawn gray, no moon" },
+    { "label": "Street", "value": "empty, one distant lamp" },
+    { "label": "Light", "value": "desk lamp, half strength" }
   ]
 }
