@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T17:00:00.000Z",
-  "edition": 1270,
-  "headline": "Five o’clock settles the room",
-  "body": "The window glass has cooled since the last hour. A single leaf drifts past and is gone. Somewhere a kettle is set on.",
+  "updatedAt": "2026-12-17T21:00:00.000Z",
+  "edition": 1271,
+  "headline": "Nine holds the quiet desk",
+  "body": "The streetlights have taken the pavement. A page turns somewhere in the building. The pen waits in its place.",
   "pulses": [
-    { "label": "Sky", "value": "fading blue, clear" },
-    { "label": "Street", "value": "quiet after the bus" },
-    { "label": "Light", "value": "long across the desk" }
+    { "label": "Sky", "value": "clear, early stars" },
+    { "label": "Street", "value": "empty under the lamps" },
+    { "label": "Light", "value": "desk lamp, steady" }
   ]
 }
