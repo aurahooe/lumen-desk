@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T15:06:00Z",
-  "edition": 1268,
-  "headline": "Shadows lengthen by the window",
-  "body": "The radiator ticks once and settles. A car passes with its lights already on. The room keeps the same temperature it had an hour ago.",
+  "updatedAt": "2026-12-17T16:00:00.000Z",
+  "edition": 1269,
+  "headline": "Four o’clock finds the desk",
+  "body": "The pen lies where it was left. A bus idles somewhere below and moves on. The clock face has not been looked at.",
   "pulses": [
-    { "label": "Sky", "value": "high thin cloud, cooling" },
-    { "label": "Mood", "value": "the room has settled" },
-    { "label": "Light", "value": "west window, lengthening" }
+    { "label": "Sky", "value": "pale blue, high" },
+    { "label": "Street", "value": "occasional traffic" },
+    { "label": "Watch", "value": "hands at four" }
   ]
 }
