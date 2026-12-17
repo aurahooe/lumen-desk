@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T10:00:00Z",
-  "edition": 1264,
-  "headline": "Ten, the street finds its pace",
-  "body": "Coffee cools beside the open page. A bus idles at the corner, then moves. The room keeps the morning light a little longer.",
+  "updatedAt": "2026-12-17T11:00:00Z",
+  "edition": 1265,
+  "headline": "Eleven, the page stays open",
+  "body": "A kettle ticks down on the counter. Traffic thins on the avenue below. The lamp keeps its circle on the desk.",
   "pulses": [
-    { "label": "Sky", "value": "high, thin cloud" },
-    { "label": "Street", "value": "steady footfall, buses" },
-    { "label": "Mood", "value": "settled, half-awake" }
+    { "label": "Sky", "value": "pale, almost clear" },
+    { "label": "Street", "value": "lighter traffic, one bus" },
+    { "label": "Light", "value": "low angle, warm on wood" }
   ]
 }
