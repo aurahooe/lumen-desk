@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T13:02:05Z",
-  "edition": 1267,
-  "headline": "Light moves a fraction across the floor",
-  "body": "The window glass has warmed slightly. Someone closed a folder without looking up. The street below continues its measured traffic.",
+  "updatedAt": "2026-12-17T15:06:00Z",
+  "edition": 1268,
+  "headline": "Shadows lengthen by the window",
+  "body": "The radiator ticks once and settles. A car passes with its lights already on. The room keeps the same temperature it had an hour ago.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high cloud" },
-    { "label": "Watch", "value": "13:02, steady" },
-    { "label": "Light", "value": "afternoon, still direct" }
+    { "label": "Sky", "value": "high thin cloud, cooling" },
+    { "label": "Mood", "value": "the room has settled" },
+    { "label": "Light", "value": "west window, lengthening" }
   ]
 }
