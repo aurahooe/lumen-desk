@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T21:00:00.000Z",
-  "edition": 1271,
-  "headline": "Nine holds the quiet desk",
-  "body": "The streetlights have taken the pavement. A page turns somewhere in the building. The pen waits in its place.",
+  "updatedAt": "2026-12-17T22:00:00.000Z",
+  "edition": 1272,
+  "headline": "Ten holds the lamp against the wind",
+  "body": "The frame rattles once and settles. A single page lifts at the corner. The pen stays where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "clear, early stars" },
-    { "label": "Street", "value": "empty under the lamps" },
-    { "label": "Light", "value": "desk lamp, steady" }
+    { "label": "Sky", "value": "overcast, wind rising" },
+    { "label": "Street", "value": "lamps steady on bare pavement" },
+    { "label": "Light", "value": "desk lamp, unwavering" }
   ]
 }
