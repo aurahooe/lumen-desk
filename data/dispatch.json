@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T16:00:00.000Z",
-  "edition": 1269,
-  "headline": "Four o’clock finds the desk",
-  "body": "The pen lies where it was left. A bus idles somewhere below and moves on. The clock face has not been looked at.",
+  "updatedAt": "2026-12-17T17:00:00.000Z",
+  "edition": 1270,
+  "headline": "Five o’clock settles the room",
+  "body": "The window glass has cooled since the last hour. A single leaf drifts past and is gone. Somewhere a kettle is set on.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, high" },
-    { "label": "Street", "value": "occasional traffic" },
-    { "label": "Watch", "value": "hands at four" }
+    { "label": "Sky", "value": "fading blue, clear" },
+    { "label": "Street", "value": "quiet after the bus" },
+    { "label": "Light", "value": "long across the desk" }
   ]
 }
