@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T06:00:00Z",
-  "edition": 1261,
-  "headline": "Six settles on the blotter",
-  "body": "The last sheet is squared and set aside. Light from the window is still thin, almost the color of the paper. The desk lamp remains the only definite thing in the room.",
+  "updatedAt": "2026-12-17T07:00:00Z",
+  "edition": 1262,
+  "headline": "Seven lifts the thin light",
+  "body": "A bus passes below with its lights still burning. The paper on the desk has taken on a faint warmth from the window. Outside, the gray is no longer empty.",
   "pulses": [
-    { "label": "Sky", "value": "early gray, no color yet" },
-    { "label": "Street", "value": "vacant, one lamp still on" },
-    { "label": "Light", "value": "desk lamp, low and even" }
+    { "label": "Sky", "value": "pale gray, a trace of blue" },
+    { "label": "Street", "value": "first footsteps, one bus" },
+    { "label": "Light", "value": "window gaining on the lamp" }
   ]
 }
