@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T11:00:00Z",
-  "edition": 1265,
-  "headline": "Eleven, the page stays open",
-  "body": "A kettle ticks down on the counter. Traffic thins on the avenue below. The lamp keeps its circle on the desk.",
+  "updatedAt": "2026-12-17T12:00:00Z",
+  "edition": 1266,
+  "headline": "The hour turns without fanfare",
+  "body": "Dust hangs in the beam from the south window. A chair creaks as someone shifts. Outside, the street keeps its even pace.",
   "pulses": [
-    { "label": "Sky", "value": "pale, almost clear" },
-    { "label": "Street", "value": "lighter traffic, one bus" },
-    { "label": "Light", "value": "low angle, warm on wood" }
+    { "label": "Sky", "value": "high and pale" },
+    { "label": "Watch", "value": "12:00, no seconds" },
+    { "label": "Light", "value": "noon, almost flat" }
   ]
 }
