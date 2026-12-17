@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T22:00:00.000Z",
-  "edition": 1272,
-  "headline": "Ten holds the lamp against the wind",
-  "body": "The frame rattles once and settles. A single page lifts at the corner. The pen stays where it was left.",
+  "updatedAt": "2026-12-17T23:00:00.000Z",
+  "edition": 1273,
+  "headline": "Eleven finds the room empty",
+  "body": "The lamp holds steady. No new pages. The street outside has gone quiet.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, wind rising" },
-    { "label": "Street", "value": "lamps steady on bare pavement" },
-    { "label": "Light", "value": "desk lamp, unwavering" }
+    { "label": "Sky", "value": "clear, faint stars" },
+    { "label": "Street", "value": "empty, one lamp burning" },
+    { "label": "Light", "value": "desk lamp, warm and still" }
   ]
 }
