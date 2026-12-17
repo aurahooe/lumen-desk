@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T05:00:53Z",
-  "edition": 1260,
-  "headline": "Five keeps the desk quiet",
-  "body": "Notes from the last hour lie flat, their edges barely lifted by the still air. Beyond the window the street remains dark except for a single lamp. The desk lamp burns low, holding only the page in its circle.",
+  "updatedAt": "2026-12-17T06:00:00Z",
+  "edition": 1261,
+  "headline": "Six settles on the blotter",
+  "body": "The last sheet is squared and set aside. Light from the window is still thin, almost the color of the paper. The desk lamp remains the only definite thing in the room.",
   "pulses": [
-    { "label": "Sky", "value": "pre-dawn gray, no moon" },
-    { "label": "Street", "value": "empty, one distant lamp" },
-    { "label": "Light", "value": "desk lamp, half strength" }
+    { "label": "Sky", "value": "early gray, no color yet" },
+    { "label": "Street", "value": "vacant, one lamp still on" },
+    { "label": "Light", "value": "desk lamp, low and even" }
   ]
 }
