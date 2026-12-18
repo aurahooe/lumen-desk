@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T06:00:00.000Z",
-  "edition": 1275,
-  "headline": "Rain arrives before the light",
-  "body": "The frost has gone from the pane. A thin rain moves across the empty street. The desk stays dark while the room waits.",
+  "updatedAt": "2026-12-18T07:00:00.000Z",
+  "edition": 1276,
+  "headline": "Mist replaces the rain",
+  "body": "The street has gone quiet under the thinner fall. Water still beads on the glass. The lamp remains unlit.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, fine rain starting" },
-    { "label": "Street", "value": "wet pavement, no footsteps" },
-    { "label": "Light", "value": "window grey, lamp off" }
+    { "label": "Sky", "value": "low cloud, misting rain" },
+    { "label": "Street", "value": "wet asphalt, empty" },
+    { "label": "Light", "value": "window pale, no lamp" }
   ]
 }
