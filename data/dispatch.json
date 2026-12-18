@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T21:00:00.000Z",
-  "edition": 1285,
-  "headline": "Nine and the room holds",
-  "body": "The window glass has gone cold to the touch. A bus sighs two streets over and does not return. The pen rests where it was left, ink still wet at the tip.",
+  "updatedAt": "2026-12-18T23:00:00.000Z",
+  "edition": 1286,
+  "headline": "Cold glass, quiet hour",
+  "body": "The window takes the heat from the hand and keeps it. A single car passes two blocks down and is gone. The page waits under the lamp, margin still blank.",
   "pulses": [
-    { "label": "Sky", "value": "deep, stars thin over the rooftops" },
-    { "label": "Street", "value": "quiet, one bus then nothing" },
+    { "label": "Sky", "value": "clear, thin stars over the chimneys" },
+    { "label": "Street", "value": "empty, one car then silence" },
     { "label": "Light", "value": "amber, steady on the open page" }
   ]
 }
