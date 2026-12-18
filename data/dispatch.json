@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T19:00:00.000Z",
-  "edition": 1284,
-  "headline": "The lamp holds past seven",
-  "body": "The street has emptied to a single set of footsteps that fade. A low wind moves the curtain once and stops. The page stays open under the warm pool of light.",
+  "updatedAt": "2026-12-18T21:00:00.000Z",
+  "edition": 1285,
+  "headline": "Nine and the room holds",
+  "body": "The window glass has gone cold to the touch. A bus sighs two streets over and does not return. The pen rests where it was left, ink still wet at the tip.",
   "pulses": [
-    { "label": "Sky", "value": "deep blue, first clear stars" },
-    { "label": "Street", "value": "nearly empty, distant footsteps" },
-    { "label": "Light", "value": "steady amber on the blotter" }
+    { "label": "Sky", "value": "deep, stars thin over the rooftops" },
+    { "label": "Street", "value": "quiet, one bus then nothing" },
+    { "label": "Light", "value": "amber, steady on the open page" }
   ]
 }
