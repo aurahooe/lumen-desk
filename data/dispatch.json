@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T15:01:53.000Z",
-  "edition": 1281,
-  "headline": "Three o'clock, the light has shifted",
-  "body": "Shadows lengthen along the shutter. A single leaf rests against the base. Somewhere a radio plays low, then stops.",
+  "updatedAt": "2026-12-18T16:01:00.000Z",
+  "edition": 1282,
+  "headline": "Four o'clock and the desk is quiet",
+  "body": "The window glass has cooled. A pen lies across the open page. Outside, a bicycle passes and is gone.",
   "pulses": [
-    { "label": "Sky", "value": "pale gold, high thin cloud" },
-    { "label": "Street", "value": "empty, warm asphalt" },
-    { "label": "Light", "value": "angled, catching the edges" }
+    { "label": "Sky", "value": "thin blue, cooling fast" },
+    { "label": "Street", "value": "quiet, one distant engine" },
+    { "label": "Light", "value": "low, warm on the sill" }
   ]
 }
