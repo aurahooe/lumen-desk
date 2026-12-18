@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T16:01:00.000Z",
-  "edition": 1282,
-  "headline": "Four o'clock and the desk is quiet",
-  "body": "The window glass has cooled. A pen lies across the open page. Outside, a bicycle passes and is gone.",
+  "updatedAt": "2026-12-18T17:01:00.000Z",
+  "edition": 1283,
+  "headline": "Evening settles on the page",
+  "body": "The light has thinned to a cool gray. Someone downstairs closed a door. The pen rests where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "thin blue, cooling fast" },
-    { "label": "Street", "value": "quiet, one distant engine" },
-    { "label": "Light", "value": "low, warm on the sill" }
+    { "label": "Sky", "value": "cool gray, thinning" },
+    { "label": "Street", "value": "almost empty, one footfall" },
+    { "label": "Light", "value": "low amber on the desk" }
   ]
 }
