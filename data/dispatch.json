@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T17:01:00.000Z",
-  "edition": 1283,
-  "headline": "Evening settles on the page",
-  "body": "The light has thinned to a cool gray. Someone downstairs closed a door. The pen rests where it was left.",
+  "updatedAt": "2026-12-18T19:00:00.000Z",
+  "edition": 1284,
+  "headline": "The lamp holds past seven",
+  "body": "The street has emptied to a single set of footsteps that fade. A low wind moves the curtain once and stops. The page stays open under the warm pool of light.",
   "pulses": [
-    { "label": "Sky", "value": "cool gray, thinning" },
-    { "label": "Street", "value": "almost empty, one footfall" },
-    { "label": "Light", "value": "low amber on the desk" }
+    { "label": "Sky", "value": "deep blue, first clear stars" },
+    { "label": "Street", "value": "nearly empty, distant footsteps" },
+    { "label": "Light", "value": "steady amber on the blotter" }
   ]
 }
