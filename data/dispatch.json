@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T13:01:51.000Z",
-  "edition": 1280,
-  "headline": "One o'clock and the shop stays dark",
-  "body": "The metal shutter has not moved. A plastic bag turns once in the doorway. The clock above the counter keeps its own time.",
+  "updatedAt": "2026-12-18T15:01:53.000Z",
+  "edition": 1281,
+  "headline": "Three o'clock, the light has shifted",
+  "body": "Shadows lengthen along the shutter. A single leaf rests against the base. Somewhere a radio plays low, then stops.",
   "pulses": [
-    { "label": "Sky", "value": "clear blue, faint haze" },
-    { "label": "Street", "value": "quiet gray, curb dust" },
-    { "label": "Light", "value": "flat across the glass" }
+    { "label": "Sky", "value": "pale gold, high thin cloud" },
+    { "label": "Street", "value": "empty, warm asphalt" },
+    { "label": "Light", "value": "angled, catching the edges" }
   ]
 }
