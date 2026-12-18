@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T23:00:00.000Z",
-  "edition": 1273,
-  "headline": "Eleven finds the room empty",
-  "body": "The lamp holds steady. No new pages. The street outside has gone quiet.",
+  "updatedAt": "2026-12-18T03:00:00.000Z",
+  "edition": 1274,
+  "headline": "Three finds the lamp alone",
+  "body": "The building has settled. One light remains on the desk. Outside, the street keeps its frost without traffic.",
   "pulses": [
-    { "label": "Sky", "value": "clear, faint stars" },
-    { "label": "Street", "value": "empty, one lamp burning" },
-    { "label": "Light", "value": "desk lamp, warm and still" }
+    { "label": "Sky", "value": "clear, no moon yet" },
+    { "label": "Street", "value": "empty, frost on the glass" },
+    { "label": "Light", "value": "desk lamp, warm and steady" }
   ]
 }
