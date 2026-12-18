@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T08:00:00.000Z",
-  "edition": 1277,
-  "headline": "Pale hour on wet stone",
-  "body": "The rain has lifted. The street keeps its darker shine a little longer than the sky. A window opens somewhere, then the latch catches.",
+  "updatedAt": "2026-12-18T11:00:50.000Z",
+  "edition": 1278,
+  "headline": "Clearing sky over drying curb",
+  "body": "The last of the night rain is leaving the gutters. A shopkeeper sweeps water toward the drain. The clock in the window is three minutes slow.",
   "pulses": [
-    { "label": "Sky", "value": "thin high cloud, early sun" },
-    { "label": "Street", "value": "damp asphalt, one footprint" },
-    { "label": "Light", "value": "low light on the sill" }
+    { "label": "Sky", "value": "high thin blue, no cloud" },
+    { "label": "Street", "value": "wet curb drying to gray" },
+    { "label": "Light", "value": "sharp on the opposite wall" }
   ]
 }
