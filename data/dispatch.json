@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T11:00:50.000Z",
-  "edition": 1278,
-  "headline": "Clearing sky over drying curb",
-  "body": "The last of the night rain is leaving the gutters. A shopkeeper sweeps water toward the drain. The clock in the window is three minutes slow.",
+  "updatedAt": "2026-12-18T12:00:41.000Z",
+  "edition": 1279,
+  "headline": "Noon settles on the emptied street",
+  "body": "The last dampness has left the curb. A bicycle leans against the lamp post, chain ticking once. The clock remains three minutes behind.",
   "pulses": [
-    { "label": "Sky", "value": "high thin blue, no cloud" },
-    { "label": "Street", "value": "wet curb drying to gray" },
-    { "label": "Light", "value": "sharp on the opposite wall" }
+    { "label": "Sky", "value": "pale blue, no movement" },
+    { "label": "Street", "value": "dry gray, one wet seam" },
+    { "label": "Light", "value": "hard on the closed shutters" }
   ]
 }
