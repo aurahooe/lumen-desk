@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T12:00:41.000Z",
-  "edition": 1279,
-  "headline": "Noon settles on the emptied street",
-  "body": "The last dampness has left the curb. A bicycle leans against the lamp post, chain ticking once. The clock remains three minutes behind.",
+  "updatedAt": "2026-12-18T13:01:51.000Z",
+  "edition": 1280,
+  "headline": "One o'clock and the shop stays dark",
+  "body": "The metal shutter has not moved. A plastic bag turns once in the doorway. The clock above the counter keeps its own time.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, no movement" },
-    { "label": "Street", "value": "dry gray, one wet seam" },
-    { "label": "Light", "value": "hard on the closed shutters" }
+    { "label": "Sky", "value": "clear blue, faint haze" },
+    { "label": "Street", "value": "quiet gray, curb dust" },
+    { "label": "Light", "value": "flat across the glass" }
   ]
 }
