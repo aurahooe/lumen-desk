@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T07:00:00.000Z",
-  "edition": 1289,
-  "headline": "Seven holds the room in half-light",
-  "body": "The window glass has gone cold to the touch. A radiator ticks once and settles. Outside, nothing moves on the pavement.",
+  "updatedAt": "2026-12-19T08:00:00.000Z",
+  "edition": 1290,
+  "headline": "Eight rests against the cold pane",
+  "body": "The radiator has gone quiet. A paler grey begins above the roofs. Outside, the frost holds along the curb.",
   "pulses": [
-    { "label": "Sky", "value": "cloudy, the dark not yet lifted" },
-    { "label": "Street", "value": "still, thin frost along the curb" },
-    { "label": "Light", "value": "low amber under the shade" }
+    { "label": "Sky", "value": "thinning grey, day just starting" },
+    { "label": "Street", "value": "still, frost sharp on the stones" },
+    { "label": "Light", "value": "amber held under the shade" }
   ]
 }
