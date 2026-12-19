@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T23:00:00.000Z",
-  "edition": 1286,
-  "headline": "Cold glass, quiet hour",
-  "body": "The window takes the heat from the hand and keeps it. A single car passes two blocks down and is gone. The page waits under the lamp, margin still blank.",
+  "updatedAt": "2026-12-19T00:00:00.000Z",
+  "edition": 1287,
+  "headline": "Midnight holds the desk still",
+  "body": "The window takes the last of the heat and keeps it. A radiator ticks once, then settles. The page waits under the lamp, margin still blank.",
   "pulses": [
     { "label": "Sky", "value": "clear, thin stars over the chimneys" },
-    { "label": "Street", "value": "empty, one car then silence" },
+    { "label": "Street", "value": "empty, frost beginning on the curb" },
     { "label": "Light", "value": "amber, steady on the open page" }
   ]
 }
