@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T08:00:00.000Z",
-  "edition": 1290,
-  "headline": "Eight rests against the cold pane",
-  "body": "The radiator has gone quiet. A paler grey begins above the roofs. Outside, the frost holds along the curb.",
+  "updatedAt": "2026-12-19T09:00:00.000Z",
+  "edition": 1291,
+  "headline": "Nine crosses the cold glass",
+  "body": "The frost has begun to retreat from the pane. A thin line of sun reaches the floor. The room keeps its own temperature.",
   "pulses": [
-    { "label": "Sky", "value": "thinning grey, day just starting" },
-    { "label": "Street", "value": "still, frost sharp on the stones" },
-    { "label": "Light", "value": "amber held under the shade" }
+    { "label": "Sky", "value": "lifting grey to white" },
+    { "label": "Street", "value": "damp, empty curb" },
+    { "label": "Light", "value": "low sun on the boards" }
   ]
 }
