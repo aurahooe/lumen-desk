@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T20:12:00.000Z",
-  "edition": 1296,
-  "headline": "Night folds over the desk edge",
-  "body": "The window has gone fully dark. A pencil rests where the last line stopped. Below, the street holds a single distant light.",
+  "updatedAt": "2026-12-19T21:00:00.000Z",
+  "edition": 1297,
+  "headline": "Lamp holds the only bright thing",
+  "body": "The window glass has cooled to the touch. A single sheet waits under the pencil. Somewhere below, a door closes and stays closed.",
   "pulses": [
-    { "label": "Sky", "value": "full dark, faint city glow" },
-    { "label": "Street", "value": "quiet, one car passing slow" },
-    { "label": "Light", "value": "amber pool on the blotter" }
+    { "label": "Sky", "value": "black, thin high clouds" },
+    { "label": "Street", "value": "still, wet patches reflecting" },
+    { "label": "Light", "value": "warm circle, edge sharp on paper" }
   ]
 }
