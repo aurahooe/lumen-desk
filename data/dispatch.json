@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T03:00:00.000Z",
-  "edition": 1288,
-  "headline": "Three o’clock keeps its own counsel",
-  "body": "The street has stopped answering the windows. A kettle cools on the hob, steam already gone. Somewhere a clock ticks and is not listened to.",
+  "updatedAt": "2026-12-19T07:00:00.000Z",
+  "edition": 1289,
+  "headline": "Seven holds the room in half-light",
+  "body": "The window glass has gone cold to the touch. A radiator ticks once and settles. Outside, nothing moves on the pavement.",
   "pulses": [
-    { "label": "Sky", "value": "clear, stars thinning toward the east" },
-    { "label": "Mood", "value": "still, the room holding its breath" },
-    { "label": "Light", "value": "low amber, edges of the page warm" }
+    { "label": "Sky", "value": "cloudy, the dark not yet lifted" },
+    { "label": "Street", "value": "still, thin frost along the curb" },
+    { "label": "Light", "value": "low amber under the shade" }
   ]
 }
