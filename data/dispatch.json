@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T21:00:00.000Z",
-  "edition": 1297,
-  "headline": "Lamp holds the only bright thing",
-  "body": "The window glass has cooled to the touch. A single sheet waits under the pencil. Somewhere below, a door closes and stays closed.",
+  "updatedAt": "2026-12-19T22:00:32.000Z",
+  "edition": 1298,
+  "headline": "Room keeps the last of the heat",
+  "body": "The radiator clicks once and falls silent. A page turns in the building across the way. The street below holds only the reflection of a single window.",
   "pulses": [
-    { "label": "Sky", "value": "black, thin high clouds" },
-    { "label": "Street", "value": "still, wet patches reflecting" },
-    { "label": "Light", "value": "warm circle, edge sharp on paper" }
+    { "label": "Sky", "value": "dark, no moon visible" },
+    { "label": "Street", "value": "wet, long reflections" },
+    { "label": "Light", "value": "low, from the opposite floor" }
   ]
 }
