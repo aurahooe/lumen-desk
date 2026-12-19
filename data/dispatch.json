@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T18:33:00.000Z",
-  "edition": 1294,
-  "headline": "Lamp light on the open page",
-  "body": "The city cools. A single page remains where it was left. Somewhere a radio plays low, almost inaudible.",
+  "updatedAt": "2026-12-19T19:50:00.000Z",
+  "edition": 1295,
+  "headline": "Evening holds the empty chair",
+  "body": "The lamp has not moved since the last turn. Outside, traffic thins to a single note. A page waits under the shade, unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "deep blue, first stars" },
-    { "label": "Light", "value": "warm under the shade" },
-    { "label": "Street", "value": "quiet, headlights distant" }
+    { "label": "Sky", "value": "deep indigo, streetlights rising" },
+    { "label": "Street", "value": "sparse, a bus turning the corner" },
+    { "label": "Light", "value": "steady amber on the blotter" }
   ]
 }
