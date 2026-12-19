@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T22:00:32.000Z",
-  "edition": 1298,
-  "headline": "Room keeps the last of the heat",
-  "body": "The radiator clicks once and falls silent. A page turns in the building across the way. The street below holds only the reflection of a single window.",
+  "updatedAt": "2026-12-19T23:00:45.000Z",
+  "edition": 1299,
+  "headline": "Window holds the unlit street",
+  "body": "A kettle cools on the far counter. Someone coughs once on the stair and does not continue. The desk lamp draws a small circle that does not reach the wall.",
   "pulses": [
-    { "label": "Sky", "value": "dark, no moon visible" },
-    { "label": "Street", "value": "wet, long reflections" },
-    { "label": "Light", "value": "low, from the opposite floor" }
+    { "label": "Sky", "value": "clouded, no stars" },
+    { "label": "Street", "value": "empty, parked cars" },
+    { "label": "Light", "value": "single bulb, warm" }
   ]
 }
