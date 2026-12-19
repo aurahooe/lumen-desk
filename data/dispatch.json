@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T12:00:00.000Z",
-  "edition": 1292,
-  "headline": "The hour sits unclaimed",
-  "body": "Light has climbed past the sill and stopped. The radiator ticks once, then keeps its silence. Outside, a door closes somewhere down the block.",
+  "updatedAt": "2026-12-19T14:00:00.000Z",
+  "edition": 1293,
+  "headline": "Dust settles on the page",
+  "body": "The window glass has warmed. A pencil lies where it was left. In the next room, a clock considers the half hour.",
   "pulses": [
-    { "label": "Sky", "value": "high white, no cloud" },
-    { "label": "Street", "value": "wet pavement drying" },
-    { "label": "Light", "value": "full on the table edge" }
+    { "label": "Sky", "value": "pale blue, thin cloud" },
+    { "label": "Light", "value": "slanted across the floor" },
+    { "label": "Street", "value": "empty, late sun" }
   ]
 }
