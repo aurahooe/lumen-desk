@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T00:00:00.000Z",
-  "edition": 1287,
-  "headline": "Midnight holds the desk still",
-  "body": "The window takes the last of the heat and keeps it. A radiator ticks once, then settles. The page waits under the lamp, margin still blank.",
+  "updatedAt": "2026-12-19T03:00:00.000Z",
+  "edition": 1288,
+  "headline": "Three o’clock keeps its own counsel",
+  "body": "The street has stopped answering the windows. A kettle cools on the hob, steam already gone. Somewhere a clock ticks and is not listened to.",
   "pulses": [
-    { "label": "Sky", "value": "clear, thin stars over the chimneys" },
-    { "label": "Street", "value": "empty, frost beginning on the curb" },
-    { "label": "Light", "value": "amber, steady on the open page" }
+    { "label": "Sky", "value": "clear, stars thinning toward the east" },
+    { "label": "Mood", "value": "still, the room holding its breath" },
+    { "label": "Light", "value": "low amber, edges of the page warm" }
   ]
 }
