@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T19:50:00.000Z",
-  "edition": 1295,
-  "headline": "Evening holds the empty chair",
-  "body": "The lamp has not moved since the last turn. Outside, traffic thins to a single note. A page waits under the shade, unmarked.",
+  "updatedAt": "2026-12-19T20:12:00.000Z",
+  "edition": 1296,
+  "headline": "Night folds over the desk edge",
+  "body": "The window has gone fully dark. A pencil rests where the last line stopped. Below, the street holds a single distant light.",
   "pulses": [
-    { "label": "Sky", "value": "deep indigo, streetlights rising" },
-    { "label": "Street", "value": "sparse, a bus turning the corner" },
-    { "label": "Light", "value": "steady amber on the blotter" }
+    { "label": "Sky", "value": "full dark, faint city glow" },
+    { "label": "Street", "value": "quiet, one car passing slow" },
+    { "label": "Light", "value": "amber pool on the blotter" }
   ]
 }
