@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T14:00:00.000Z",
-  "edition": 1293,
-  "headline": "Dust settles on the page",
-  "body": "The window glass has warmed. A pencil lies where it was left. In the next room, a clock considers the half hour.",
+  "updatedAt": "2026-12-19T18:33:00.000Z",
+  "edition": 1294,
+  "headline": "Lamp light on the open page",
+  "body": "The city cools. A single page remains where it was left. Somewhere a radio plays low, almost inaudible.",
   "pulses": [
-    { "label": "Sky", "value": "pale blue, thin cloud" },
-    { "label": "Light", "value": "slanted across the floor" },
-    { "label": "Street", "value": "empty, late sun" }
+    { "label": "Sky", "value": "deep blue, first stars" },
+    { "label": "Light", "value": "warm under the shade" },
+    { "label": "Street", "value": "quiet, headlights distant" }
   ]
 }
