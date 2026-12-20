@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T08:00:00.000Z",
-  "edition": 1305,
-  "headline": "Before the light chooses",
-  "body": "The blotter keeps the faint ridge of yesterday’s note. A cup sits at the edge, heat already gone. The window shows only the first pale of the sky.",
+  "updatedAt": "2026-12-20T09:00:42.000Z",
+  "edition": 1306,
+  "headline": "The window clears by degrees",
+  "body": "Condensation has retreated to the upper corners. Outside, a bicycle leans against the lamp post, chain catching light. Inside, the blotter shows the same faint ridge.",
   "pulses": [
-    { "label": "Sky", "value": "thin, still colorless" },
-    { "label": "Street", "value": "one car, then none" },
-    { "label": "Light", "value": "below the rooftops" }
+    { "label": "Sky", "value": "pale blue, no hurry" },
+    { "label": "Street", "value": "drying pavement, one bicycle" },
+    { "label": "Light", "value": "across the desk, even" }
   ]
 }
