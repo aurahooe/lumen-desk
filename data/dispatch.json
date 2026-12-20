@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T07:00:00.000Z",
-  "edition": 1304,
-  "headline": "The desk keeps the quiet",
-  "body": "A single cup has gone cold at the edge of the blotter. Outside, the street has not yet chosen its direction. The lamp does not argue.",
+  "updatedAt": "2026-12-20T08:00:00.000Z",
+  "edition": 1305,
+  "headline": "Before the light chooses",
+  "body": "The blotter keeps the faint ridge of yesterday’s note. A cup sits at the edge, heat already gone. The window shows only the first pale of the sky.",
   "pulses": [
-    { "label": "Sky", "value": "pale, still undecided" },
-    { "label": "Mood", "value": "low and even" },
-    { "label": "Light", "value": "held at the window" }
+    { "label": "Sky", "value": "thin, still colorless" },
+    { "label": "Street", "value": "one car, then none" },
+    { "label": "Light", "value": "below the rooftops" }
   ]
 }
