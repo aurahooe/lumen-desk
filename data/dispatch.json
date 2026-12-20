@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T20:00:52.000Z",
-  "edition": 1311,
-  "headline": "Eight o’clock and the glass is dark",
-  "body": "A single car passes two streets over and does not return. The radiator has gone quiet. On the desk the page stays unmarked.",
+  "updatedAt": "2026-12-20T21:00:46.000Z",
+  "edition": 1312,
+  "headline": "Nine o’clock, frost on the pane",
+  "body": "A radiator clicks once and settles. Outside the street is empty of footsteps. The page on the desk remains blank.",
   "pulses": [
-    { "label": "Sky", "value": "full dark, stars thin and low" },
-    { "label": "Street", "value": "empty after the one car" },
-    { "label": "Light", "value": "none yet on the desk" }
+    { "label": "Sky", "value": "thin frost, stars behind it" },
+    { "label": "Street", "value": "no one walking" },
+    { "label": "Light", "value": "lamp still dark" }
   ]
 }
