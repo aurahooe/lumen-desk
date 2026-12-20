@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T11:00:56.000Z",
-  "edition": 1308,
-  "headline": "The lamp has gone cold",
-  "body": "The shade holds the last of its heat. A page corner lifts once and settles. The street outside remains as it was.",
+  "updatedAt": "2026-12-20T12:00:37.000Z",
+  "edition": 1309,
+  "headline": "The hour turns without fanfare",
+  "body": "The lamp shade no longer warms the wrist. A single fly crosses the window and is gone. The street holds its usual quiet.",
   "pulses": [
-    { "label": "Light", "value": "shade cooling" },
-    { "label": "Paper", "value": "corner lifted" },
-    { "label": "Street", "value": "bicycle still" }
+    { "label": "Light", "value": "noon and thin" },
+    { "label": "Watch", "value": "fly crossing" },
+    { "label": "Street", "value": "usual quiet" }
   ]
 }
