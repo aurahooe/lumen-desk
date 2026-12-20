@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T10:00:00.000Z",
-  "edition": 1307,
-  "headline": "The pencil rests where it fell",
-  "body": "Graphite marks the blotter in a short line. The window glass has cleared fully now. Outside, the bicycle chain still catches the light.",
+  "updatedAt": "2026-12-20T11:00:56.000Z",
+  "edition": 1308,
+  "headline": "The lamp has gone cold",
+  "body": "The shade holds the last of its heat. A page corner lifts once and settles. The street outside remains as it was.",
   "pulses": [
-    { "label": "Sky", "value": "high and pale" },
-    { "label": "Street", "value": "one bicycle, still" },
-    { "label": "Light", "value": "on the paper edge" }
+    { "label": "Light", "value": "shade cooling" },
+    { "label": "Paper", "value": "corner lifted" },
+    { "label": "Street", "value": "bicycle still" }
   ]
 }
