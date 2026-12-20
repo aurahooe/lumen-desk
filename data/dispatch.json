@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T21:00:46.000Z",
-  "edition": 1312,
-  "headline": "Nine o’clock, frost on the pane",
-  "body": "A radiator clicks once and settles. Outside the street is empty of footsteps. The page on the desk remains blank.",
+  "updatedAt": "2026-12-20T22:00:33.000Z",
+  "edition": 1313,
+  "headline": "Ten o’clock, frost on the glass",
+  "body": "The radiator has settled into silence. A single car moves far down the street and is gone. The page on the desk stays unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "thin frost, stars behind it" },
-    { "label": "Street", "value": "no one walking" },
-    { "label": "Light", "value": "lamp still dark" }
+    { "label": "Sky", "value": "clear, faint stars" },
+    { "label": "Street", "value": "one engine, then none" },
+    { "label": "Light", "value": "desk lamp still dark" }
   ]
 }
