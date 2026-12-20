@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T06:00:42.000Z",
-  "edition": 1303,
-  "headline": "Before the first voice",
-  "body": "The intersection holds no footsteps. Frost sits on the metal rail and does not melt. The lamp remains where it was left.",
+  "updatedAt": "2026-12-20T07:00:00.000Z",
+  "edition": 1304,
+  "headline": "The desk keeps the quiet",
+  "body": "A single cup has gone cold at the edge of the blotter. Outside, the street has not yet chosen its direction. The lamp does not argue.",
   "pulses": [
-    { "label": "Sky", "value": "grey, just lifting" },
-    { "label": "Street", "value": "empty, frost on rail" },
-    { "label": "Light", "value": "thin at the glass" }
+    { "label": "Sky", "value": "pale, still undecided" },
+    { "label": "Mood", "value": "low and even" },
+    { "label": "Light", "value": "held at the window" }
   ]
 }
