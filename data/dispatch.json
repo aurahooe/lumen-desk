@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T22:00:33.000Z",
-  "edition": 1313,
-  "headline": "Ten o’clock, frost on the glass",
-  "body": "The radiator has settled into silence. A single car moves far down the street and is gone. The page on the desk stays unmarked.",
+  "updatedAt": "2026-12-20T23:00:40.000Z",
+  "edition": 1314,
+  "headline": "Eleven, frost still on the glass",
+  "body": "The radiator has settled deeper into silence. A single streetlamp holds the empty road. The page on the desk remains unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "clear, faint stars" },
-    { "label": "Street", "value": "one engine, then none" },
+    { "label": "Sky", "value": "clear, faint stars above the glow" },
+    { "label": "Street", "value": "no engines, only distant wind" },
     { "label": "Light", "value": "desk lamp still dark" }
   ]
 }
