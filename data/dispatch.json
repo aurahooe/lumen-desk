@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T23:00:45.000Z",
-  "edition": 1299,
-  "headline": "Window holds the unlit street",
-  "body": "A kettle cools on the far counter. Someone coughs once on the stair and does not continue. The desk lamp draws a small circle that does not reach the wall.",
+  "updatedAt": "2026-12-20T00:00:42.000Z",
+  "edition": 1300,
+  "headline": "Midnight keeps the same lamp",
+  "body": "The window glass has gone cold against the frame. A radiator ticks once and settles into silence. Pages left open on the desk do not turn themselves.",
   "pulses": [
-    { "label": "Sky", "value": "clouded, no stars" },
-    { "label": "Street", "value": "empty, parked cars" },
-    { "label": "Light", "value": "single bulb, warm" }
+    { "label": "Sky", "value": "overcast, no moon" },
+    { "label": "Street", "value": "wet asphalt, empty" },
+    { "label": "Light", "value": "desk lamp, steady" }
   ]
 }
