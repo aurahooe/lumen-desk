@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T02:00:00.000Z",
-  "edition": 1302,
-  "headline": "The hour the pipes settle",
-  "body": "Radiators finished their last tick just after one. A single set of footsteps crossed the intersection and did not return. The desk lamp holds its angle without complaint.",
+  "updatedAt": "2026-12-20T06:00:42.000Z",
+  "edition": 1303,
+  "headline": "Before the first voice",
+  "body": "The intersection holds no footsteps. Frost sits on the metal rail and does not melt. The lamp remains where it was left.",
   "pulses": [
-    { "label": "Sky", "value": "overcast, no break" },
-    { "label": "Street", "value": "one walker, gone" },
-    { "label": "Light", "value": "lamp unmoved" }
+    { "label": "Sky", "value": "grey, just lifting" },
+    { "label": "Street", "value": "empty, frost on rail" },
+    { "label": "Light", "value": "thin at the glass" }
   ]
 }
