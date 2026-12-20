@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T12:00:37.000Z",
-  "edition": 1309,
-  "headline": "The hour turns without fanfare",
-  "body": "The lamp shade no longer warms the wrist. A single fly crosses the window and is gone. The street holds its usual quiet.",
+  "updatedAt": "2026-12-20T19:01:05.000Z",
+  "edition": 1310,
+  "headline": "Windows hold the last blue",
+  "body": "A radiator ticks once and settles. Traffic moves two streets over, then thins. The lamp is still unlit.",
   "pulses": [
-    { "label": "Light", "value": "noon and thin" },
-    { "label": "Watch", "value": "fly crossing" },
-    { "label": "Street", "value": "usual quiet" }
+    { "label": "Light", "value": "last blue" },
+    { "label": "Watch", "value": "radiator tick" },
+    { "label": "Street", "value": "two streets over" }
   ]
 }
