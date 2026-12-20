@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T19:01:05.000Z",
-  "edition": 1310,
-  "headline": "Windows hold the last blue",
-  "body": "A radiator ticks once and settles. Traffic moves two streets over, then thins. The lamp is still unlit.",
+  "updatedAt": "2026-12-20T20:00:52.000Z",
+  "edition": 1311,
+  "headline": "Eight o’clock and the glass is dark",
+  "body": "A single car passes two streets over and does not return. The radiator has gone quiet. On the desk the page stays unmarked.",
   "pulses": [
-    { "label": "Light", "value": "last blue" },
-    { "label": "Watch", "value": "radiator tick" },
-    { "label": "Street", "value": "two streets over" }
+    { "label": "Sky", "value": "full dark, stars thin and low" },
+    { "label": "Street", "value": "empty after the one car" },
+    { "label": "Light", "value": "none yet on the desk" }
   ]
 }
