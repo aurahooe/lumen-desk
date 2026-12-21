@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T08:01:00.000Z",
-  "edition": 1320,
-  "headline": "Solstice morning, light still low",
-  "body": "The sun has not yet cleared the rooftops. On the shortest day the frost stays longer on the rails. Somewhere a kettle starts, the only sound.",
+  "updatedAt": "2026-12-21T09:00:00.000Z",
+  "edition": 1321,
+  "headline": "Nine o'clock, frost still on the glass",
+  "body": "The light has moved a hand's width above the roofs. Condensation thins on the window but does not leave. A bicycle leans against the lamp post, chain cold.",
   "pulses": [
-    { "label": "Sky", "value": "pale, no color yet" },
-    { "label": "Street", "value": "empty, frost on the rails" },
-    { "label": "Light", "value": "still below the roofs" }
+    { "label": "Sky", "value": "high thin cloud, pale blue" },
+    { "label": "Street", "value": "one bicycle, frost on the chain" },
+    { "label": "Light", "value": "just clearing the eaves" }
   ]
 }
