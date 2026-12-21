@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T02:00:00.000Z",
-  "edition": 1317,
-  "headline": "Two o'clock, the frost holds",
-  "body": "The street has stayed empty. Ice on the rail remains undisturbed. The desk lamp is still off, the page unmarked.",
+  "updatedAt": "2026-12-21T03:00:00.000Z",
+  "edition": 1318,
+  "headline": "Three o'clock, the frost deepens",
+  "body": "The street has not stirred. One light remains in the building opposite, steady and small. The page on the desk is still blank.",
   "pulses": [
-    { "label": "Sky", "value": "clear, stars still sharp" },
-    { "label": "Street", "value": "empty, frost on the curb" },
-    { "label": "Light", "value": "room dark, window only" }
+    { "label": "Sky", "value": "clear, stars undimmed" },
+    { "label": "Street", "value": "empty, frost thickening" },
+    { "label": "Light", "value": "one distant window" }
   ]
 }
