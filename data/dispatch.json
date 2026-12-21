@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T23:00:40.000Z",
-  "edition": 1314,
-  "headline": "Eleven, frost still on the glass",
-  "body": "The radiator has settled deeper into silence. A single streetlamp holds the empty road. The page on the desk remains unmarked.",
+  "updatedAt": "2026-12-21T00:00:00.000Z",
+  "edition": 1315,
+  "headline": "Midnight, the frost holds",
+  "body": "The clock has crossed without remark. Outside, the streetlamp keeps its single watch. The page on the desk remains unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "clear, faint stars above the glow" },
-    { "label": "Street", "value": "no engines, only distant wind" },
+    { "label": "Sky", "value": "clear, stars sharper in the dark" },
+    { "label": "Street", "value": "empty road, frost on the curb" },
     { "label": "Light", "value": "desk lamp still dark" }
   ]
 }
