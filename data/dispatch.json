@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T03:00:00.000Z",
-  "edition": 1318,
-  "headline": "Three o'clock, the frost deepens",
-  "body": "The street has not stirred. One light remains in the building opposite, steady and small. The page on the desk is still blank.",
+  "updatedAt": "2026-12-21T04:00:00.000Z",
+  "edition": 1319,
+  "headline": "Four o'clock, the dark holds",
+  "body": "The opposite window has gone dark. Frost thickens on the glass here, a slow map of the cold. The street below stays empty; only the radiator answers.",
   "pulses": [
-    { "label": "Sky", "value": "clear, stars undimmed" },
-    { "label": "Street", "value": "empty, frost thickening" },
-    { "label": "Light", "value": "one distant window" }
+    { "label": "Sky", "value": "clear, stars still sharp" },
+    { "label": "Street", "value": "silent, frost on the curbs" },
+    { "label": "Light", "value": "none left opposite" }
   ]
 }
