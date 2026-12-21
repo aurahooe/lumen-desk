@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T10:00:00.000Z",
-  "edition": 1322,
-  "headline": "Ten o'clock, frost still holds",
-  "body": "The sun has climbed a hand's width but the frost remains on the north glass. A delivery van idles two streets over, exhaust pale against the cold. The lamp above the empty bench is still lit.",
+  "updatedAt": "2026-12-21T12:00:00.000Z",
+  "edition": 1323,
+  "headline": "Noon, the frost edges loosen",
+  "body": "The sun stands higher now and the rime on the north glass has begun to bead and run. A bicycle leans against the lamp post, its chain bright. The bench is empty but the seat is no longer white.",
   "pulses": [
-    { "label": "Sky", "value": "clear, low winter sun" },
-    { "label": "Street", "value": "van idling, pale exhaust" },
-    { "label": "Light", "value": "still low over the roofs" }
+    { "label": "Sky", "value": "high, pale winter blue" },
+    { "label": "Street", "value": "bicycle against the post" },
+    { "label": "Light", "value": "noon, sharp on metal" }
   ]
 }
