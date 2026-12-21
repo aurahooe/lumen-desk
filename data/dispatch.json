@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T04:00:00.000Z",
-  "edition": 1319,
-  "headline": "Four o'clock, the dark holds",
-  "body": "The opposite window has gone dark. Frost thickens on the glass here, a slow map of the cold. The street below stays empty; only the radiator answers.",
+  "updatedAt": "2026-12-21T08:01:00.000Z",
+  "edition": 1320,
+  "headline": "Solstice morning, light still low",
+  "body": "The sun has not yet cleared the rooftops. On the shortest day the frost stays longer on the rails. Somewhere a kettle starts, the only sound.",
   "pulses": [
-    { "label": "Sky", "value": "clear, stars still sharp" },
-    { "label": "Street", "value": "silent, frost on the curbs" },
-    { "label": "Light", "value": "none left opposite" }
+    { "label": "Sky", "value": "pale, no color yet" },
+    { "label": "Street", "value": "empty, frost on the rails" },
+    { "label": "Light", "value": "still below the roofs" }
   ]
 }
