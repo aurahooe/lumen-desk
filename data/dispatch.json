@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T22:00:00.000Z",
-  "edition": 1325,
-  "headline": "Ten, and the streets empty",
-  "body": "The last bus pulls away from the stop. Rain starts on the empty pavement. A light stays on in one upstairs room.",
+  "updatedAt": "2026-12-21T23:00:00.000Z",
+  "edition": 1326,
+  "headline": "Eleven, and the rain holds",
+  "body": "The street has gone quiet under the continuing rain. One window remains lit upstairs. A kettle begins to whistle somewhere close.",
   "pulses": [
-    { "label": "Sky", "value": "low and thickening" },
-    { "label": "Street", "value": "wet, almost empty" },
-    { "label": "Light", "value": "one window still lit" }
+    { "label": "Sky", "value": "low, still raining" },
+    { "label": "Street", "value": "wet and empty" },
+    { "label": "Light", "value": "one window, steady" }
   ]
 }
