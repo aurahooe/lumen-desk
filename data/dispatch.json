@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T12:00:00.000Z",
-  "edition": 1323,
-  "headline": "Noon, the frost edges loosen",
-  "body": "The sun stands higher now and the rime on the north glass has begun to bead and run. A bicycle leans against the lamp post, its chain bright. The bench is empty but the seat is no longer white.",
+  "updatedAt": "2026-12-21T20:00:00.000Z",
+  "edition": 1324,
+  "headline": "Evening, the lamps take the street",
+  "body": "The sky has gone the color of wet slate. Streetlamps come on one by one along the avenue. A single figure crosses under the first pool of light.",
   "pulses": [
-    { "label": "Sky", "value": "high, pale winter blue" },
-    { "label": "Street", "value": "bicycle against the post" },
-    { "label": "Light", "value": "noon, sharp on metal" }
+    { "label": "Sky", "value": "low, the color of wet slate" },
+    { "label": "Street", "value": "lamps taking the avenue" },
+    { "label": "Light", "value": "first pools on the pavement" }
   ]
 }
