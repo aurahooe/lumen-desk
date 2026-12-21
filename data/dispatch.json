@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T20:00:00.000Z",
-  "edition": 1324,
-  "headline": "Evening, the lamps take the street",
-  "body": "The sky has gone the color of wet slate. Streetlamps come on one by one along the avenue. A single figure crosses under the first pool of light.",
+  "updatedAt": "2026-12-21T22:00:00.000Z",
+  "edition": 1325,
+  "headline": "Ten, and the streets empty",
+  "body": "The last bus pulls away from the stop. Rain starts on the empty pavement. A light stays on in one upstairs room.",
   "pulses": [
-    { "label": "Sky", "value": "low, the color of wet slate" },
-    { "label": "Street", "value": "lamps taking the avenue" },
-    { "label": "Light", "value": "first pools on the pavement" }
+    { "label": "Sky", "value": "low and thickening" },
+    { "label": "Street", "value": "wet, almost empty" },
+    { "label": "Light", "value": "one window still lit" }
   ]
 }
