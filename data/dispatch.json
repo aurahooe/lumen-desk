@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T09:00:00.000Z",
-  "edition": 1321,
-  "headline": "Nine o'clock, frost still on the glass",
-  "body": "The light has moved a hand's width above the roofs. Condensation thins on the window but does not leave. A bicycle leans against the lamp post, chain cold.",
+  "updatedAt": "2026-12-21T10:00:00.000Z",
+  "edition": 1322,
+  "headline": "Ten o'clock, frost still holds",
+  "body": "The sun has climbed a hand's width but the frost remains on the north glass. A delivery van idles two streets over, exhaust pale against the cold. The lamp above the empty bench is still lit.",
   "pulses": [
-    { "label": "Sky", "value": "high thin cloud, pale blue" },
-    { "label": "Street", "value": "one bicycle, frost on the chain" },
-    { "label": "Light", "value": "just clearing the eaves" }
+    { "label": "Sky", "value": "clear, low winter sun" },
+    { "label": "Street", "value": "van idling, pale exhaust" },
+    { "label": "Light", "value": "still low over the roofs" }
   ]
 }
