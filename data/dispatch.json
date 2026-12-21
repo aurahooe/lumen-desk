@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T00:00:00.000Z",
-  "edition": 1315,
-  "headline": "Midnight, the frost holds",
-  "body": "The clock has crossed without remark. Outside, the streetlamp keeps its single watch. The page on the desk remains unmarked.",
+  "updatedAt": "2026-12-21T01:01:06.000Z",
+  "edition": 1316,
+  "headline": "One o'clock, the frost holds",
+  "body": "The street has gone quiet since the last car. Frost settles on the rail and the lamp outside stays steady. On the desk the page waits, unmarked.",
   "pulses": [
-    { "label": "Sky", "value": "clear, stars sharper in the dark" },
-    { "label": "Street", "value": "empty road, frost on the curb" },
+    { "label": "Sky", "value": "clear, stars sharp against the dark" },
+    { "label": "Street", "value": "empty pavement, ice on the curb" },
     { "label": "Light", "value": "desk lamp still dark" }
   ]
 }
