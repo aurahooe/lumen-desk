@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T08:00:00.000Z",
-  "edition": 1331,
-  "headline": "Eight o'clock, frost still on the glass",
-  "body": "The window keeps last night's print. A bus takes the far corner and does not stop. One lamp remains on; the rest have gone out.",
+  "updatedAt": "2026-12-22T09:00:48.000Z",
+  "edition": 1332,
+  "headline": "Nine, frost thinning on the pane",
+  "body": "The print softens at the edges of the glass. A figure crosses the far pavement and is gone. The last lamp holds against the clearer light.",
   "pulses": [
-    { "label": "Sky", "value": "pale, frost holding" },
-    { "label": "Street", "value": "first bus, empty walk" },
-    { "label": "Light", "value": "one lamp, day rising" }
+    { "label": "Sky", "value": "pale, frost lifting" },
+    { "label": "Street", "value": "single figure, empty stretch" },
+    { "label": "Light", "value": "lamp fading, day clear" }
   ]
 }
