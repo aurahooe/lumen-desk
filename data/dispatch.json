@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T21:00:00.000Z",
-  "edition": 1339,
-  "headline": "After nine the street thins",
-  "body": "One car has passed since the last hour. The bicycle remains, chain catching less light. A curtain shifts in the brighter window, then stills.",
+  "updatedAt": "2026-12-22T23:00:00.000Z",
+  "edition": 1340,
+  "headline": "Eleven and the lamp holds",
+  "body": "The street has gone quieter still. One window stays lit two floors up. The bicycle chain no longer catches anything.",
   "pulses": [
-    { "label": "Sky", "value": "clear, denser stars" },
-    { "label": "Street", "value": "thinner, same bicycle" },
-    { "label": "Light", "value": "lamps steady, curtain shift" }
+    { "label": "Sky", "value": "clear, low moon" },
+    { "label": "Street", "value": "empty, bicycle still" },
+    { "label": "Light", "value": "one window, lamp steady" }
   ]
 }
