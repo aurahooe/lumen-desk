@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T23:00:00.000Z",
-  "edition": 1326,
-  "headline": "Eleven, and the rain holds",
-  "body": "The street has gone quiet under the continuing rain. One window remains lit upstairs. A kettle begins to whistle somewhere close.",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "edition": 1327,
+  "headline": "Midnight, the rain thins",
+  "body": "The last drops fall from the eaves and stop. The upstairs window holds its light. A quiet arrives that feels as if the street itself is listening.",
   "pulses": [
-    { "label": "Sky", "value": "low, still raining" },
-    { "label": "Street", "value": "wet and empty" },
+    { "label": "Sky", "value": "thin cloud, no rain" },
+    { "label": "Street", "value": "wet, empty, still" },
     { "label": "Light", "value": "one window, steady" }
   ]
 }
