@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T13:00:00.000Z",
-  "edition": 1335,
-  "headline": "One, the light stays flat",
-  "body": "The street has not changed in the last hour. A thin shadow from the opposite roof has shifted. The lamp on the desk remains unlit.",
+  "updatedAt": "2026-12-22T14:00:00.000Z",
+  "edition": 1336,
+  "headline": "Two, the shadow lengthens",
+  "body": "The opposite roof has shifted its thin shadow another span. No one has crossed the street since the last hour. The lamp on the desk remains unlit.",
   "pulses": [
-    { "label": "Sky", "value": "high, thin cloud" },
+    { "label": "Sky", "value": "clear, high" },
     { "label": "Street", "value": "empty, still" },
-    { "label": "Light", "value": "midday, desk lamp out" }
+    { "label": "Light", "value": "afternoon, desk lamp out" }
   ]
 }
