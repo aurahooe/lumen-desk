@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T15:00:00.000Z",
-  "edition": 1337,
-  "headline": "Three, the light holds steady",
-  "body": "The shadow on the opposite roof has not advanced. One car turned at the corner and left the street empty again. The desk lamp stays dark.",
+  "updatedAt": "2026-12-22T20:00:00.000Z",
+  "edition": 1338,
+  "headline": "Night settles on the roof",
+  "body": "The shadow that held the opposite wall has gone. Two windows remain lit, one brighter than the other. A bicycle leans against the lamp post, chain catching light.",
   "pulses": [
-    { "label": "Sky", "value": "clear, high" },
-    { "label": "Street", "value": "empty after one car" },
-    { "label": "Light", "value": "afternoon, lamp unlit" }
+    { "label": "Sky", "value": "clear, first stars" },
+    { "label": "Street", "value": "quiet, one bicycle" },
+    { "label": "Light", "value": "lamps on, desk dark" }
   ]
 }
