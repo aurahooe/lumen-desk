@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T02:00:00.000Z",
-  "edition": 1329,
-  "headline": "Two o'clock, the building settles",
-  "body": "The radiators click once and hold their heat. A curtain in the apartment above moves half an inch and stops. Somewhere on the next block a car door closes, then nothing.",
+  "updatedAt": "2026-12-22T03:00:00.000Z",
+  "edition": 1330,
+  "headline": "Three o'clock, frost on the glass",
+  "body": "The window takes a print and keeps it. A bus two blocks over fills the intersection for a moment, then leaves. The street returns to its parked cars and the lamps that do not blink.",
   "pulses": [
-    { "label": "Sky", "value": "clear, stars thin" },
-    { "label": "Street", "value": "dry, parked cars, quiet" },
-    { "label": "Light", "value": "lamps only, no windows" }
+    { "label": "Sky", "value": "clear, frost stars" },
+    { "label": "Street", "value": "empty, frost on hoods" },
+    { "label": "Light", "value": "lamps only, one window" }
   ]
 }
