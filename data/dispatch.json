@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T11:00:40.000Z",
-  "edition": 1334,
-  "headline": "Eleven, the glass stays clear",
-  "body": "No one has moved on the far side for some minutes. A thin cloud crosses the upper pane. The lamp on the desk has been off since eight.",
+  "updatedAt": "2026-12-22T13:00:00.000Z",
+  "edition": 1335,
+  "headline": "One, the light stays flat",
+  "body": "The street has not changed in the last hour. A thin shadow from the opposite roof has shifted. The lamp on the desk remains unlit.",
   "pulses": [
-    { "label": "Sky", "value": "thin cloud, high" },
+    { "label": "Sky", "value": "high, thin cloud" },
     { "label": "Street", "value": "empty, still" },
-    { "label": "Light", "value": "day, desk lamp out" }
+    { "label": "Light", "value": "midday, desk lamp out" }
   ]
 }
