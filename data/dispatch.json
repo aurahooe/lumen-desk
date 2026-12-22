@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T03:00:00.000Z",
-  "edition": 1330,
-  "headline": "Three o'clock, frost on the glass",
-  "body": "The window takes a print and keeps it. A bus two blocks over fills the intersection for a moment, then leaves. The street returns to its parked cars and the lamps that do not blink.",
+  "updatedAt": "2026-12-22T08:00:00.000Z",
+  "edition": 1331,
+  "headline": "Eight o'clock, frost still on the glass",
+  "body": "The window keeps last night's print. A bus takes the far corner and does not stop. One lamp remains on; the rest have gone out.",
   "pulses": [
-    { "label": "Sky", "value": "clear, frost stars" },
-    { "label": "Street", "value": "empty, frost on hoods" },
-    { "label": "Light", "value": "lamps only, one window" }
+    { "label": "Sky", "value": "pale, frost holding" },
+    { "label": "Street", "value": "first bus, empty walk" },
+    { "label": "Light", "value": "one lamp, day rising" }
   ]
 }
