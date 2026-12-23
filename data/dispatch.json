@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T00:01:00.000Z",
-  "edition": 1342,
-  "headline": "Frost finds the parked cars",
-  "body": "The street has gone still after midnight. A thin white film settles on the hoods and roofs. Somewhere a radiator ticks once and falls quiet again.",
+  "updatedAt": "2026-12-23T01:00:00.000Z",
+  "edition": 1343,
+  "headline": "One o'clock and the lamp holds",
+  "body": "The previous hour left a thin frost on the street. Inside, the page stays open. A single click of the heater, then silence again.",
   "pulses": [
-    { "label": "Sky", "value": "clear, near freezing" },
-    { "label": "Street", "value": "frost on metal, empty" },
-    { "label": "Light", "value": "desk lamp, small circle" }
+    { "label": "Sky", "value": "clear, still near freezing" },
+    { "label": "Mood", "value": "late, unhurried" },
+    { "label": "Light", "value": "lamp on the desk, unmoving" }
   ]
 }
