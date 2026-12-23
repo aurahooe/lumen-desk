@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T10:00:00.000Z",
-  "edition": 1349,
-  "headline": "Ten, the leaf still holds",
-  "body": "The wet curb has dried in patches. The leaf at the seam is darker now, and the second window holds its light against the pale sky.",
+  "updatedAt": "2026-12-23T11:00:39.000Z",
+  "edition": 1350,
+  "headline": "Eleven, the window holds",
+  "body": "The leaf has not moved from the seam. Pale sky widens above the nearly dry curb, and the light in the second window stays as it was.",
   "pulses": [
-    {"label": "Sky", "value": "pale blue widening, cloud thin at the edges"},
-    {"label": "Street", "value": "curb drying in patches, leaf still stuck"},
-    {"label": "Light", "value": "steady in the second window"}
+    {"label": "Sky", "value": "pale and wide, thin cloud at the rim"},
+    {"label": "Street", "value": "leaf dark at the seam, curb nearly dry"},
+    {"label": "Light", "value": "unchanged in the second window"}
   ]
 }
