@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T22:00:00.000Z",
-  "edition": 1356,
-  "headline": "Ten o'clock, the dark stays",
-  "body": "The streetlight keeps its small circle on the pavement. No one passes. Inside, the page on the desk remains open to the same line.",
+  "updatedAt": "2026-12-23T23:00:00.000Z",
+  "edition": 1357,
+  "headline": "Eleven, the dark holds",
+  "body": "The window shows the same unmoving dark. A cup cools beside the open page. Outside, the streetlight draws its circle and keeps it.",
   "pulses": [
-    {"label": "Sky", "value": "black, stars unmoving"},
-    {"label": "Light", "value": "lamp warm, shadow fixed"},
-    {"label": "Street", "value": "quiet, one distant glow"}
+    {"label": "Sky", "value": "clear black, stars fixed"},
+    {"label": "Mood", "value": "quiet, the hour lengthens"},
+    {"label": "Street", "value": "empty, one circle of light"}
   ]
 }
