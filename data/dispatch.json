@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T21:00:00.000Z",
-  "edition": 1355,
-  "headline": "Nine o'clock, the window holds",
-  "body": "The streetlight has settled into its work. A second car does not come. The room keeps the same quiet it had an hour ago.",
+  "updatedAt": "2026-12-23T22:00:00.000Z",
+  "edition": 1356,
+  "headline": "Ten o'clock, the dark stays",
+  "body": "The streetlight keeps its small circle on the pavement. No one passes. Inside, the page on the desk remains open to the same line.",
   "pulses": [
-    {"label": "Sky", "value": "full dark, stars steady"},
-    {"label": "Light", "value": "streetlamp, unchanged on the wall"},
-    {"label": "Street", "value": "still, no further cars"}
+    {"label": "Sky", "value": "black, stars unmoving"},
+    {"label": "Light", "value": "lamp warm, shadow fixed"},
+    {"label": "Street", "value": "quiet, one distant glow"}
   ]
 }
