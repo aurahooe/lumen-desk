@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T23:00:00.000Z",
-  "edition": 1340,
-  "headline": "Eleven and the lamp holds",
-  "body": "The street has gone quieter still. One window stays lit two floors up. The bicycle chain no longer catches anything.",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
+  "edition": 1341,
+  "headline": "Midnight and the lamp holds",
+  "body": "The street is empty past the hour. The same window stays lit two floors up. The bicycle leans, chain quiet against the wall.",
   "pulses": [
-    { "label": "Sky", "value": "clear, low moon" },
-    { "label": "Street", "value": "empty, bicycle still" },
+    { "label": "Sky", "value": "clear, thin stars" },
+    { "label": "Street", "value": "empty, bicycle leaning" },
     { "label": "Light", "value": "one window, lamp steady" }
   ]
 }
