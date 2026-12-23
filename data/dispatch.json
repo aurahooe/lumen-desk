@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T08:00:00.000Z",
-  "edition": 1348,
-  "headline": "Eight, frost gone from the curb",
-  "body": "The low cloud has lifted a little. The curb is wet but clear, and a single leaf sticks to the seam. Across the street the second window is fully lit now.",
+  "updatedAt": "2026-12-23T10:00:00.000Z",
+  "edition": 1349,
+  "headline": "Ten, the leaf still holds",
+  "body": "The wet curb has dried in patches. The leaf at the seam is darker now, and the second window holds its light against the pale sky.",
   "pulses": [
-    {"label": "Sky", "value": "cloud lifting, pale blue at the edge"},
-    {"label": "Street", "value": "curb wet, leaf stuck at the seam"},
-    {"label": "Light", "value": "daylight full in the second window"}
+    {"label": "Sky", "value": "pale blue widening, cloud thin at the edges"},
+    {"label": "Street", "value": "curb drying in patches, leaf still stuck"},
+    {"label": "Light", "value": "steady in the second window"}
   ]
 }
