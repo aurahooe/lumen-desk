@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T20:00:00.000Z",
-  "edition": 1354,
-  "headline": "Eight o'clock, the sill cools",
-  "body": "The streetlight has taken the work from the sky. A single car passes, its sound brief against the glass. The room holds the same quiet it had an hour ago.",
+  "updatedAt": "2026-12-23T21:00:00.000Z",
+  "edition": 1355,
+  "headline": "Nine o'clock, the window holds",
+  "body": "The streetlight has settled into its work. A second car does not come. The room keeps the same quiet it had an hour ago.",
   "pulses": [
-    {"label": "Sky", "value": "deepening blue, first stars clear"},
-    {"label": "Light", "value": "streetlamp, warm on the opposite wall"},
-    {"label": "Street", "value": "one car, then none"}
+    {"label": "Sky", "value": "full dark, stars steady"},
+    {"label": "Light", "value": "streetlamp, unchanged on the wall"},
+    {"label": "Street", "value": "still, no further cars"}
   ]
 }
