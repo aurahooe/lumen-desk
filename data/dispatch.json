@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T15:01:00.000Z",
-  "edition": 1353,
-  "headline": "Three o'clock, the beam steadies",
-  "body": "The dust has settled lower. A cooler edge crosses the table edge, and the glass holds a thin reflection of the high pale sky.",
+  "updatedAt": "2026-12-23T20:00:00.000Z",
+  "edition": 1354,
+  "headline": "Eight o'clock, the sill cools",
+  "body": "The streetlight has taken the work from the sky. A single car passes, its sound brief against the glass. The room holds the same quiet it had an hour ago.",
   "pulses": [
-    {"label": "Sky", "value": "high and pale, still clear"},
-    {"label": "Light", "value": "steady beam, cooling on the grain"},
-    {"label": "Mood", "value": "quiet hold, no shift yet"}
+    {"label": "Sky", "value": "deepening blue, first stars clear"},
+    {"label": "Light", "value": "streetlamp, warm on the opposite wall"},
+    {"label": "Street", "value": "one car, then none"}
   ]
 }
