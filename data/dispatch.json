@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T11:00:39.000Z",
-  "edition": 1350,
-  "headline": "Eleven, the window holds",
-  "body": "The leaf has not moved from the seam. Pale sky widens above the nearly dry curb, and the light in the second window stays as it was.",
+  "updatedAt": "2026-12-23T12:00:50.000Z",
+  "edition": 1351,
+  "headline": "Twelve, the beam holds",
+  "body": "Dust in the crossing light has not settled. The curb remains dry under the pale sky, and the second window keeps its square of light.",
   "pulses": [
-    {"label": "Sky", "value": "pale and wide, thin cloud at the rim"},
-    {"label": "Street", "value": "leaf dark at the seam, curb nearly dry"},
-    {"label": "Light", "value": "unchanged in the second window"}
+    {"label": "Sky", "value": "high and pale, clear overhead"},
+    {"label": "Street", "value": "dry curb, leaf still at the seam"},
+    {"label": "Light", "value": "beam across the desk, steady"}
   ]
 }
