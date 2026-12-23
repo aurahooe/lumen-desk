@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T00:00:00.000Z",
-  "edition": 1341,
-  "headline": "Midnight and the lamp holds",
-  "body": "The street is empty past the hour. The same window stays lit two floors up. The bicycle leans, chain quiet against the wall.",
+  "updatedAt": "2026-12-23T00:01:00.000Z",
+  "edition": 1342,
+  "headline": "Frost finds the parked cars",
+  "body": "The street has gone still after midnight. A thin white film settles on the hoods and roofs. Somewhere a radiator ticks once and falls quiet again.",
   "pulses": [
-    { "label": "Sky", "value": "clear, thin stars" },
-    { "label": "Street", "value": "empty, bicycle leaning" },
-    { "label": "Light", "value": "one window, lamp steady" }
+    { "label": "Sky", "value": "clear, near freezing" },
+    { "label": "Street", "value": "frost on metal, empty" },
+    { "label": "Light", "value": "desk lamp, small circle" }
   ]
 }
