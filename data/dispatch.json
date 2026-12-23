@@ -1,11 +1,1 @@
-{
-  "updatedAt": "2026-12-23T01:00:00.000Z",
-  "edition": 1343,
-  "headline": "One o'clock and the lamp holds",
-  "body": "The previous hour left a thin frost on the street. Inside, the page stays open. A single click of the heater, then silence again.",
-  "pulses": [
-    { "label": "Sky", "value": "clear, still near freezing" },
-    { "label": "Mood", "value": "late, unhurried" },
-    { "label": "Light", "value": "lamp on the desk, unmoving" }
-  ]
-}
+{"updatedAt": "2026-12-23T02:00:00.000Z", "edition": 1344, "headline": "Two o'clock, the frost holds", "body": "The street still carries last hour's thin frost. A distant bus turns, then the quiet returns. The lamp on the desk does not move.", "pulses": [{"label": "Sky", "value": "clear, still near freezing"}, {"label": "Street", "value": "empty, frost on the asphalt"}, {"label": "Light", "value": "lamp steady, unmoved"}]}
