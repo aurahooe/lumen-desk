@@ -1,1 +1,11 @@
-{"updatedAt": "2026-12-23T02:00:00.000Z", "edition": 1344, "headline": "Two o'clock, the frost holds", "body": "The street still carries last hour's thin frost. A distant bus turns, then the quiet returns. The lamp on the desk does not move.", "pulses": [{"label": "Sky", "value": "clear, still near freezing"}, {"label": "Street", "value": "empty, frost on the asphalt"}, {"label": "Light", "value": "lamp steady, unmoved"}]}
+{
+  "updatedAt": "2026-12-23T03:00:00.000Z",
+  "edition": 1345,
+  "headline": "Three, and the frost remains",
+  "body": "The street still holds last hour's thin frost under low cloud. A distant engine fades, then the quiet returns. The lamp on the desk does not move.",
+  "pulses": [
+    {"label": "Sky", "value": "overcast, temperature near six"},
+    {"label": "Street", "value": "empty, frost clinging to the curb"},
+    {"label": "Light", "value": "lamp steady, circle unbroken"}
+  ]
+}
