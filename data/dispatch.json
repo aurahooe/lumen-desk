@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T14:01:00.000Z",
-  "edition": 1352,
-  "headline": "Two o'clock, the beam shifts",
-  "body": "Dust hangs in the lower light. The window keeps its square, cooler now, and the street below stays dry under the pale sky.",
+  "updatedAt": "2026-12-23T15:01:00.000Z",
+  "edition": 1353,
+  "headline": "Three o'clock, the beam steadies",
+  "body": "The dust has settled lower. A cooler edge crosses the table edge, and the glass holds a thin reflection of the high pale sky.",
   "pulses": [
-    {"label": "Sky", "value": "pale and high, no cloud"},
-    {"label": "Light", "value": "lower beam, cooling on the wood"},
-    {"label": "Street", "value": "dry curb, leaf still at the seam"}
+    {"label": "Sky", "value": "high and pale, still clear"},
+    {"label": "Light", "value": "steady beam, cooling on the grain"},
+    {"label": "Mood", "value": "quiet hold, no shift yet"}
   ]
 }
