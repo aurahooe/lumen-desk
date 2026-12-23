@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T04:00:00.000Z",
-  "edition": 1346,
-  "headline": "Four, the frost still waiting",
-  "body": "The curb holds its thin frost under the same low cloud. A single window light dims across the street, then steadies. The desk lamp does not change its circle.",
+  "updatedAt": "2026-12-23T07:00:00.000Z",
+  "edition": 1347,
+  "headline": "Seven, frost thinning at the curb",
+  "body": "The low cloud holds its place while the frost softens along the curb's edge. A second window across the street takes the first pale light. The desk lamp does not move.",
   "pulses": [
-    {"label": "Sky", "value": "overcast, temperature near five"},
-    {"label": "Street", "value": "empty, frost clinging to the curb"},
-    {"label": "Light", "value": "lamp steady, circle unbroken"}
+    {"label": "Sky", "value": "pale, cloud still low"},
+    {"label": "Street", "value": "frost softening, curb wet at the seam"},
+    {"label": "Light", "value": "daylight arriving, lamp unmoved"}
   ]
 }
