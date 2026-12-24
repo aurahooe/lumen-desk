@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T10:00:00.000Z",
-  "edition": 1365,
-  "headline": "Christmas Eve keeps its quiet",
-  "body": "The street has not yet filled with the day's errands. A radiator ticks once and settles. Outside, the light is the color of old paper.",
+  "updatedAt": "2026-12-24T11:00:00.000Z",
+  "edition": 1366,
+  "headline": "The cloud does not lift",
+  "body": "Wind moves along the rooflines without sound. Ten degrees, felt as five. The street remains between errands.",
   "pulses": [
-    {"label": "Sky", "value": "pale, undecided at the edges"},
-    {"label": "Street", "value": "empty, frost on the curbs"},
-    {"label": "Light", "value": "desk lamp against the gray"}
+    {"label": "Sky", "value": "full cloud, no edge of sun"},
+    {"label": "Street", "value": "quiet, wind at the corners"},
+    {"label": "Light", "value": "flat, the color of paper"}
   ]
 }
