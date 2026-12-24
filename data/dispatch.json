@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T05:00:00.000Z",
-  "edition": 1363,
-  "headline": "Before the first lights come on",
-  "body": "The window glass is colder than the room. Somewhere a door opens and closes without hurry. The desk lamp remains the only yellow that does not blink.",
+  "updatedAt": "2026-12-24T09:00:00.000Z",
+  "edition": 1364,
+  "headline": "The frost has not yet decided",
+  "body": "A single car passes and leaves the street quieter than before. The lamp on the desk has been on since the dark. Somewhere a window opens to the cold air.",
   "pulses": [
-    {"label": "Sky", "value": "thin blue, no moon"},
-    {"label": "Street", "value": "frosted cars, no movement"},
-    {"label": "Light", "value": "one window lit three houses down"}
+    {"label": "Sky", "value": "low gray, no edges"},
+    {"label": "Street", "value": "wet stone, one tire track"},
+    {"label": "Light", "value": "desk lamp still burning"}
   ]
 }
