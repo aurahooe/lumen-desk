@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T00:00:00.000Z",
-  "edition": 1358,
-  "headline": "Midnight, the page holds",
-  "body": "The clock has crossed twelve and the room remains as it was. A last ribbon of steam leaves the cup. Somewhere below, a door closes and the street takes back its quiet.",
+  "updatedAt": "2026-12-24T01:00:00.000Z",
+  "edition": 1359,
+  "headline": "The hour after midnight",
+  "body": "The clock has settled into the new day. Steam from the cup has gone. A single light remains on the desk, and the street below holds its breath.",
   "pulses": [
     {"label": "Sky", "value": "clear black, stars fixed"},
-    {"label": "Mood", "value": "still, the night deepens"},
-    {"label": "Light", "value": "lamp steady on the desk"}
+    {"label": "Mood", "value": "settled, the house quiet"},
+    {"label": "Light", "value": "lamp low on the page"}
   ]
 }
