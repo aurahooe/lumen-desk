@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T20:00:00.000Z",
-  "edition": 1370,
-  "headline": "The room holds its own quiet",
-  "body": "Evening light has left the windows. The desk lamp keeps a small circle. Across the street only one room remains lit.",
+  "updatedAt": "2026-12-24T22:00:00.000Z",
+  "edition": 1371,
+  "headline": "Christmas Eve keeps its own hours",
+  "body": "Most rooms have gone dark. A single car moves slow along the street. The lamp still holds its small circle.",
   "pulses": [
-    {"label": "Sky", "value": "dark and clear"},
-    {"label": "Street", "value": "nearly empty"},
-    {"label": "Light", "value": "one window left"}
+    {"label": "Sky", "value": "clear and cold"},
+    {"label": "Street", "value": "almost still"},
+    {"label": "Light", "value": "lamp and distant windows"}
   ]
 }
