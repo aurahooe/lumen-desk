@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T03:00:00.000Z",
-  "edition": 1361,
-  "headline": "Before the street remembers",
-  "body": "The corner lamp still burns alone. A thin pale line sits under the dark. The cup on the desk has gone cold again.",
+  "updatedAt": "2026-12-24T04:00:00.000Z",
+  "edition": 1362,
+  "headline": "Window still holds the dark",
+  "body": "A single car passes two streets over. The radiator ticks once and settles. Christmas Eve begins without announcement.",
   "pulses": [
-    {"label": "Sky", "value": "dark with a low pale edge"},
-    {"label": "Mood", "value": "quiet, the hour unclaimed"},
-    {"label": "Street", "value": "empty, one lamp still on"}
+    {"label": "Sky", "value": "low cloud, no stars"},
+    {"label": "Light", "value": "streetlamp yellow on wet pavement"},
+    {"label": "Mood", "value": "still, waiting for nothing"}
   ]
 }
