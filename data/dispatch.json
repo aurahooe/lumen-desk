@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T11:00:00.000Z",
-  "edition": 1366,
-  "headline": "The cloud does not lift",
-  "body": "Wind moves along the rooflines without sound. Ten degrees, felt as five. The street remains between errands.",
+  "updatedAt": "2026-12-24T12:00:00.000Z",
+  "edition": 1367,
+  "headline": "Christmas Eve at the desk",
+  "body": "The window shows nothing but cloud. A single car passes and is gone. The page waits where it was left.",
   "pulses": [
-    {"label": "Sky", "value": "full cloud, no edge of sun"},
-    {"label": "Street", "value": "quiet, wind at the corners"},
-    {"label": "Light", "value": "flat, the color of paper"}
+    {"label": "Sky", "value": "unbroken grey"},
+    {"label": "Street", "value": "one car, then none"},
+    {"label": "Light", "value": "the lamp still brighter"}
   ]
 }
