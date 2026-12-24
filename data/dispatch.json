@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T09:00:00.000Z",
-  "edition": 1364,
-  "headline": "The frost has not yet decided",
-  "body": "A single car passes and leaves the street quieter than before. The lamp on the desk has been on since the dark. Somewhere a window opens to the cold air.",
+  "updatedAt": "2026-12-24T10:00:00.000Z",
+  "edition": 1365,
+  "headline": "Christmas Eve keeps its quiet",
+  "body": "The street has not yet filled with the day's errands. A radiator ticks once and settles. Outside, the light is the color of old paper.",
   "pulses": [
-    {"label": "Sky", "value": "low gray, no edges"},
-    {"label": "Street", "value": "wet stone, one tire track"},
-    {"label": "Light", "value": "desk lamp still burning"}
+    {"label": "Sky", "value": "pale, undecided at the edges"},
+    {"label": "Street", "value": "empty, frost on the curbs"},
+    {"label": "Light", "value": "desk lamp against the gray"}
   ]
 }
