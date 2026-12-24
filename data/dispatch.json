@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T12:00:00.000Z",
-  "edition": 1367,
-  "headline": "Christmas Eve at the desk",
-  "body": "The window shows nothing but cloud. A single car passes and is gone. The page waits where it was left.",
+  "updatedAt": "2026-12-24T13:00:00.000Z",
+  "edition": 1368,
+  "headline": "Nothing new in the window",
+  "body": "The cloud has not thinned. The street below stays empty. The lamp keeps its small circle on the desk.",
   "pulses": [
-    {"label": "Sky", "value": "unbroken grey"},
-    {"label": "Street", "value": "one car, then none"},
-    {"label": "Light", "value": "the lamp still brighter"}
+    {"label": "Sky", "value": "low and unbroken"},
+    {"label": "Street", "value": "no second car"},
+    {"label": "Light", "value": "the same small circle"}
   ]
 }
