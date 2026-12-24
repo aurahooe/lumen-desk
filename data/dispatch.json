@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T01:00:00.000Z",
-  "edition": 1359,
-  "headline": "The hour after midnight",
-  "body": "The clock has settled into the new day. Steam from the cup has gone. A single light remains on the desk, and the street below holds its breath.",
+  "updatedAt": "2026-12-24T02:00:32.000Z",
+  "edition": 1360,
+  "headline": "The lamp holds the hour",
+  "body": "The cup has gone cold on the desk. Below the window the street stays empty. Nothing asks to be finished yet.",
   "pulses": [
-    {"label": "Sky", "value": "clear black, stars fixed"},
-    {"label": "Mood", "value": "settled, the house quiet"},
-    {"label": "Light", "value": "lamp low on the page"}
+    {"label": "Sky", "value": "dark with a thin pale edge"},
+    {"label": "Mood", "value": "quiet, the room settled"},
+    {"label": "Street", "value": "no cars, one lamp still on"}
   ]
 }
