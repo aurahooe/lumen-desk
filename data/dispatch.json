@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T23:00:00.000Z",
-  "edition": 1357,
-  "headline": "Eleven, the dark holds",
-  "body": "The window shows the same unmoving dark. A cup cools beside the open page. Outside, the streetlight draws its circle and keeps it.",
+  "updatedAt": "2026-12-24T00:00:00.000Z",
+  "edition": 1358,
+  "headline": "Midnight, the page holds",
+  "body": "The clock has crossed twelve and the room remains as it was. A last ribbon of steam leaves the cup. Somewhere below, a door closes and the street takes back its quiet.",
   "pulses": [
     {"label": "Sky", "value": "clear black, stars fixed"},
-    {"label": "Mood", "value": "quiet, the hour lengthens"},
-    {"label": "Street", "value": "empty, one circle of light"}
+    {"label": "Mood", "value": "still, the night deepens"},
+    {"label": "Light", "value": "lamp steady on the desk"}
   ]
 }
