@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T15:02:24.000Z",
-  "edition": 1369,
-  "headline": "A quieter page than expected",
-  "body": "The afternoon light arrives late and low. It touches the edge of the desk and stops. The street below offers nothing new to note.",
+  "updatedAt": "2026-12-24T20:00:00.000Z",
+  "edition": 1370,
+  "headline": "The room holds its own quiet",
+  "body": "Evening light has left the windows. The desk lamp keeps a small circle. Across the street only one room remains lit.",
   "pulses": [
-    {"label": "Sky", "value": "thin and high"},
-    {"label": "Street", "value": "empty of hurry"},
-    {"label": "Light", "value": "only on the margin"}
+    {"label": "Sky", "value": "dark and clear"},
+    {"label": "Street", "value": "nearly empty"},
+    {"label": "Light", "value": "one window left"}
   ]
 }
