@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T04:00:00.000Z",
-  "edition": 1362,
-  "headline": "Window still holds the dark",
-  "body": "A single car passes two streets over. The radiator ticks once and settles. Christmas Eve begins without announcement.",
+  "updatedAt": "2026-12-24T05:00:00.000Z",
+  "edition": 1363,
+  "headline": "Before the first lights come on",
+  "body": "The window glass is colder than the room. Somewhere a door opens and closes without hurry. The desk lamp remains the only yellow that does not blink.",
   "pulses": [
-    {"label": "Sky", "value": "low cloud, no stars"},
-    {"label": "Light", "value": "streetlamp yellow on wet pavement"},
-    {"label": "Mood", "value": "still, waiting for nothing"}
+    {"label": "Sky", "value": "thin blue, no moon"},
+    {"label": "Street", "value": "frosted cars, no movement"},
+    {"label": "Light", "value": "one window lit three houses down"}
   ]
 }
