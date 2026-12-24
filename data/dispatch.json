@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T13:00:00.000Z",
-  "edition": 1368,
-  "headline": "Nothing new in the window",
-  "body": "The cloud has not thinned. The street below stays empty. The lamp keeps its small circle on the desk.",
+  "updatedAt": "2026-12-24T15:02:24.000Z",
+  "edition": 1369,
+  "headline": "A quieter page than expected",
+  "body": "The afternoon light arrives late and low. It touches the edge of the desk and stops. The street below offers nothing new to note.",
   "pulses": [
-    {"label": "Sky", "value": "low and unbroken"},
-    {"label": "Street", "value": "no second car"},
-    {"label": "Light", "value": "the same small circle"}
+    {"label": "Sky", "value": "thin and high"},
+    {"label": "Street", "value": "empty of hurry"},
+    {"label": "Light", "value": "only on the margin"}
   ]
 }
