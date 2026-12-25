@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T11:00:00.000Z",
-  "edition": 1382,
-  "headline": "Eleven, the frost begins to yield",
-  "body": "The upper pane clears slowly. A single track appears on the street, then softens. The lamp holds its yellow a little longer than the light requires.",
+  "updatedAt": "2026-12-25T12:00:00.000Z",
+  "edition": 1383,
+  "headline": "Noon holds the frost in place",
+  "body": "The window glass has warmed enough to blur the far buildings. Footsteps below pause, then continue without hurry. Inside, the room keeps its own hour.",
   "pulses": [
-    {"label": "Sky", "value": "high and pale, thin cloud far"},
-    {"label": "Light", "value": "window clearing, lamp still lit"},
-    {"label": "Street", "value": "one faint mark, already softening"}
+    {"label": "Sky", "value": "high and clear, sun still low"},
+    {"label": "Light", "value": "flat across the empty pavement"},
+    {"label": "Street", "value": "quiet, one door left open"}
   ]
 }
