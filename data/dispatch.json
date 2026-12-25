@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T08:00:00.000Z",
-  "edition": 1379,
-  "headline": "Eight o’clock, frost still on the glass",
-  "body": "Nothing has moved in the room. The frost on the window has begun to catch the first pale light and the street below stays empty. The lamp remains where it was left.",
+  "updatedAt": "2026-12-25T09:00:00.000Z",
+  "edition": 1380,
+  "headline": "Nine o’clock, light across the frost",
+  "body": "The pale has reached the window and begun to thin the frost. Below, the street remains empty except for the marks left by one early car. The lamp stays lit, unnecessary now.",
   "pulses": [
-    {"label": "Sky", "value": "pale edge now, still cold"},
-    {"label": "Light", "value": "lamp unmoved, window catching gray"},
-    {"label": "Street", "value": "empty, frost holding on the rail"}
+    {"label": "Sky", "value": "pale blue, thin cloud low"},
+    {"label": "Light", "value": "window clear, lamp still burning"},
+    {"label": "Street", "value": "empty, tire tracks on the frost"}
   ]
 }
