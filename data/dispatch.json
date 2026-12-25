@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T03:00:00.000Z",
-  "edition": 1376,
-  "headline": "Three o'clock, Christmas quiet",
-  "body": "The house has settled past the last of the lights. Outside, frost holds the windows and the street keeps its empty length. On the desk the lamp stays where it was left, and the next hour begins without announcement.",
+  "updatedAt": "2026-12-25T04:00:00.000Z",
+  "edition": 1377,
+  "headline": "Four o’clock, no one stirring",
+  "body": "The house keeps its Christmas quiet. Outside the frost has thickened on the rail and the street holds nothing but its own cold. On the desk the lamp is still the only light that has not been switched off.",
   "pulses": [
-    {"label": "Sky", "value": "dark, high and clear"},
-    {"label": "Light", "value": "single lamp, steady"},
-    {"label": "Street", "value": "silent, frost on the kerb"}
+    {"label": "Sky", "value": "black, no colour yet"},
+    {"label": "Light", "value": "one lamp, unmoved"},
+    {"label": "Street", "value": "empty, frost on iron"}
   ]
 }
