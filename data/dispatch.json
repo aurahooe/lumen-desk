@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T10:01:05.000Z",
-  "edition": 1381,
-  "headline": "Ten o’clock, frost still on the glass",
-  "body": "The light has risen enough to clear the lower pane, yet frost clings to the upper edge. The street shows no new marks. The lamp continues, a small yellow against the pale.",
+  "updatedAt": "2026-12-25T11:00:00.000Z",
+  "edition": 1382,
+  "headline": "Eleven, the frost begins to yield",
+  "body": "The upper pane clears slowly. A single track appears on the street, then softens. The lamp holds its yellow a little longer than the light requires.",
   "pulses": [
     {"label": "Sky", "value": "high and pale, thin cloud far"},
-    {"label": "Light", "value": "window half-clear, lamp still lit"},
-    {"label": "Street", "value": "empty, frost unmarked since dawn"}
+    {"label": "Light", "value": "window clearing, lamp still lit"},
+    {"label": "Street", "value": "one faint mark, already softening"}
   ]
 }
