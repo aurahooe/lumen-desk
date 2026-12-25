@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T15:01:00.000Z",
-  "edition": 1386,
-  "headline": "The blotter stays unmarked",
-  "body": "The pen rests where it was left. Outside the window the light has not shifted enough to notice. Someone closed a door two floors down and the sound did not travel.",
+  "updatedAt": "2026-12-25T22:00:00.000Z",
+  "edition": 1387,
+  "headline": "Christmas keeps its own quiet",
+  "body": "The blotter holds the same unmarked page. A single light remains on the desk, catching the edge of the glass. Outside, the street has gone still enough that footsteps would be counted.",
   "pulses": [
-    {"label": "Sky", "value": "the same pale since noon"},
-    {"label": "Light", "value": "still catching the rim of the glass"},
-    {"label": "Street", "value": "empty of cars, one dog"}
+    {"label": "Sky", "value": "high and clear, a few stars"},
+    {"label": "Light", "value": "one lamp, unmoved since dark"},
+    {"label": "Street", "value": "empty, frost on the curb"}
   ]
 }
