@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T05:00:00.000Z",
-  "edition": 1378,
-  "headline": "Five o’clock, frost still holding",
-  "body": "The house has not shifted. On the glass the frost is thicker than an hour ago and the street remains empty of everything but that cold. The single lamp on the desk has not been touched.",
+  "updatedAt": "2026-12-25T08:00:00.000Z",
+  "edition": 1379,
+  "headline": "Eight o’clock, frost still on the glass",
+  "body": "Nothing has moved in the room. The frost on the window has begun to catch the first pale light and the street below stays empty. The lamp remains where it was left.",
   "pulses": [
-    {"label": "Sky", "value": "still black, no edge of light"},
-    {"label": "Light", "value": "one lamp, unmoved"},
-    {"label": "Street", "value": "empty, frost thicker on the rail"}
+    {"label": "Sky", "value": "pale edge now, still cold"},
+    {"label": "Light", "value": "lamp unmoved, window catching gray"},
+    {"label": "Street", "value": "empty, frost holding on the rail"}
   ]
 }
