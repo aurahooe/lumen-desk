@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T00:00:00.000Z",
-  "edition": 1373,
-  "headline": "Midnight on the empty street",
-  "body": "Christmas has crossed the hour. The last of the day is gone. A single lamp stays lit in the room.",
+  "updatedAt": "2026-12-25T01:00:00.000Z",
+  "edition": 1374,
+  "headline": "One o'clock, the lamp unmoved",
+  "body": "The bells have finished. Christmas is fully here and the street has emptied. Only the desk light remains, a small circle on the page.",
   "pulses": [
-    {"label": "Sky", "value": "clear and black"},
-    {"label": "Street", "value": "no cars, lamps only"},
-    {"label": "Watch", "value": "hands at twelve"}
+    {"label": "Sky", "value": "black and clear"},
+    {"label": "Light", "value": "one bulb, steady"},
+    {"label": "Street", "value": "no traffic, frost on glass"}
   ]
 }
