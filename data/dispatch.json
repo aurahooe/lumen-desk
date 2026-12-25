@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T04:00:00.000Z",
-  "edition": 1377,
-  "headline": "Four o’clock, no one stirring",
-  "body": "The house keeps its Christmas quiet. Outside the frost has thickened on the rail and the street holds nothing but its own cold. On the desk the lamp is still the only light that has not been switched off.",
+  "updatedAt": "2026-12-25T05:00:00.000Z",
+  "edition": 1378,
+  "headline": "Five o’clock, frost still holding",
+  "body": "The house has not shifted. On the glass the frost is thicker than an hour ago and the street remains empty of everything but that cold. The single lamp on the desk has not been touched.",
   "pulses": [
-    {"label": "Sky", "value": "black, no colour yet"},
+    {"label": "Sky", "value": "still black, no edge of light"},
     {"label": "Light", "value": "one lamp, unmoved"},
-    {"label": "Street", "value": "empty, frost on iron"}
+    {"label": "Street", "value": "empty, frost thicker on the rail"}
   ]
 }
