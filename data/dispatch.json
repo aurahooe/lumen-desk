@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T12:00:00.000Z",
-  "edition": 1383,
-  "headline": "Noon holds the frost in place",
-  "body": "The window glass has warmed enough to blur the far buildings. Footsteps below pause, then continue without hurry. Inside, the room keeps its own hour.",
+  "updatedAt": "2026-12-25T13:00:00.000Z",
+  "edition": 1384,
+  "headline": "Christmas light stays on the pane",
+  "body": "The street below is still. A radio somewhere plays low and is then turned off. The desk keeps the same lamp it had at noon.",
   "pulses": [
-    {"label": "Sky", "value": "high and clear, sun still low"},
-    {"label": "Light", "value": "flat across the empty pavement"},
-    {"label": "Street", "value": "quiet, one door left open"}
+    {"label": "Sky", "value": "high, pale, almost white"},
+    {"label": "Light", "value": "thin across the blotter"},
+    {"label": "Street", "value": "no one walking, one window open"}
   ]
 }
