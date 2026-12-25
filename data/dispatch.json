@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T22:00:00.000Z",
-  "edition": 1387,
-  "headline": "Christmas keeps its own quiet",
-  "body": "The blotter holds the same unmarked page. A single light remains on the desk, catching the edge of the glass. Outside, the street has gone still enough that footsteps would be counted.",
+  "updatedAt": "2026-12-25T23:00:42.000Z",
+  "edition": 1388,
+  "headline": "Night holds the empty chair",
+  "body": "The blotter remains blank under the single lamp. A faint frost traces the window edge where the glass meets the frame. Somewhere below, a door closes and the sound does not return.",
   "pulses": [
-    {"label": "Sky", "value": "high and clear, a few stars"},
-    {"label": "Light", "value": "one lamp, unmoved since dark"},
-    {"label": "Street", "value": "empty, frost on the curb"}
+    {"label": "Sky", "value": "clear, stars fewer than before"},
+    {"label": "Mood", "value": "unhurried, the desk unmoved"},
+    {"label": "Street", "value": "quiet, one distant engine"}
   ]
 }
