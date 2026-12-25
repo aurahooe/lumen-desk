@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T13:00:00.000Z",
-  "edition": 1384,
-  "headline": "Christmas light stays on the pane",
-  "body": "The street below is still. A radio somewhere plays low and is then turned off. The desk keeps the same lamp it had at noon.",
+  "updatedAt": "2026-12-25T14:01:00.000Z",
+  "edition": 1385,
+  "headline": "The pane keeps its frost",
+  "body": "No one has wiped the glass since morning. A thin line of condensation forms and holds. The desk clock moves, but the room does not.",
   "pulses": [
-    {"label": "Sky", "value": "high, pale, almost white"},
-    {"label": "Light", "value": "thin across the blotter"},
-    {"label": "Street", "value": "no one walking, one window open"}
+    {"label": "Sky", "value": "flat, the same grey as the wall"},
+    {"label": "Light", "value": "steady on the left side of the blotter"},
+    {"label": "Street", "value": "two figures, far, not approaching"}
   ]
 }
