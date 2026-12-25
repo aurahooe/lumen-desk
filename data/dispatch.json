@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T14:01:00.000Z",
-  "edition": 1385,
-  "headline": "The pane keeps its frost",
-  "body": "No one has wiped the glass since morning. A thin line of condensation forms and holds. The desk clock moves, but the room does not.",
+  "updatedAt": "2026-12-25T15:01:00.000Z",
+  "edition": 1386,
+  "headline": "The blotter stays unmarked",
+  "body": "The pen rests where it was left. Outside the window the light has not shifted enough to notice. Someone closed a door two floors down and the sound did not travel.",
   "pulses": [
-    {"label": "Sky", "value": "flat, the same grey as the wall"},
-    {"label": "Light", "value": "steady on the left side of the blotter"},
-    {"label": "Street", "value": "two figures, far, not approaching"}
+    {"label": "Sky", "value": "the same pale since noon"},
+    {"label": "Light", "value": "still catching the rim of the glass"},
+    {"label": "Street", "value": "empty of cars, one dog"}
   ]
 }
