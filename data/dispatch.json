@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T23:00:00.000Z",
-  "edition": 1372,
-  "headline": "Christmas Eve after the last car",
-  "body": "Most windows have gone dark. One light holds on the second floor. The street keeps its own quiet.",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "edition": 1373,
+  "headline": "Midnight on the empty street",
+  "body": "Christmas has crossed the hour. The last of the day is gone. A single lamp stays lit in the room.",
   "pulses": [
-    {"label": "Sky", "value": "clear, stars thin"},
-    {"label": "Street", "value": "empty except for lamps"},
-    {"label": "Light", "value": "single window upstairs"}
+    {"label": "Sky", "value": "clear and black"},
+    {"label": "Street", "value": "no cars, lamps only"},
+    {"label": "Watch", "value": "hands at twelve"}
   ]
 }
