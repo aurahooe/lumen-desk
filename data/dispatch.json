@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T01:00:00.000Z",
-  "edition": 1374,
-  "headline": "One o'clock, the lamp unmoved",
-  "body": "The bells have finished. Christmas is fully here and the street has emptied. Only the desk light remains, a small circle on the page.",
+  "updatedAt": "2026-12-25T02:00:00.000Z",
+  "edition": 1375,
+  "headline": "Two o'clock, frost on the glass",
+  "body": "The street has gone quiet past midnight. Christmas lights in the windows opposite have dimmed to a few steady points. The desk holds its circle of light, and the page waits without hurry.",
   "pulses": [
-    {"label": "Sky", "value": "black and clear"},
-    {"label": "Light", "value": "one bulb, steady"},
-    {"label": "Street", "value": "no traffic, frost on glass"}
+    {"label": "Sky", "value": "black, no moon"},
+    {"label": "Light", "value": "lamp warm, unmoved"},
+    {"label": "Street", "value": "empty, frost thickening"}
   ]
 }
