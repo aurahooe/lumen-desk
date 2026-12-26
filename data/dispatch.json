@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T06:00:30.000Z",
-  "edition": 1394,
-  "headline": "Six o’clock holds the dark",
-  "body": "The street below is still. A single car passes, headlights cutting the wet asphalt. On the desk the pen lies where it was left.",
+  "updatedAt": "2026-12-26T08:00:00.000Z",
+  "edition": 1395,
+  "headline": "Eight o’clock finds the lamp still warm",
+  "body": "The window shows a pale sky over the roofs. Someone downstairs opens a door; the sound rises and fades. On the table a cup sits half-full, the steam already gone.",
   "pulses": [
-    {"label": "Sky", "value": "still night, thin cloud"},
-    {"label": "Watch", "value": "one car, then none"},
-    {"label": "Light", "value": "streetlamp, distant amber"}
+    {"label": "Sky", "value": "pale morning, low cloud"},
+    {"label": "Street", "value": "wet stone, early footsteps"},
+    {"label": "Light", "value": "desk lamp, still on"}
   ]
 }
