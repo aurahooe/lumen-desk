@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T11:00:54.000Z",
-  "edition": 1397,
-  "headline": "Eleven and the kettle still warm",
-  "body": "The street has emptied of its morning traffic. Steam lifts from a manhole near the curb, thin against the pale air. Someone in the next room turns a page without looking up.",
+  "updatedAt": "2026-12-26T13:01:00.000Z",
+  "edition": 1398,
+  "headline": "One o'clock and the light holds",
+  "body": "The pale sky outside has not shifted. A radiator ticks once, then settles. Across the desk the papers remain where they were left at noon.",
   "pulses": [
-    {"label": "Sky", "value": "high, pale, no color"},
-    {"label": "Street", "value": "one manhole breathing"},
-    {"label": "Light", "value": "lamp still on, unnecessary"}
+    {"label": "Sky", "value": "high, still, no cloud"},
+    {"label": "Mood", "value": "unhurried, pages unturned"},
+    {"label": "Light", "value": "window light, flat and even"}
   ]
 }
