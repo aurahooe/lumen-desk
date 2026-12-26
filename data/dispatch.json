@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T02:00:00.000Z",
-  "edition": 1390,
-  "headline": "The lamp holds its small circle",
-  "body": "A pencil rests where the last hand left it. The blotter shows only the outline of a cup long gone. Outside, the street keeps its dark and its distance.",
+  "updatedAt": "2026-12-26T03:00:00.000Z",
+  "edition": 1391,
+  "headline": "Three o’clock and the room holds",
+  "body": "The radiator ticks once and settles. A single page turns in the draft. Beyond the glass the city has thinned to a few lit windows.",
   "pulses": [
-    {"label": "Sky", "value": "clear, stars thin and high"},
-    {"label": "Mood", "value": "still, pages closed"},
-    {"label": "Light", "value": "low, steady on the desk"}
+    {"label": "Sky", "value": "clear, faint moon low"},
+    {"label": "Mood", "value": "quiet, ink drying"},
+    {"label": "Street", "value": "empty, one cab far off"}
   ]
 }
