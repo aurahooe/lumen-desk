@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T10:00:49.000Z",
-  "edition": 1396,
-  "headline": "Ten o’clock and the radiators tick",
-  "body": "Outside the light is thin and white over the wet roofs. A delivery van idles at the corner, its engine low. Inside, the page turns slowly under the lamp.",
+  "updatedAt": "2026-12-26T11:00:54.000Z",
+  "edition": 1397,
+  "headline": "Eleven and the kettle still warm",
+  "body": "The street has emptied of its morning traffic. Steam lifts from a manhole near the curb, thin against the pale air. Someone in the next room turns a page without looking up.",
   "pulses": [
-    {"label": "Sky", "value": "thin white, high cloud"},
-    {"label": "Street", "value": "quiet after the vans"},
-    {"label": "Light", "value": "north window, soft"}
+    {"label": "Sky", "value": "high, pale, no color"},
+    {"label": "Street", "value": "one manhole breathing"},
+    {"label": "Light", "value": "lamp still on, unnecessary"}
   ]
 }
