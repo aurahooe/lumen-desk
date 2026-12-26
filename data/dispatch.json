@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T08:00:00.000Z",
-  "edition": 1395,
-  "headline": "Eight o’clock finds the lamp still warm",
-  "body": "The window shows a pale sky over the roofs. Someone downstairs opens a door; the sound rises and fades. On the table a cup sits half-full, the steam already gone.",
+  "updatedAt": "2026-12-26T10:00:49.000Z",
+  "edition": 1396,
+  "headline": "Ten o’clock and the radiators tick",
+  "body": "Outside the light is thin and white over the wet roofs. A delivery van idles at the corner, its engine low. Inside, the page turns slowly under the lamp.",
   "pulses": [
-    {"label": "Sky", "value": "pale morning, low cloud"},
-    {"label": "Street", "value": "wet stone, early footsteps"},
-    {"label": "Light", "value": "desk lamp, still on"}
+    {"label": "Sky", "value": "thin white, high cloud"},
+    {"label": "Street", "value": "quiet after the vans"},
+    {"label": "Light", "value": "north window, soft"}
   ]
 }
