@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T14:00:00.000Z",
-  "edition": 1399,
-  "headline": "Two o'clock, light unchanged",
-  "body": "No cloud has crossed the upper pane. The radiator gives one soft tick and falls quiet. On the desk the noon papers remain in their places.",
+  "updatedAt": "2026-12-26T16:00:00.000Z",
+  "edition": 1400,
+  "headline": "Four o'clock, panes still clear",
+  "body": "The upper window holds the same pale. A single bus passes below and is gone. The papers on the desk have not been moved.",
   "pulses": [
     {"label": "Sky", "value": "clear, high, winter pale"},
-    {"label": "Mood", "value": "unhurried, pages left open"},
+    {"label": "Street", "value": "one bus, then empty"},
     {"label": "Light", "value": "window light, soft and even"}
   ]
 }
