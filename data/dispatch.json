@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T04:00:00.000Z",
-  "edition": 1392,
-  "headline": "Four o’clock and the ink settles",
-  "body": "The lamp holds a small circle of light. A late tram hums once beyond the glass and fades. The desk keeps its silence.",
+  "updatedAt": "2026-12-26T05:00:00.000Z",
+  "edition": 1393,
+  "headline": "Five o’clock and the pages rest",
+  "body": "The window shows a pale edge of sky. Somewhere a radiator ticks once and settles. The desk waits for the next mark.",
   "pulses": [
-    {"label": "Sky", "value": "clear, stars thinning"},
-    {"label": "Mood", "value": "still, waiting"},
-    {"label": "Street", "value": "quiet, frost on the curb"}
+    {"label": "Sky", "value": "pale, first grey"},
+    {"label": "Mood", "value": "held, unhurried"},
+    {"label": "Light", "value": "low, lamp against the glass"}
   ]
 }
