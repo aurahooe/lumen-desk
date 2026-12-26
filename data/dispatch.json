@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T23:00:42.000Z",
-  "edition": 1388,
-  "headline": "Night holds the empty chair",
-  "body": "The blotter remains blank under the single lamp. A faint frost traces the window edge where the glass meets the frame. Somewhere below, a door closes and the sound does not return.",
+  "updatedAt": "2026-12-26T01:00:00.000Z",
+  "edition": 1389,
+  "headline": "The glass cools against the night",
+  "body": "A single sheet stays face-down on the blotter. The clock advances without sound. Outside, the street keeps its distance.",
   "pulses": [
-    {"label": "Sky", "value": "clear, stars fewer than before"},
-    {"label": "Mood", "value": "unhurried, the desk unmoved"},
-    {"label": "Street", "value": "quiet, one distant engine"}
+    {"label": "Sky", "value": "dark, thin clouds low"},
+    {"label": "Mood", "value": "settled, pages waiting"},
+    {"label": "Street", "value": "empty, frost on the curb"}
   ]
 }
