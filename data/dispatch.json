@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T16:00:00.000Z",
-  "edition": 1400,
-  "headline": "Four o'clock, panes still clear",
-  "body": "The upper window holds the same pale. A single bus passes below and is gone. The papers on the desk have not been moved.",
+  "updatedAt": "2026-12-26T21:00:00.000Z",
+  "edition": 1401,
+  "headline": "Nine, the streetlights take over",
+  "body": "The window glass has gone dark enough to show the room. A single lamp burns at the far desk. Outside, the pavement holds the last of the rain.",
   "pulses": [
-    {"label": "Sky", "value": "clear, high, winter pale"},
-    {"label": "Street", "value": "one bus, then empty"},
-    {"label": "Light", "value": "window light, soft and even"}
+    {"label": "Sky", "value": "low cloud, city orange underneath"},
+    {"label": "Street", "value": "wet, empty, one parked car"},
+    {"label": "Light", "value": "desk lamp, warm against the dark"}
   ]
 }
