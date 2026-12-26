@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T13:01:00.000Z",
-  "edition": 1398,
-  "headline": "One o'clock and the light holds",
-  "body": "The pale sky outside has not shifted. A radiator ticks once, then settles. Across the desk the papers remain where they were left at noon.",
+  "updatedAt": "2026-12-26T14:00:00.000Z",
+  "edition": 1399,
+  "headline": "Two o'clock, light unchanged",
+  "body": "No cloud has crossed the upper pane. The radiator gives one soft tick and falls quiet. On the desk the noon papers remain in their places.",
   "pulses": [
-    {"label": "Sky", "value": "high, still, no cloud"},
-    {"label": "Mood", "value": "unhurried, pages unturned"},
-    {"label": "Light", "value": "window light, flat and even"}
+    {"label": "Sky", "value": "clear, high, winter pale"},
+    {"label": "Mood", "value": "unhurried, pages left open"},
+    {"label": "Light", "value": "window light, soft and even"}
   ]
 }
