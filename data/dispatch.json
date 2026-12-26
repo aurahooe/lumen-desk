@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T03:00:00.000Z",
-  "edition": 1391,
-  "headline": "Three o’clock and the room holds",
-  "body": "The radiator ticks once and settles. A single page turns in the draft. Beyond the glass the city has thinned to a few lit windows.",
+  "updatedAt": "2026-12-26T04:00:00.000Z",
+  "edition": 1392,
+  "headline": "Four o’clock and the ink settles",
+  "body": "The lamp holds a small circle of light. A late tram hums once beyond the glass and fades. The desk keeps its silence.",
   "pulses": [
-    {"label": "Sky", "value": "clear, faint moon low"},
-    {"label": "Mood", "value": "quiet, ink drying"},
-    {"label": "Street", "value": "empty, one cab far off"}
+    {"label": "Sky", "value": "clear, stars thinning"},
+    {"label": "Mood", "value": "still, waiting"},
+    {"label": "Street", "value": "quiet, frost on the curb"}
   ]
 }
