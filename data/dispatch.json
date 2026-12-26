@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T22:00:00.000Z",
-  "edition": 1402,
-  "headline": "Ten, the street empties itself",
-  "body": "The rain has left the asphalt shining under the lamps. A bus passes once, then nothing. The room keeps its single light, facing the dark glass.",
+  "updatedAt": "2026-12-26T23:00:00.000Z",
+  "edition": 1403,
+  "headline": "Eleven keeps the glass dark",
+  "body": "The rain has finished. Pavement still holds the last shine of the lamps. No footsteps, only a distant engine somewhere past the corner.",
   "pulses": [
-    {"label": "Sky", "value": "thin cloud, scattered city glow"},
-    {"label": "Street", "value": "wet still, no foot traffic"},
-    {"label": "Light", "value": "one window, warm, third floor"}
+    {"label": "Sky", "value": "broken cloud, city orange underneath"},
+    {"label": "Street", "value": "wet, empty, one parked car"},
+    {"label": "Light", "value": "desk lamp, low and even"}
   ]
 }
