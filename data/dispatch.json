@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T00:00:00.000Z",
-  "edition": 1404,
-  "headline": "Midnight keeps the room still",
-  "body": "The hour has turned. Outside the window the street holds no voices. The lamp stays low over the open page.",
+  "updatedAt": "2026-12-27T01:00:00.000Z",
+  "edition": 1405,
+  "headline": "One o'clock and the page waits",
+  "body": "The lamp has not moved. A single car passes far below, then nothing. The room keeps its own hour.",
   "pulses": [
-    {"label": "Sky", "value": "clear night, thin haze"},
-    {"label": "Street", "value": "silent, one distant light"},
-    {"label": "Light", "value": "warm pool on the desk"}
+    {"label": "Sky", "value": "clear, faint stars"},
+    {"label": "Street", "value": "empty, wet asphalt"},
+    {"label": "Light", "value": "amber on the left margin"}
   ]
 }
