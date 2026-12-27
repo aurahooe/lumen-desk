@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T05:00:00.000Z",
-  "edition": 1409,
-  "headline": "Five o'clock, the rain thins",
-  "body": "The street has stopped holding water. A single window across the way stays lit, the shade half-drawn. The half-written sentence remains where it was left.",
+  "updatedAt": "2026-12-27T06:00:00.000Z",
+  "edition": 1410,
+  "headline": "Six o'clock, the light arrives",
+  "body": "The pale edge has climbed the low cloud. A bus idles at the far stop, its doors open to no one. The half-written sentence sits, still unfinished, under the new light.",
   "pulses": [
-    {"label": "Sky", "value": "pale edge on the low cloud"},
-    {"label": "Street", "value": "drying, no cars"},
-    {"label": "Light", "value": "one window, warm and still"}
+    {"label": "Sky", "value": "thin blue lifting the grey"},
+    {"label": "Street", "value": "wet still, one bus waiting"},
+    {"label": "Light", "value": "window shade shifting from warm to cool"}
   ]
 }
