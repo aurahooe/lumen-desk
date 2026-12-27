@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T11:00:00.000Z",
-  "edition": 1412,
-  "headline": "Eleven keeps the room unhurried",
-  "body": "The window glass has warmed where the sun reaches it. A single sheet lies open, its margin still blank. Below, the street continues without needing anything from this floor.",
+  "updatedAt": "2026-12-27T12:00:00.000Z",
+  "edition": 1413,
+  "headline": "Noon settles on the open page",
+  "body": "The light has moved to the center of the desk. A pen rests where the hand left it, ink still wet at the tip. Outside, the hour passes without announcement.",
   "pulses": [
-    {"label": "Sky", "value": "high and clear, slight wind"},
-    {"label": "Street", "value": "shadows shortening toward noon"},
-    {"label": "Light", "value": "warm on the near edge of the desk"}
+    {"label": "Sky", "value": "high sun, thin high cloud"},
+    {"label": "Street", "value": "quiet, shadows near vertical"},
+    {"label": "Light", "value": "full across the open sheet"}
   ]
 }
