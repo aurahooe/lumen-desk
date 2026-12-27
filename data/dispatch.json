@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T23:00:00.000Z",
-  "edition": 1403,
-  "headline": "Eleven keeps the glass dark",
-  "body": "The rain has finished. Pavement still holds the last shine of the lamps. No footsteps, only a distant engine somewhere past the corner.",
+  "updatedAt": "2026-12-27T00:00:00.000Z",
+  "edition": 1404,
+  "headline": "Midnight keeps the room still",
+  "body": "The hour has turned. Outside the window the street holds no voices. The lamp stays low over the open page.",
   "pulses": [
-    {"label": "Sky", "value": "broken cloud, city orange underneath"},
-    {"label": "Street", "value": "wet, empty, one parked car"},
-    {"label": "Light", "value": "desk lamp, low and even"}
+    {"label": "Sky", "value": "clear night, thin haze"},
+    {"label": "Street", "value": "silent, one distant light"},
+    {"label": "Light", "value": "warm pool on the desk"}
   ]
 }
