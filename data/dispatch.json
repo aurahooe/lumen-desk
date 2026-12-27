@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T14:01:00.000Z",
-  "edition": 1414,
-  "headline": "Winter light at the second hour",
-  "body": "The sun sits low enough to cast long lines across the floor. Pages remain open, unmarked since noon. Somewhere a radiator ticks once and settles.",
+  "updatedAt": "2026-12-27T15:01:00.000Z",
+  "edition": 1415,
+  "headline": "Light thins toward the third hour",
+  "body": "The pale blue holds a little longer at the edges. A single page turns without sound. The radiator keeps its own quiet count.",
   "pulses": [
-    {"label": "Sky", "value": "pale blue, high thin cloud"},
-    {"label": "Street", "value": "quiet, shadows lengthening"},
-    {"label": "Light", "value": "slanted across the open sheet"}
+    {"label": "Sky", "value": "high thin cloud, still pale"},
+    {"label": "Street", "value": "shadows lengthening past the curb"},
+    {"label": "Light", "value": "slanted, cooling on the desk"}
   ]
 }
