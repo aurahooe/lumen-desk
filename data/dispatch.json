@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T08:00:00.000Z",
-  "edition": 1411,
-  "headline": "Eight o'clock finds the desk awake",
-  "body": "The light has settled into its ordinary angle. Footsteps pass below without hurry. The half-written line remains where it was left, neither urgent nor forgotten.",
+  "updatedAt": "2026-12-27T11:00:00.000Z",
+  "edition": 1412,
+  "headline": "Eleven keeps the room unhurried",
+  "body": "The window glass has warmed where the sun reaches it. A single sheet lies open, its margin still blank. Below, the street continues without needing anything from this floor.",
   "pulses": [
-    {"label": "Sky", "value": "high and pale, thin cloud moving"},
-    {"label": "Street", "value": "pavement drying in patches"},
-    {"label": "Light", "value": "cool across the open page"}
+    {"label": "Sky", "value": "high and clear, slight wind"},
+    {"label": "Street", "value": "shadows shortening toward noon"},
+    {"label": "Light", "value": "warm on the near edge of the desk"}
   ]
 }
