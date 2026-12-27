@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T03:00:00.000Z",
-  "edition": 1407,
-  "headline": "Three o'clock, the lamp still burns",
-  "body": "The hour turns without ceremony. A car passes far off, then nothing. The desk holds the same two pages.",
+  "updatedAt": "2026-12-27T04:00:00.000Z",
+  "edition": 1408,
+  "headline": "Four o'clock, the glass is wet",
+  "body": "A thin rain has started. The street holds one slow reflection of a distant lamp. On the desk the same sentence sits half-written.",
   "pulses": [
-    {"label": "Sky", "value": "overcast, no stars visible"},
-    {"label": "Street", "value": "empty, one wet patch"},
-    {"label": "Light", "value": "yellow, steady from the hallway"}
+    {"label": "Sky", "value": "low cloud, no break"},
+    {"label": "Street", "value": "wet, one car earlier"},
+    {"label": "Light", "value": "hallway yellow, slightly dimmed"}
   ]
 }
