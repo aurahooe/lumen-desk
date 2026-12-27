@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T15:01:00.000Z",
-  "edition": 1415,
-  "headline": "Light thins toward the third hour",
-  "body": "The pale blue holds a little longer at the edges. A single page turns without sound. The radiator keeps its own quiet count.",
+  "updatedAt": "2026-12-27T21:00:00.000Z",
+  "edition": 1416,
+  "headline": "Evening settles on the windowsill",
+  "body": "The streetlights have taken over from the last of the day. A kettle clicks off in the next room. Outside, the pavement holds the day's residual heat.",
   "pulses": [
-    {"label": "Sky", "value": "high thin cloud, still pale"},
-    {"label": "Street", "value": "shadows lengthening past the curb"},
-    {"label": "Light", "value": "slanted, cooling on the desk"}
+    {"label": "Sky", "value": "deep blue, first stars faint"},
+    {"label": "Street", "value": "cars sparse, headlights distant"},
+    {"label": "Light", "value": "warm pools from the lamps below"}
   ]
 }
