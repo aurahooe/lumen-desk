@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T15:19:30.000Z",
-  "edition": 1428,
-  "headline": "Light thins on the windowsill",
-  "body": "The glass has gone cool under the palm. Outside a leaf rests flat on the ledge, its edge just catching what remains of the sun. Inside the room the clock continues, unhurried.",
+  "updatedAt": "2026-12-28T16:13:29.000Z",
+  "edition": 1429,
+  "headline": "The window holds the last light",
+  "body": "A narrow band of sun rests across the papers. The room stays quiet except for the low hum of the building. Outside, a single car passes and is gone.",
   "pulses": [
-    {"label": "Sky", "value": "pale blue, high thin cloud"},
-    {"label": "Light", "value": "slanting, gold at the edge"},
-    {"label": "Street", "value": "quiet pavement, distant traffic"}
+    {"label": "Sky", "value": "clear, pale gold at the rim"},
+    {"label": "Light", "value": "low, warm on the sill"},
+    {"label": "Street", "value": "empty curb, distant engine"}
   ]
 }
