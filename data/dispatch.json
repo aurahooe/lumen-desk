@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T05:00:29.000Z",
-  "edition": 1421,
-  "headline": "Five o’clock and the ovens start",
-  "body": "A delivery van idles at the corner, exhaust pale against the dark. The first bakery window has switched on, a warm rectangle on the ground floor. Rain has left the asphalt shining under the lamps; the rest of the block still sleeps.",
+  "updatedAt": "2026-12-28T06:00:00.000Z",
+  "edition": 1422,
+  "headline": "Six o’clock, the city still dark",
+  "body": "The bakery light remains the only warm square on the block. A bus route sign swings once in the damp wind. Footsteps have not yet begun.",
   "pulses": [
-    {"label": "Sky", "value": "low cloud, no moon, damp air"},
-    {"label": "Street", "value": "wet asphalt, one idling van, no footsteps"},
-    {"label": "Light", "value": "bakery window, yellow, ground floor"}
+    {"label": "Sky", "value": "overcast, east edge lightening"},
+    {"label": "Street", "value": "wet, empty, sign swaying"},
+    {"label": "Light", "value": "bakery still yellow, lamps holding"}
   ]
 }
