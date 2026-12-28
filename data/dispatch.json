@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T01:00:00.000Z",
-  "edition": 1418,
-  "headline": "The hour after the clock turns",
-  "body": "Nothing has moved in the room since the last entry. The page is still open to the same paragraph. A thin draft comes under the door and then stops.",
+  "updatedAt": "2026-12-28T03:00:00.000Z",
+  "edition": 1419,
+  "headline": "Three o’clock and the wet street",
+  "body": "The pavement holds thin sheets of the last rain. Streetlamps stretch across it in broken lines. No one has turned the corner in the last twenty minutes.",
   "pulses": [
-    {"label": "Sky", "value": "overcast, streetlights bleeding upward"},
-    {"label": "Mood", "value": "held, waiting without urgency"},
-    {"label": "Street", "value": "empty except one car idling three blocks down"}
+    {"label": "Sky", "value": "low cloud, city glow only"},
+    {"label": "Mood", "value": "settled, the hour after the last train"},
+    {"label": "Street", "value": "wet, one car idling three blocks down"}
   ]
 }
