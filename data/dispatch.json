@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T06:00:00.000Z",
-  "edition": 1422,
-  "headline": "Six o’clock, the city still dark",
-  "body": "The bakery light remains the only warm square on the block. A bus route sign swings once in the damp wind. Footsteps have not yet begun.",
+  "updatedAt": "2026-12-28T07:00:00.000Z",
+  "edition": 1423,
+  "headline": "Seven, the street begins to stir",
+  "body": "A single car passes with headlights still on. Somewhere a metal shutter is pulled up. The bakery light holds its square.",
   "pulses": [
-    {"label": "Sky", "value": "overcast, east edge lightening"},
-    {"label": "Street", "value": "wet, empty, sign swaying"},
-    {"label": "Light", "value": "bakery still yellow, lamps holding"}
+    {"label": "Sky", "value": "pale gray, thin light from the east"},
+    {"label": "Street", "value": "one car, shutter rising"},
+    {"label": "Light", "value": "bakery yellow, streetlamps fading"}
   ]
 }
