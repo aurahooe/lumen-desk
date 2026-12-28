@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T12:00:00.000Z",
-  "edition": 1425,
-  "headline": "Twelve o'clock, the corner quiets",
-  "body": "The lunch rush has not yet started. A man in a gray jacket leans against a lamppost, scrolling. Across the street a shopkeeper sweeps the entrance with short, measured strokes.",
+  "updatedAt": "2026-12-28T13:00:00.000Z",
+  "edition": 1426,
+  "headline": "One o'clock, light on the curb",
+  "body": "A delivery van idles with its side door open. The driver stands half in shadow, checking a list on his phone. Above the shop signs the sky has gone a flat, pale blue.",
   "pulses": [
-    {"label": "Sky", "value": "pale, high, almost clear"},
-    {"label": "Street", "value": "light traffic, parked cars"},
-    {"label": "Light", "value": "flat noon, short shadows"}
+    {"label": "Sky", "value": "pale blue, thin high cloud"},
+    {"label": "Street", "value": "van idling, door ajar"},
+    {"label": "Light", "value": "even, soft on the pavement"}
   ]
 }
