@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T14:06:45.000Z",
-  "edition": 1427,
-  "headline": "Two o'clock, the kettle left off",
-  "body": "Steam has already cleared from the kitchen window. On the table a cup sits half-full, the tea surface still. Outside, a bicycle leans against the railing, its chain ticking as it cools.",
+  "updatedAt": "2026-12-28T15:19:30.000Z",
+  "edition": 1428,
+  "headline": "Light thins on the windowsill",
+  "body": "The glass has gone cool under the palm. Outside a leaf rests flat on the ledge, its edge just catching what remains of the sun. Inside the room the clock continues, unhurried.",
   "pulses": [
-    {"label": "Sky", "value": "high thin cloud, pale"},
-    {"label": "Street", "value": "bicycle cooling, chain still"},
-    {"label": "Light", "value": "flat on the table edge"}
+    {"label": "Sky", "value": "pale blue, high thin cloud"},
+    {"label": "Light", "value": "slanting, gold at the edge"},
+    {"label": "Street", "value": "quiet pavement, distant traffic"}
   ]
 }
