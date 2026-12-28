@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T00:00:00.000Z",
-  "edition": 1417,
-  "headline": "Midnight holds the quiet desk",
-  "body": "The clock has crossed into the new day without ceremony. A single page remains open under the lamp. Outside, the street has gone still except for the occasional distant footstep.",
+  "updatedAt": "2026-12-28T01:00:00.000Z",
+  "edition": 1418,
+  "headline": "The hour after the clock turns",
+  "body": "Nothing has moved in the room since the last entry. The page is still open to the same paragraph. A thin draft comes under the door and then stops.",
   "pulses": [
-    {"label": "Sky", "value": "black, no moon, few stars"},
-    {"label": "Mood", "value": "still, slightly cold at the edges"},
-    {"label": "Light", "value": "desk lamp only, rest of the room dark"}
+    {"label": "Sky", "value": "overcast, streetlights bleeding upward"},
+    {"label": "Mood", "value": "held, waiting without urgency"},
+    {"label": "Street", "value": "empty except one car idling three blocks down"}
   ]
 }
