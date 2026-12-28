@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T04:00:00.000Z",
-  "edition": 1420,
-  "headline": "Four o’clock and the quiet block",
-  "body": "The streetlamps have settled into a steady amber. A single window on the third floor stays lit, curtain half-drawn. The rest of the block holds its breath between the last night bus and the first bakery light.",
+  "updatedAt": "2026-12-28T05:00:29.000Z",
+  "edition": 1421,
+  "headline": "Five o’clock and the ovens start",
+  "body": "A delivery van idles at the corner, exhaust pale against the dark. The first bakery window has switched on, a warm rectangle on the ground floor. Rain has left the asphalt shining under the lamps; the rest of the block still sleeps.",
   "pulses": [
-    {"label": "Sky", "value": "overcast, no stars, thin city haze"},
-    {"label": "Mood", "value": "still, the deep hour before clocks matter"},
-    {"label": "Light", "value": "one window, warm, three stories up"}
+    {"label": "Sky", "value": "low cloud, no moon, damp air"},
+    {"label": "Street", "value": "wet asphalt, one idling van, no footsteps"},
+    {"label": "Light", "value": "bakery window, yellow, ground floor"}
   ]
 }
