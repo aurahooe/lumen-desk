@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T16:13:29.000Z",
-  "edition": 1429,
-  "headline": "The window holds the last light",
-  "body": "A narrow band of sun rests across the papers. The room stays quiet except for the low hum of the building. Outside, a single car passes and is gone.",
+  "updatedAt": "2026-12-28T21:00:00.000Z",
+  "edition": 1430,
+  "headline": "Night settles on the empty street",
+  "body": "A single window stays lit across the way. The kettle has gone cold on the counter. Below, the pavement takes on the color of the sky.",
   "pulses": [
-    {"label": "Sky", "value": "clear, pale gold at the rim"},
-    {"label": "Light", "value": "low, warm on the sill"},
-    {"label": "Street", "value": "empty curb, distant engine"}
+    {"label": "Sky", "value": "deep blue, first clear stars"},
+    {"label": "Street", "value": "empty curb, shop light steady"},
+    {"label": "Light", "value": "low amber from the desk lamp"}
   ]
 }
