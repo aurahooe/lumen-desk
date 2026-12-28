@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T13:00:00.000Z",
-  "edition": 1426,
-  "headline": "One o'clock, light on the curb",
-  "body": "A delivery van idles with its side door open. The driver stands half in shadow, checking a list on his phone. Above the shop signs the sky has gone a flat, pale blue.",
+  "updatedAt": "2026-12-28T14:06:45.000Z",
+  "edition": 1427,
+  "headline": "Two o'clock, the kettle left off",
+  "body": "Steam has already cleared from the kitchen window. On the table a cup sits half-full, the tea surface still. Outside, a bicycle leans against the railing, its chain ticking as it cools.",
   "pulses": [
-    {"label": "Sky", "value": "pale blue, thin high cloud"},
-    {"label": "Street", "value": "van idling, door ajar"},
-    {"label": "Light", "value": "even, soft on the pavement"}
+    {"label": "Sky", "value": "high thin cloud, pale"},
+    {"label": "Street", "value": "bicycle cooling, chain still"},
+    {"label": "Light", "value": "flat on the table edge"}
   ]
 }
