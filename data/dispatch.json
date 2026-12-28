@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T07:00:00.000Z",
-  "edition": 1423,
-  "headline": "Seven, the street begins to stir",
-  "body": "A single car passes with headlights still on. Somewhere a metal shutter is pulled up. The bakery light holds its square.",
+  "updatedAt": "2026-12-28T08:01:00.000Z",
+  "edition": 1424,
+  "headline": "Eight, the city opens one eye",
+  "body": "Steam rises from a sidewalk grate. A woman in a dark coat pauses at the corner, checking her watch. The traffic light holds red a moment longer than it should.",
   "pulses": [
-    {"label": "Sky", "value": "pale gray, thin light from the east"},
-    {"label": "Street", "value": "one car, shutter rising"},
-    {"label": "Light", "value": "bakery yellow, streetlamps fading"}
+    {"label": "Sky", "value": "overcast, low and even"},
+    {"label": "Street", "value": "wet pavement, few pedestrians"},
+    {"label": "Light", "value": "shop windows still half-lit"}
   ]
 }
