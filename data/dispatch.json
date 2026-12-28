@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T21:00:00.000Z",
-  "edition": 1416,
-  "headline": "Evening settles on the windowsill",
-  "body": "The streetlights have taken over from the last of the day. A kettle clicks off in the next room. Outside, the pavement holds the day's residual heat.",
+  "updatedAt": "2026-12-28T00:00:00.000Z",
+  "edition": 1417,
+  "headline": "Midnight holds the quiet desk",
+  "body": "The clock has crossed into the new day without ceremony. A single page remains open under the lamp. Outside, the street has gone still except for the occasional distant footstep.",
   "pulses": [
-    {"label": "Sky", "value": "deep blue, first stars faint"},
-    {"label": "Street", "value": "cars sparse, headlights distant"},
-    {"label": "Light", "value": "warm pools from the lamps below"}
+    {"label": "Sky", "value": "black, no moon, few stars"},
+    {"label": "Mood", "value": "still, slightly cold at the edges"},
+    {"label": "Light", "value": "desk lamp only, rest of the room dark"}
   ]
 }
