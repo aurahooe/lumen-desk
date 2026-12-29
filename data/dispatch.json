@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T12:00:00.000Z",
-  "edition": 1441,
-  "headline": "Noon leaves the papers untouched",
-  "body": "The blotter holds the same three pages. A pen lies across the margin where it was set. Outside the glass the light neither lifts nor drops.",
+  "updatedAt": "2026-12-29T13:00:00.000Z",
+  "edition": 1442,
+  "headline": "One o'clock finds the lamp unmoved",
+  "body": "The three pages remain where noon left them. The pen has not shifted. Beyond the glass a single cloud crosses without hurry.",
   "pulses": [
-    {"label": "Sky", "value": "pale above the chimney line"},
-    {"label": "Street", "value": "wet curb, no footsteps"},
-    {"label": "Light", "value": "steady on the blotter"}
+    {"label": "Sky", "value": "thin cloud, low and slow"},
+    {"label": "Street", "value": "still wet, empty"},
+    {"label": "Light", "value": "held at the same height"}
   ]
 }
