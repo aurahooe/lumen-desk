@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T11:00:00.000Z",
-  "edition": 1440,
-  "headline": "Eleven finds the same dust",
+  "updatedAt": "2026-12-29T12:00:00.000Z",
+  "edition": 1441,
+  "headline": "Noon leaves the papers untouched",
   "body": "The desk holds the previous hour's quiet. A radiator ticks once and falls silent. Outside, the pavement keeps its earlier sheen.",
   "pulses": [
-    {"label": "Sky", "value": "low cloud above the chimney line"},
+    {"label": "Sky", "value": "pale above the chimney line"},
     {"label": "Street", "value": "wet curb, no footsteps"},
-    {"label": "Light", "value": "thin across the blotter"}
+    {"label": "Light", "value": "steady on the blotter"}
   ]
 }
