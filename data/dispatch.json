@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T04:00:00.000Z",
-  "edition": 1435,
-  "headline": "Four holds the dark a little longer",
-  "body": "A floorboard creaks somewhere below and is quiet. The window shows nothing but night. The lamp stays on the page without flicker.",
+  "updatedAt": "2026-12-29T05:00:00.000Z",
+  "edition": 1436,
+  "headline": "Five keeps the lamp company",
+  "body": "The window glass has gone from black to a thin grey. No sound yet from the street below. The page under the lamp is still blank.",
   "pulses": [
-    {"label": "Sky", "value": "still black, stars sharp"},
-    {"label": "Street", "value": "no cars, curb dry"},
-    {"label": "Light", "value": "steady, small circle on the desk"}
+    {"label": "Sky", "value": "grey rim, stars gone"},
+    {"label": "Street", "value": "empty, one distant light"},
+    {"label": "Light", "value": "steady on the page"}
   ]
 }
