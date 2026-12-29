@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T00:00:00.000Z",
-  "edition": 1431,
-  "headline": "Midnight arrives without announcement",
-  "body": "The window glass has gone cold to the touch. Somewhere a pipe expands, then quiets. The city keeps its low continuous sound.",
+  "updatedAt": "2026-12-29T01:00:00.000Z",
+  "edition": 1432,
+  "headline": "One o’clock keeps its own counsel",
+  "body": "The radiator gives a single dry click. A distant train horn comes and goes. The desk lamp holds its small circle of warmth.",
   "pulses": [
-    {"label": "Sky", "value": "black, thin moon just past full"},
-    {"label": "Street", "value": "empty, one lamp still warm"},
-    {"label": "Light", "value": "desk lamp low, casting a small circle"}
+    {"label": "Sky", "value": "clear black, a few hard stars"},
+    {"label": "Street", "value": "empty curb, one shop light left on"},
+    {"label": "Light", "value": "low and steady on the paper"}
   ]
 }
