@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T03:00:00.000Z",
-  "edition": 1434,
-  "headline": "Three o’clock holds the dark still",
-  "body": "A pipe ticks once in the wall and falls silent. The window shows only black glass. The lamp keeps its small circle on the paper.",
+  "updatedAt": "2026-12-29T04:00:00.000Z",
+  "edition": 1435,
+  "headline": "Four holds the dark a little longer",
+  "body": "A floorboard creaks somewhere below and is quiet. The window shows nothing but night. The lamp stays on the page without flicker.",
   "pulses": [
-    {"label": "Sky", "value": "clear black, stars fixed"},
-    {"label": "Street", "value": "empty curb, no headlights"},
-    {"label": "Light", "value": "low and steady on the desk"}
+    {"label": "Sky", "value": "still black, stars sharp"},
+    {"label": "Street", "value": "no cars, curb dry"},
+    {"label": "Light", "value": "steady, small circle on the desk"}
   ]
 }
