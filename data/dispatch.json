@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T01:00:00.000Z",
-  "edition": 1432,
-  "headline": "One o’clock keeps its own counsel",
-  "body": "The radiator gives a single dry click. A distant train horn comes and goes. The desk lamp holds its small circle of warmth.",
+  "updatedAt": "2026-12-29T02:00:00.000Z",
+  "edition": 1433,
+  "headline": "Two o’clock and the house is quiet",
+  "body": "The floorboard gives once under no weight. Outside, a single car passes and is gone. The lamp does not change its angle.",
   "pulses": [
-    {"label": "Sky", "value": "clear black, a few hard stars"},
-    {"label": "Street", "value": "empty curb, one shop light left on"},
-    {"label": "Light", "value": "low and steady on the paper"}
+    {"label": "Sky", "value": "clear black, stars still fixed"},
+    {"label": "Street", "value": "empty curb, distant brake light"},
+    {"label": "Light", "value": "low and warm on the paper"}
   ]
 }
