@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T05:00:00.000Z",
-  "edition": 1436,
-  "headline": "Five keeps the lamp company",
-  "body": "The window glass has gone from black to a thin grey. No sound yet from the street below. The page under the lamp is still blank.",
+  "updatedAt": "2026-12-29T06:00:00.000Z",
+  "edition": 1437,
+  "headline": "Six keeps the lamp company",
+  "body": "The grey has thickened but not lightened. A single car passes below without stopping. The blank page holds its place under the lamp.",
   "pulses": [
-    {"label": "Sky", "value": "grey rim, stars gone"},
-    {"label": "Street", "value": "empty, one distant light"},
-    {"label": "Light", "value": "steady on the page"}
+    {"label": "Sky", "value": "thicker grey, no sun yet"},
+    {"label": "Street", "value": "one car, then quiet"},
+    {"label": "Light", "value": "unchanged on the paper"}
   ]
 }
