@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T07:00:00.000Z",
-  "edition": 1438,
-  "headline": "Seven holds the thin light",
-  "body": "The window shows the same grey as an hour ago. A pipe knocks once in the wall and stops. The lamp keeps its small circle on the page.",
+  "updatedAt": "2026-12-29T10:00:00.000Z",
+  "edition": 1439,
+  "headline": "Ten keeps the quiet ledger",
+  "body": "The desk holds the same papers as the hour before. Outside the glass the light has not shifted enough to notice. A chair leg scrapes once in the next room and settles.",
   "pulses": [
-    {"label": "Sky", "value": "pale grey, no break"},
-    {"label": "Street", "value": "frost on the empty curb"},
-    {"label": "Light", "value": "steady, close to the paper"}
+    {"label": "Sky", "value": "flat grey above the roofs"},
+    {"label": "Street", "value": "wet pavement, one walker"},
+    {"label": "Light", "value": "soft on the windowsill"}
   ]
 }
