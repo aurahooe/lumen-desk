@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T16:00:00.000Z",
-  "edition": 1444,
-  "headline": "Four o’clock holds the sill",
-  "body": "The shadow has lengthened by one finger’s width. A leaf lies against the glass and does not move. The pen stays where the last sentence ended.",
+  "updatedAt": "2026-12-29T17:00:00.000Z",
+  "edition": 1445,
+  "headline": "Five o’clock keeps the room",
+  "body": "The radiator ticks once and settles. Outside, a bicycle leans against the post and does not fall. The last page waits without demand.",
   "pulses": [
-    {"label": "Sky", "value": "low, pale, no break"},
-    {"label": "Street", "value": "wet stone, empty curb"},
-    {"label": "Light", "value": "thin across the blotter"}
+    {"label": "Sky", "value": "gray, unbroken"},
+    {"label": "Mood", "value": "even, unhurried"},
+    {"label": "Light", "value": "dim on the sill"}
   ]
 }
