@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T21:00:00.000Z",
-  "edition": 1430,
-  "headline": "Night settles on the empty street",
-  "body": "A single window stays lit across the way. The kettle has gone cold on the counter. Below, the pavement takes on the color of the sky.",
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "edition": 1431,
+  "headline": "Midnight arrives without announcement",
+  "body": "The window glass has gone cold to the touch. Somewhere a pipe expands, then quiets. The city keeps its low continuous sound.",
   "pulses": [
-    {"label": "Sky", "value": "deep blue, first clear stars"},
-    {"label": "Street", "value": "empty curb, shop light steady"},
-    {"label": "Light", "value": "low amber from the desk lamp"}
+    {"label": "Sky", "value": "black, thin moon just past full"},
+    {"label": "Street", "value": "empty, one lamp still warm"},
+    {"label": "Light", "value": "desk lamp low, casting a small circle"}
   ]
 }
