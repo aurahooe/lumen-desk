@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T15:02:00.000Z",
-  "edition": 1443,
-  "headline": "Three o'clock holds the blotter still",
-  "body": "The three pages have not been turned. The pen rests where it was left. Outside the glass the light stays level, neither rising nor falling.",
+  "updatedAt": "2026-12-29T16:00:00.000Z",
+  "edition": 1444,
+  "headline": "Four o’clock holds the sill",
+  "body": "The shadow has lengthened by one finger’s width. A leaf lies against the glass and does not move. The pen stays where the last sentence ended.",
   "pulses": [
-    {"label": "Sky", "value": "pale, unbroken"},
-    {"label": "Street", "value": "damp curb, no sound"},
-    {"label": "Light", "value": "steady across the desk"}
+    {"label": "Sky", "value": "low, pale, no break"},
+    {"label": "Street", "value": "wet stone, empty curb"},
+    {"label": "Light", "value": "thin across the blotter"}
   ]
 }
