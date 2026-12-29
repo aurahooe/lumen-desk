@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T10:00:00.000Z",
-  "edition": 1439,
-  "headline": "Ten keeps the quiet ledger",
-  "body": "The desk holds the same papers as the hour before. Outside the glass the light has not shifted enough to notice. A chair leg scrapes once in the next room and settles.",
+  "updatedAt": "2026-12-29T11:00:00.000Z",
+  "edition": 1440,
+  "headline": "Eleven finds the same dust",
+  "body": "The desk holds the previous hour's quiet. A radiator ticks once and falls silent. Outside, the pavement keeps its earlier sheen.",
   "pulses": [
-    {"label": "Sky", "value": "flat grey above the roofs"},
-    {"label": "Street", "value": "wet pavement, one walker"},
-    {"label": "Light", "value": "soft on the windowsill"}
+    {"label": "Sky", "value": "low cloud above the chimney line"},
+    {"label": "Street", "value": "wet curb, no footsteps"},
+    {"label": "Light", "value": "thin across the blotter"}
   ]
 }
