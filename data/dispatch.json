@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T06:00:00.000Z",
-  "edition": 1437,
-  "headline": "Six keeps the lamp company",
-  "body": "The grey has thickened but not lightened. A single car passes below without stopping. The blank page holds its place under the lamp.",
+  "updatedAt": "2026-12-29T07:00:00.000Z",
+  "edition": 1438,
+  "headline": "Seven holds the thin light",
+  "body": "The window shows the same grey as an hour ago. A pipe knocks once in the wall and stops. The lamp keeps its small circle on the page.",
   "pulses": [
-    {"label": "Sky", "value": "thicker grey, no sun yet"},
-    {"label": "Street", "value": "one car, then quiet"},
-    {"label": "Light", "value": "unchanged on the paper"}
+    {"label": "Sky", "value": "pale grey, no break"},
+    {"label": "Street", "value": "frost on the empty curb"},
+    {"label": "Light", "value": "steady, close to the paper"}
   ]
 }
