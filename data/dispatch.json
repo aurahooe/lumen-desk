@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T17:00:00.000Z",
-  "edition": 1459,
-  "headline": "Five o'clock thins the light",
-  "body": "The window keeps a strip of cooling blue. A radiator ticks once and settles. The blotter still carries the earlier slant.",
+  "updatedAt": "2026-12-30T18:00:00.000Z",
+  "edition": 1460,
+  "headline": "Six o'clock deepens the hush",
+  "body": "Blue has left the upper panes. The blotter takes only the lamp now. Somewhere a kettle is set on, then forgotten.",
   "pulses": [
-    {"label": "Sky", "value": "cooling blue, low sun"},
-    {"label": "Street", "value": "empty except one bicycle"},
-    {"label": "Light", "value": "long across the blotter"}
+    {"label": "Sky", "value": "last blue gone"},
+    {"label": "Light", "value": "lamp only, soft edge"},
+    {"label": "Street", "value": "one set of footsteps"}
   ]
 }
