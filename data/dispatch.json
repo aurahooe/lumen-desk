@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T03:00:00.000Z",
-  "edition": 1449,
-  "headline": "Three o'clock keeps the page",
-  "body": "The pen rests on the last unfinished line. A faint crease marks the blotter where the hour turned. Outside the glass the street remains empty and the lamp holds its low steady light.",
+  "updatedAt": "2026-12-30T05:00:00.000Z",
+  "edition": 1450,
+  "headline": "Five o'clock keeps the lamp",
+  "body": "The window takes the first thin light. Notes from the night remain under the glass of the desk. A single set of footsteps crosses the street and fades.",
   "pulses": [
-    {"label": "Sky", "value": "dark, unbroken"},
-    {"label": "Street", "value": "quiet past the curb"},
-    {"label": "Light", "value": "low across the desk"}
+    {"label": "Sky", "value": "pale at the edge"},
+    {"label": "Street", "value": "quiet, one walker"},
+    {"label": "Light", "value": "held low on the paper"}
   ]
 }
