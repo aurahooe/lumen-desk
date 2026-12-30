@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T13:00:00.000Z",
-  "edition": 1457,
-  "headline": "One o'clock rests on the edge",
-  "body": "The lamp stays off. Sun has left the center of the page and sits along the margin. One car passes; the curb returns to empty.",
+  "updatedAt": "2026-12-30T15:00:00.000Z",
+  "edition": 1458,
+  "headline": "Three o'clock rests on the blotter",
+  "body": "The window keeps a strip of pale sky. A chair scrapes once in the next room and settles. The pen lies where it was left.",
   "pulses": [
-    {"label": "Sky", "value": "high, pale blue"},
-    {"label": "Street", "value": "one car, then none"},
-    {"label": "Light", "value": "along the margin"}
+    {"label": "Sky", "value": "washed blue, thin cloud"},
+    {"label": "Street", "value": "two figures, then empty"},
+    {"label": "Light", "value": "slanted across the blotter"}
   ]
 }
