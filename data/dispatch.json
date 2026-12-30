@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T08:00:00.000Z",
-  "edition": 1453,
-  "headline": "Eight leaves the desk bare",
-  "body": "The blotter holds only a faint ring from the cup. Outside, the street has cleared of the early traffic. A single lamp still burns in the building across.",
+  "updatedAt": "2026-12-30T09:00:00.000Z",
+  "edition": 1454,
+  "headline": "Nine clears the last lamp",
+  "body": "The building opposite has gone dark. The blotter shows only the ghost of the cup. Outside, the pavement is empty under the rising light.",
   "pulses": [
-    {"label": "Sky", "value": "pale, high cloud"},
-    {"label": "Street", "value": "empty curb, wet asphalt"},
-    {"label": "Light", "value": "low on the glass"}
+    {"label": "Sky", "value": "high and pale"},
+    {"label": "Street", "value": "no traffic, dry curb"},
+    {"label": "Light", "value": "even on the desk"}
   ]
 }
