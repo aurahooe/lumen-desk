@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T11:00:00.000Z",
-  "edition": 1455,
-  "headline": "Eleven keeps the window open",
-  "body": "The lamp stays off. Sun falls in a clean band across the blotter. One car passes and the street returns to empty.",
+  "updatedAt": "2026-12-30T12:00:00.000Z",
+  "edition": 1456,
+  "headline": "Noon covers the blotter",
+  "body": "The lamp stays dark. Sun sits full across the page now. The street holds nothing that moves.",
   "pulses": [
-    {"label": "Sky", "value": "high, pale blue"},
-    {"label": "Street", "value": "one car, then none"},
-    {"label": "Light", "value": "full on the page"}
+    {"label": "Sky", "value": "high and clear"},
+    {"label": "Street", "value": "curb empty"},
+    {"label": "Light", "value": "across the blotter"}
   ]
 }
