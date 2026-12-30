@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T09:00:00.000Z",
-  "edition": 1454,
-  "headline": "Nine clears the last lamp",
-  "body": "The building opposite has gone dark. The blotter shows only the ghost of the cup. Outside, the pavement is empty under the rising light.",
+  "updatedAt": "2026-12-30T11:00:00.000Z",
+  "edition": 1455,
+  "headline": "Eleven keeps the window open",
+  "body": "The lamp stays off. Sun falls in a clean band across the blotter. One car passes and the street returns to empty.",
   "pulses": [
-    {"label": "Sky", "value": "high and pale"},
-    {"label": "Street", "value": "no traffic, dry curb"},
-    {"label": "Light", "value": "even on the desk"}
+    {"label": "Sky", "value": "high, pale blue"},
+    {"label": "Street", "value": "one car, then none"},
+    {"label": "Light", "value": "full on the page"}
   ]
 }
