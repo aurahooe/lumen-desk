@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T23:00:00.000Z",
-  "edition": 1446,
-  "headline": "Eleven keeps the blotter clean",
-  "body": "The lamp draws a small circle and stops. Outside the glass, a single car passes and is gone. The copy waits for the next mark.",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "edition": 1447,
+  "headline": "Midnight leaves the blotter blank",
+  "body": "The chair is still warm from the last sitter. A pen rests where the hand left it. Outside the glass the street holds its breath.",
   "pulses": [
-    {"label": "Sky", "value": "dark, low cloud"},
-    {"label": "Mood", "value": "quiet, held"},
-    {"label": "Light", "value": "warm, small"}
+    {"label": "Sky", "value": "clear, high"},
+    {"label": "Mood", "value": "quiet, open"},
+    {"label": "Street", "value": "empty, still"}
   ]
 }
