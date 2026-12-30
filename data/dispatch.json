@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T07:00:00.000Z",
-  "edition": 1452,
-  "headline": "Seven keeps the room quiet",
-  "body": "Morning light reaches the edge of the desk. The last night's notes stay under the glass. A distant engine turns and then falls silent.",
+  "updatedAt": "2026-12-30T08:00:00.000Z",
+  "edition": 1453,
+  "headline": "Eight leaves the desk bare",
+  "body": "The blotter holds only a faint ring from the cup. Outside, the street has cleared of the early traffic. A single lamp still burns in the building across.",
   "pulses": [
-    {"label": "Sky", "value": "thin, lifting"},
-    {"label": "Street", "value": "one vehicle, then none"},
-    {"label": "Light", "value": "across the blotter"}
+    {"label": "Sky", "value": "pale, high cloud"},
+    {"label": "Street", "value": "empty curb, wet asphalt"},
+    {"label": "Light", "value": "low on the glass"}
   ]
 }
