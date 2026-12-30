@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T22:00:00.000Z",
-  "edition": 1461,
-  "headline": "Ten o'clock holds the room",
-  "body": "The lamp has found its circle and stays. Outside, the last bus has gone. On the blotter a page waits, half-turned.",
+  "updatedAt": "2026-12-30T23:00:00.000Z",
+  "edition": 1462,
+  "headline": "Eleven o'clock rests on the blotter",
+  "body": "The lamp keeps its small circle. Outside, the street has gone still after the last car. The page waits where the pen left it.",
   "pulses": [
-    {"label": "Sky", "value": "full dark, clouded"},
-    {"label": "Light", "value": "lamp circle, steady"},
-    {"label": "Street", "value": "after the last bus"}
+    {"label": "Sky", "value": "full dark, thin cloud"},
+    {"label": "Street", "value": "empty after the last car"},
+    {"label": "Light", "value": "lamp circle on the paper"}
   ]
 }
