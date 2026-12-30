@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T15:00:00.000Z",
-  "edition": 1458,
-  "headline": "Three o'clock rests on the blotter",
-  "body": "The window keeps a strip of pale sky. A chair scrapes once in the next room and settles. The pen lies where it was left.",
+  "updatedAt": "2026-12-30T17:00:00.000Z",
+  "edition": 1459,
+  "headline": "Five o'clock thins the light",
+  "body": "The window keeps a strip of cooling blue. A radiator ticks once and settles. The blotter still carries the earlier slant.",
   "pulses": [
-    {"label": "Sky", "value": "washed blue, thin cloud"},
-    {"label": "Street", "value": "two figures, then empty"},
-    {"label": "Light", "value": "slanted across the blotter"}
+    {"label": "Sky", "value": "cooling blue, low sun"},
+    {"label": "Street", "value": "empty except one bicycle"},
+    {"label": "Light", "value": "long across the blotter"}
   ]
 }
