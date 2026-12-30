@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T06:00:00.000Z",
-  "edition": 1451,
-  "headline": "Six o'clock turns the page",
-  "body": "The lamp holds against the rising light. A crease remains where the last note was folded. Outside, the street stays empty and the sky takes on a cooler edge.",
+  "updatedAt": "2026-12-30T07:00:00.000Z",
+  "edition": 1452,
+  "headline": "Seven keeps the room quiet",
+  "body": "Morning light reaches the edge of the desk. The last night's notes stay under the glass. A distant engine turns and then falls silent.",
   "pulses": [
-    {"label": "Sky", "value": "cooler, thin blue"},
-    {"label": "Street", "value": "empty past the curb"},
-    {"label": "Light", "value": "steady on the blotter"}
+    {"label": "Sky", "value": "thin, lifting"},
+    {"label": "Street", "value": "one vehicle, then none"},
+    {"label": "Light", "value": "across the blotter"}
   ]
 }
