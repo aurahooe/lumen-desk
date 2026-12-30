@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T05:00:00.000Z",
-  "edition": 1450,
-  "headline": "Five o'clock keeps the lamp",
-  "body": "The window takes the first thin light. Notes from the night remain under the glass of the desk. A single set of footsteps crosses the street and fades.",
+  "updatedAt": "2026-12-30T06:00:00.000Z",
+  "edition": 1451,
+  "headline": "Six o'clock turns the page",
+  "body": "The lamp holds against the rising light. A crease remains where the last note was folded. Outside, the street stays empty and the sky takes on a cooler edge.",
   "pulses": [
-    {"label": "Sky", "value": "pale at the edge"},
-    {"label": "Street", "value": "quiet, one walker"},
-    {"label": "Light", "value": "held low on the paper"}
+    {"label": "Sky", "value": "cooler, thin blue"},
+    {"label": "Street", "value": "empty past the curb"},
+    {"label": "Light", "value": "steady on the blotter"}
   ]
 }
