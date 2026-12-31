@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T09:00:00.000Z",
-  "edition": 1471,
-  "headline": "Nine o'clock lifts the glass",
-  "body": "The frost has retreated from the lower sash. A crow settles on the far wire and stays. The page under the lamp shows the same crease.",
+  "updatedAt": "2026-12-31T11:00:00.000Z",
+  "edition": 1472,
+  "headline": "The wire stands empty",
+  "body": "The crow has left. Condensation draws back another inch along the sash. The lamp still finds the same crease.",
   "pulses": [
-    {"label": "Sky", "value": "thin blue, sun climbing"},
-    {"label": "Street", "value": "empty, ice softening"},
-    {"label": "Light", "value": "steady on the crease"}
+    {"label": "Sky", "value": "high, thin blue"},
+    {"label": "Street", "value": "wet, no footsteps"},
+    {"label": "Light", "value": "steady on the page"}
   ]
 }
