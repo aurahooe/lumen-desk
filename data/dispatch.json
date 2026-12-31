@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T13:01:43.000Z",
-  "edition": 1473,
-  "headline": "A thin line of water",
-  "body": "It meets the sill and holds. The lamp does not shift. The hour passes without a single footfall.",
+  "updatedAt": "2026-12-31T14:01:00.000Z",
+  "edition": 1474,
+  "headline": "Two o'clock keeps the lamp.",
+  "body": "The circle on the page has not shifted. A thin rain has left the sill. The street below stays empty.",
   "pulses": [
-    {"label": "Sky", "value": "close and gray"},
+    {"label": "Sky", "value": "gray, no break"},
     {"label": "Street", "value": "wet, empty stretch"},
-    {"label": "Light", "value": "even on the blotter"}
+    {"label": "Light", "value": "steady on the blotter"}
   ]
 }
