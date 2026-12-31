@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T08:00:00.000Z",
-  "edition": 1470,
-  "headline": "Eight o'clock holds the frost",
-  "body": "The lamp has not moved since seven. Outside the glass the frost has taken the last of the railing. A single set of headlights passes and does not return.",
+  "updatedAt": "2026-12-31T09:00:00.000Z",
+  "edition": 1471,
+  "headline": "Nine o'clock lifts the glass",
+  "body": "The frost has retreated from the lower sash. A crow settles on the far wire and stays. The page under the lamp shows the same crease.",
   "pulses": [
-    {"label": "Sky", "value": "thin light, no sun yet"},
-    {"label": "Street", "value": "empty, ice on the curb"},
-    {"label": "Light", "value": "steady circle on the page"}
+    {"label": "Sky", "value": "thin blue, sun climbing"},
+    {"label": "Street", "value": "empty, ice softening"},
+    {"label": "Light", "value": "steady on the crease"}
   ]
 }
