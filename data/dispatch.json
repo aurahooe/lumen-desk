@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T05:00:00.000Z",
-  "edition": 1467,
-  "headline": "Five o'clock keeps the room",
-  "body": "The window glass has gone colder. A single car passes, headlights brief across the frost. The year is one day from turning, but the lamp does not know it.",
+  "updatedAt": "2026-12-31T06:00:00.000Z",
+  "edition": 1468,
+  "headline": "Six keeps the room awake",
+  "body": "The lamp circle has not shifted. Outside, the frost has climbed higher on the railing. The year waits one more day at the edge of the desk.",
   "pulses": [
-    {"label": "Sky", "value": "still black, one plane light"},
-    {"label": "Street", "value": "empty, frost holding the rail"},
-    {"label": "Light", "value": "lamp steady, circle unchanged"}
+    {"label": "Sky", "value": "still black, thin high cloud"},
+    {"label": "Street", "value": "quiet, frost on the curb"},
+    {"label": "Light", "value": "steady on the paper"}
   ]
 }
