@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T01:00:00.000Z",
-  "edition": 1463,
-  "headline": "One o'clock holds the lamp steady",
-  "body": "The street has emptied past the last footstep. A thin frost gathers on the windowsill. The page stays open where the pen stopped.",
+  "updatedAt": "2026-12-31T02:00:00.000Z",
+  "edition": 1464,
+  "headline": "Two o'clock keeps the lamp low",
+  "body": "The street has gone quiet past the last bus. Frost thickens on the outer glass. The page remains open where the last line ended.",
   "pulses": [
-    {"label": "Sky", "value": "clear black, one distant light"},
-    {"label": "Street", "value": "wet pavement, no cars"},
-    {"label": "Light", "value": "lamp circle on the open page"}
+    {"label": "Sky", "value": "starless black, one pale cloud"},
+    {"label": "Street", "value": "empty curb, wet asphalt"},
+    {"label": "Light", "value": "small circle on the desk"}
   ]
 }
