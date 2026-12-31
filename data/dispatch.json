@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T16:00:00.000Z",
-  "edition": 1476,
-  "headline": "Four o’clock finds the desk still.",
-  "body": "The lamp has not been touched since the last note. Rain has left only a film on the street. The year turns without a sound in the room.",
+  "updatedAt": "2026-12-31T17:00:00.000Z",
+  "edition": 1477,
+  "headline": "Five o’clock holds the room quiet.",
+  "body": "The lamp has not shifted. A car passes and the wet street takes it without answer. The page under the light remains unmarked.",
   "pulses": [
-    {"label": "Sky", "value": "flat gray, holding"},
-    {"label": "Street", "value": "wet, one distant step"},
-    {"label": "Light", "value": "constant, no change"}
+    {"label": "Sky", "value": "low gray, no break"},
+    {"label": "Street", "value": "damp, one car gone"},
+    {"label": "Light", "value": "fixed on the paper"}
   ]
 }
