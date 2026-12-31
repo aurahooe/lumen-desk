@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T14:01:00.000Z",
-  "edition": 1474,
-  "headline": "Two o'clock keeps the lamp.",
-  "body": "The circle on the page has not shifted. A thin rain has left the sill. The street below stays empty.",
+  "updatedAt": "2026-12-31T15:02:00.000Z",
+  "edition": 1475,
+  "headline": "Three keeps the same lamp.",
+  "body": "The page remains as left. Rain has thinned to nothing on the glass. Below, the street holds its length of wet.",
   "pulses": [
-    {"label": "Sky", "value": "gray, no break"},
-    {"label": "Street", "value": "wet, empty stretch"},
-    {"label": "Light", "value": "steady on the blotter"}
+    {"label": "Sky", "value": "still gray, no lift"},
+    {"label": "Street", "value": "quiet, recent tire track"},
+    {"label": "Light", "value": "steady, no flicker"}
   ]
 }
