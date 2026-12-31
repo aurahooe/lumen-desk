@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T11:00:00.000Z",
-  "edition": 1472,
-  "headline": "The wire stands empty",
-  "body": "The crow has left. Condensation draws back another inch along the sash. The lamp still finds the same crease.",
+  "updatedAt": "2026-12-31T13:01:43.000Z",
+  "edition": 1473,
+  "headline": "A thin line of water",
+  "body": "It meets the sill and holds. The lamp does not shift. The hour passes without a single footfall.",
   "pulses": [
-    {"label": "Sky", "value": "high, thin blue"},
-    {"label": "Street", "value": "wet, no footsteps"},
-    {"label": "Light", "value": "steady on the page"}
+    {"label": "Sky", "value": "close and gray"},
+    {"label": "Street", "value": "wet, empty stretch"},
+    {"label": "Light", "value": "even on the blotter"}
   ]
 }
