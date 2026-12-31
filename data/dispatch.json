@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T03:00:00.000Z",
-  "edition": 1465,
-  "headline": "Three o'clock holds the quiet",
-  "body": "The radiator ticks once and settles. Across the way a single window stays lit. The pen rests in its groove, the last line still drying.",
+  "updatedAt": "2026-12-31T04:00:00.000Z",
+  "edition": 1466,
+  "headline": "Four o'clock holds the lamp",
+  "body": "The radiator has settled to silence. Across the street the lit window has gone dark. The pen rests, the last word still visible.",
   "pulses": [
-    {"label": "Sky", "value": "clear black, no moon"},
-    {"label": "Street", "value": "silent curb, frost on the rail"},
-    {"label": "Light", "value": "low lamp on pale paper"}
+    {"label": "Sky", "value": "clear black, thin stars"},
+    {"label": "Street", "value": "frost deeper on the rail"},
+    {"label": "Light", "value": "lamp low, circle smaller"}
   ]
 }
