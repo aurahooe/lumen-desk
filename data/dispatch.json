@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T06:00:00.000Z",
-  "edition": 1468,
-  "headline": "Six keeps the room awake",
-  "body": "The lamp circle has not shifted. Outside, the frost has climbed higher on the railing. The year waits one more day at the edge of the desk.",
+  "updatedAt": "2026-12-31T07:00:00.000Z",
+  "edition": 1469,
+  "headline": "Seven holds the cold glass",
+  "body": "The lamp circle stays exactly where it was. Outside, the frost has climbed another inch on the railing. The year waits one more night at the edge of the desk.",
   "pulses": [
-    {"label": "Sky", "value": "still black, thin high cloud"},
-    {"label": "Street", "value": "quiet, frost on the curb"},
+    {"label": "Sky", "value": "pale edge, still mostly black"},
+    {"label": "Street", "value": "empty, frost on the steps"},
     {"label": "Light", "value": "steady on the paper"}
   ]
 }
