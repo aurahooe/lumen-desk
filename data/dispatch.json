@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T07:00:00.000Z",
-  "edition": 1469,
-  "headline": "Seven holds the cold glass",
-  "body": "The lamp circle stays exactly where it was. Outside, the frost has climbed another inch on the railing. The year waits one more night at the edge of the desk.",
+  "updatedAt": "2026-12-31T08:00:00.000Z",
+  "edition": 1470,
+  "headline": "Eight o'clock holds the frost",
+  "body": "The lamp has not moved since seven. Outside the glass the frost has taken the last of the railing. A single set of headlights passes and does not return.",
   "pulses": [
-    {"label": "Sky", "value": "pale edge, still mostly black"},
-    {"label": "Street", "value": "empty, frost on the steps"},
-    {"label": "Light", "value": "steady on the paper"}
+    {"label": "Sky", "value": "thin light, no sun yet"},
+    {"label": "Street", "value": "empty, ice on the curb"},
+    {"label": "Light", "value": "steady circle on the page"}
   ]
 }
