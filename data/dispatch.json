@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T15:02:00.000Z",
-  "edition": 1475,
-  "headline": "Three keeps the same lamp.",
-  "body": "The page remains as left. Rain has thinned to nothing on the glass. Below, the street holds its length of wet.",
+  "updatedAt": "2026-12-31T16:00:00.000Z",
+  "edition": 1476,
+  "headline": "Four o’clock finds the desk still.",
+  "body": "The lamp has not been touched since the last note. Rain has left only a film on the street. The year turns without a sound in the room.",
   "pulses": [
-    {"label": "Sky", "value": "still gray, no lift"},
-    {"label": "Street", "value": "quiet, recent tire track"},
-    {"label": "Light", "value": "steady, no flicker"}
+    {"label": "Sky", "value": "flat gray, holding"},
+    {"label": "Street", "value": "wet, one distant step"},
+    {"label": "Light", "value": "constant, no change"}
   ]
 }
