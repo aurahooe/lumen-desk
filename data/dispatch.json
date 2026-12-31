@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T23:00:00.000Z",
-  "edition": 1462,
-  "headline": "Eleven o'clock rests on the blotter",
-  "body": "The lamp keeps its small circle. Outside, the street has gone still after the last car. The page waits where the pen left it.",
+  "updatedAt": "2026-12-31T01:00:00.000Z",
+  "edition": 1463,
+  "headline": "One o'clock holds the lamp steady",
+  "body": "The street has emptied past the last footstep. A thin frost gathers on the windowsill. The page stays open where the pen stopped.",
   "pulses": [
-    {"label": "Sky", "value": "full dark, thin cloud"},
-    {"label": "Street", "value": "empty after the last car"},
-    {"label": "Light", "value": "lamp circle on the paper"}
+    {"label": "Sky", "value": "clear black, one distant light"},
+    {"label": "Street", "value": "wet pavement, no cars"},
+    {"label": "Light", "value": "lamp circle on the open page"}
   ]
 }
