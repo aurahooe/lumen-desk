@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T05:00:00.000Z",
-  "edition": 1483,
-  "headline": "Five arrives without a change.",
-  "body": "The lamp holds its circle of light. The street outside remains wet and unstepped. The year turns in the same quiet room.",
+  "updatedAt": "2027-01-01T06:00:00.000Z",
+  "edition": 1484,
+  "headline": "Six keeps the lamp unmoved.",
+  "body": "The room holds its circle. Outside the glass the wet street shows no step. The year begins in the same quiet light.",
   "pulses": [
-    {"label": "Sky", "value": "low grey, no break"},
-    {"label": "Street", "value": "empty, sheen unbroken"},
-    {"label": "Light", "value": "fixed, warm on paper"}
+    {"label": "Sky", "value": "low cloud, no break"},
+    {"label": "Street", "value": "empty, sheen holds"},
+    {"label": "Light", "value": "fixed on the page"}
   ]
 }
