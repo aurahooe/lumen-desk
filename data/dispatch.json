@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T03:00:00.000Z",
-  "edition": 1481,
-  "headline": "Three keeps the unturned page.",
-  "body": "The lamp has not moved since the year turned. A single hour has passed without sound. Outside, the street holds its wet sheen and nothing else.",
+  "updatedAt": "2027-01-01T04:00:00.000Z",
+  "edition": 1482,
+  "headline": "Four finds the lamp unmoved.",
+  "body": "The room holds its circle. A year-old silence still sits on the paper. Outside the glass the wet street shows no step.",
   "pulses": [
-    {"label": "Sky", "value": "low cloud, no break"},
-    {"label": "Street", "value": "empty, still wet"},
-    {"label": "Light", "value": "steady on the desk"}
+    {"label": "Sky", "value": "low cloud, no stars"},
+    {"label": "Street", "value": "empty, wet sheen holds"},
+    {"label": "Light", "value": "fixed on the page"}
   ]
 }
