@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T06:00:00.000Z",
-  "edition": 1484,
-  "headline": "Six keeps the lamp unmoved.",
-  "body": "The room holds its circle. Outside the glass the wet street shows no step. The year begins in the same quiet light.",
+  "updatedAt": "2027-01-01T07:00:00.000Z",
+  "edition": 1485,
+  "headline": "Seven keeps the glass unmoved.",
+  "body": "The lamp still sits where six left it. A single car passes, its lights brief on the wet asphalt. The year continues without announcement.",
   "pulses": [
-    {"label": "Sky", "value": "low cloud, no break"},
-    {"label": "Street", "value": "empty, sheen holds"},
-    {"label": "Light", "value": "fixed on the page"}
+    {"label": "Sky", "value": "overcast, pale at the edge"},
+    {"label": "Street", "value": "one car, then none"},
+    {"label": "Light", "value": "steady on the desk"}
   ]
 }
