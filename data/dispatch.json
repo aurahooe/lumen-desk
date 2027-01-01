@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T12:00:00.000Z",
-  "edition": 1488,
-  "headline": "Noon keeps the desk still.",
-  "body": "The lamp has held its circle since the hour began. Outside the glass a thin cloud crosses and leaves. The page under the light remains unmarked.",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "edition": 1489,
+  "headline": "One o'clock finds the lamp warm.",
+  "body": "The shadow of the shade has moved a finger's width across the blotter. A single car passes and the street returns to empty. The page under the light is still unmarked.",
   "pulses": [
-    {"label": "Sky", "value": "thin high cloud, pale"},
-    {"label": "Street", "value": "quiet past the curb"},
-    {"label": "Light", "value": "clear across the page"}
+    {"label": "Sky", "value": "high and empty, faint blue"},
+    {"label": "Street", "value": "one car, then quiet"},
+    {"label": "Light", "value": "warm across the blotter"}
   ]
 }
