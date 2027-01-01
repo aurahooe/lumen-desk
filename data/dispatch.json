@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T07:00:00.000Z",
-  "edition": 1485,
-  "headline": "Seven keeps the glass unmoved.",
-  "body": "The lamp still sits where six left it. A single car passes, its lights brief on the wet asphalt. The year continues without announcement.",
+  "updatedAt": "2027-01-01T09:00:00.000Z",
+  "edition": 1486,
+  "headline": "Nine finds the desk unchanged.",
+  "body": "The lamp has burned through the hour without notice. Outside, a thin film of water still holds on the curb. No hand has reached for the paper since the last mark.",
   "pulses": [
-    {"label": "Sky", "value": "overcast, pale at the edge"},
-    {"label": "Street", "value": "one car, then none"},
-    {"label": "Light", "value": "steady on the desk"}
+    {"label": "Sky", "value": "low cloud, no break"},
+    {"label": "Street", "value": "wet, empty past the corner"},
+    {"label": "Light", "value": "fixed, slightly warmer"}
   ]
 }
