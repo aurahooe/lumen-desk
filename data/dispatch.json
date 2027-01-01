@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T22:00:00.000Z",
-  "edition": 1478,
-  "headline": "Ten o’clock finds the street dark.",
-  "body": "The lamp still circles the desk. A single window across the way has gone out. The year ends without a raised voice in the room.",
+  "updatedAt": "2027-01-01T01:00:56.614Z",
+  "edition": 1479,
+  "headline": "One o’clock on the first.",
+  "body": "The lamp has not moved. A year has turned in the silence between pages. The window shows only the same dark glass.",
   "pulses": [
-    {"label": "Sky", "value": "overcast, no stars"},
-    {"label": "Street", "value": "empty, wet sheen"},
+    {"label": "Sky", "value": "low cloud, faint stars"},
+    {"label": "Street", "value": "empty, damp"},
     {"label": "Light", "value": "steady on the page"}
   ]
 }
