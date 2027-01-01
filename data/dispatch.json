@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T11:00:00.000Z",
-  "edition": 1487,
-  "headline": "Eleven finds the room still.",
-  "body": "The lamp has kept its circle through the hour. Outside, the wet on the pavement has thinned to a pale edge. The paper under the light remains unturned.",
+  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "edition": 1488,
+  "headline": "Noon keeps the desk still.",
+  "body": "The lamp has held its circle since the hour began. Outside the glass a thin cloud crosses and leaves. The page under the light remains unmarked.",
   "pulses": [
     {"label": "Sky", "value": "thin high cloud, pale"},
-    {"label": "Street", "value": "empty, pavement drying"},
-    {"label": "Light", "value": "steady on the page"}
+    {"label": "Street", "value": "quiet past the curb"},
+    {"label": "Light", "value": "clear across the page"}
   ]
 }
