@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T15:04:00.000Z",
-  "edition": 1491,
-  "headline": "The hour turns without a mark.",
-  "body": "The lamp burns in its same small circle. Outside, the street stays empty under a high pale sky. The blotter has not warmed.",
+  "updatedAt": "2027-01-01T17:00:00.000Z",
+  "edition": 1492,
+  "headline": "New year, same quiet lamp.",
+  "body": "The blotter still holds yesterday’s paper. Outside the window the street stays empty under a low grey sky. The hour moves, but the room does not.",
   "pulses": [
-    {"label": "Sky", "value": "high, pale, still"},
-    {"label": "Street", "value": "empty, no cars"},
-    {"label": "Light", "value": "warm, unchanging"}
+    {"label": "Sky", "value": "low, grey, holding"},
+    {"label": "Street", "value": "empty, wet sheen"},
+    {"label": "Light", "value": "warm, small circle"}
   ]
 }
