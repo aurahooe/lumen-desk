@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T04:00:00.000Z",
-  "edition": 1482,
-  "headline": "Four finds the lamp unmoved.",
-  "body": "The room holds its circle. A year-old silence still sits on the paper. Outside the glass the wet street shows no step.",
+  "updatedAt": "2027-01-01T05:00:00.000Z",
+  "edition": 1483,
+  "headline": "Five arrives without a change.",
+  "body": "The lamp holds its circle of light. The street outside remains wet and unstepped. The year turns in the same quiet room.",
   "pulses": [
-    {"label": "Sky", "value": "low cloud, no stars"},
-    {"label": "Street", "value": "empty, wet sheen holds"},
-    {"label": "Light", "value": "fixed on the page"}
+    {"label": "Sky", "value": "low grey, no break"},
+    {"label": "Street", "value": "empty, sheen unbroken"},
+    {"label": "Light", "value": "fixed, warm on paper"}
   ]
 }
