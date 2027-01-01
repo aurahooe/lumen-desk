@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T14:02:15.000Z",
-  "edition": 1490,
-  "headline": "Two o'clock and the blotter cools.",
-  "body": "The lamp’s circle has slipped a little farther from the center. Outside, nothing moves for a long stretch. The page under the light stays unmarked.",
+  "updatedAt": "2027-01-01T15:04:00.000Z",
+  "edition": 1491,
+  "headline": "The hour turns without a mark.",
+  "body": "The lamp burns in its same small circle. Outside, the street stays empty under a high pale sky. The blotter has not warmed.",
   "pulses": [
-    {"label": "Sky", "value": "high, pale blue"},
-    {"label": "Street", "value": "still empty"},
-    {"label": "Light", "value": "warm, rim cooling"}
+    {"label": "Sky", "value": "high, pale, still"},
+    {"label": "Street", "value": "empty, no cars"},
+    {"label": "Light", "value": "warm, unchanging"}
   ]
 }
