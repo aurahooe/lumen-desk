@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T13:00:00.000Z",
-  "edition": 1489,
-  "headline": "One o'clock finds the lamp warm.",
-  "body": "The shadow of the shade has moved a finger's width across the blotter. A single car passes and the street returns to empty. The page under the light is still unmarked.",
+  "updatedAt": "2027-01-01T14:02:15.000Z",
+  "edition": 1490,
+  "headline": "Two o'clock and the blotter cools.",
+  "body": "The lamp’s circle has slipped a little farther from the center. Outside, nothing moves for a long stretch. The page under the light stays unmarked.",
   "pulses": [
-    {"label": "Sky", "value": "high and empty, faint blue"},
-    {"label": "Street", "value": "one car, then quiet"},
-    {"label": "Light", "value": "warm across the blotter"}
+    {"label": "Sky", "value": "high, pale blue"},
+    {"label": "Street", "value": "still empty"},
+    {"label": "Light", "value": "warm, rim cooling"}
   ]
 }
