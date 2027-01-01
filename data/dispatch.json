@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T09:00:00.000Z",
-  "edition": 1486,
-  "headline": "Nine finds the desk unchanged.",
-  "body": "The lamp has burned through the hour without notice. Outside, a thin film of water still holds on the curb. No hand has reached for the paper since the last mark.",
+  "updatedAt": "2027-01-01T11:00:00.000Z",
+  "edition": 1487,
+  "headline": "Eleven finds the room still.",
+  "body": "The lamp has kept its circle through the hour. Outside, the wet on the pavement has thinned to a pale edge. The paper under the light remains unturned.",
   "pulses": [
-    {"label": "Sky", "value": "low cloud, no break"},
-    {"label": "Street", "value": "wet, empty past the corner"},
-    {"label": "Light", "value": "fixed, slightly warmer"}
+    {"label": "Sky", "value": "thin high cloud, pale"},
+    {"label": "Street", "value": "empty, pavement drying"},
+    {"label": "Light", "value": "steady on the page"}
   ]
 }
