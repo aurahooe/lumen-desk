@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T05:00:00.000Z",
-  "edition": 1497,
-  "headline": "Five keeps the frost still.",
-  "body": "The lamp has not shifted. Frost thickens along the lower glass. Outside the curb remains empty and silent.",
+  "updatedAt": "2027-01-02T06:00:00.000Z",
+  "edition": 1498,
+  "headline": "Six keeps the frost in place.",
+  "body": "The lamp has not moved since the hour turned. Frost remains fixed along the lower edge of the glass. Outside the curb stays empty; no footsteps mark the white.",
   "pulses": [
-    {"label": "Sky", "value": "clear, stars thinning"},
-    {"label": "Street", "value": "empty, frost on the asphalt"},
-    {"label": "Light", "value": "small, steady on the page"}
+    {"label": "Sky", "value": "pale edge, stars gone"},
+    {"label": "Street", "value": "frost unbroken to the corner"},
+    {"label": "Light", "value": "small, steady across the page"}
   ]
 }
