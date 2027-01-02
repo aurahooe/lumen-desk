@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T04:00:00.000Z",
-  "edition": 1496,
-  "headline": "Four holds the dark still.",
-  "body": "The lamp has not moved since the last hour. A thin frost gathers at the lower edge of the glass. Outside, no footstep reaches the curb.",
+  "updatedAt": "2027-01-02T05:00:00.000Z",
+  "edition": 1497,
+  "headline": "Five keeps the frost still.",
+  "body": "The lamp has not shifted. Frost thickens along the lower glass. Outside the curb remains empty and silent.",
   "pulses": [
-    {"label": "Sky", "value": "clear, stars low"},
-    {"label": "Street", "value": "empty, frost on asphalt"},
-    {"label": "Light", "value": "fixed, small on the page"}
+    {"label": "Sky", "value": "clear, stars thinning"},
+    {"label": "Street", "value": "empty, frost on the asphalt"},
+    {"label": "Light", "value": "small, steady on the page"}
   ]
 }
