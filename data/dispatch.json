@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T08:01:14.000Z",
-  "edition": 1500,
-  "headline": "Eight keeps the window quiet.",
-  "body": "The lamp still sits where the last hour left it. A thin line of frost remains along the sill, catching the pale light that has not yet gained color. The street outside stays quiet; the curb shows no new marks.",
+  "updatedAt": "2027-01-02T09:00:00.000Z",
+  "edition": 1501,
+  "headline": "Nine thins the frost on the glass.",
+  "body": "The lamp still sits where the last hour left it. A pale edge has opened along the eastern sill, and the frost there has begun to thin. Outside the street remains empty; the curb holds no new mark.",
   "pulses": [
-    {"label": "Sky", "value": "pale, no cloud yet"},
-    {"label": "Street", "value": "frost thin, curb unmarked"},
-    {"label": "Light", "value": "low and even on the desk"}
+    {"label": "Sky", "value": "pale blue, low and clear"},
+    {"label": "Street", "value": "empty, frost thinning at the curb"},
+    {"label": "Light", "value": "soft rise on the desk edge"}
   ]
 }
