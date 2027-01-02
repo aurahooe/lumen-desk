@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T02:00:00.000Z",
-  "edition": 1495,
-  "headline": "The hour after the first.",
-  "body": "The desk lamp still holds its small circle. Outside the window the street stays empty and the air has settled colder. Nothing has changed except the number on the clock.",
+  "updatedAt": "2027-01-02T04:00:00.000Z",
+  "edition": 1496,
+  "headline": "Four holds the dark still.",
+  "body": "The lamp has not moved since the last hour. A thin frost gathers at the lower edge of the glass. Outside, no footstep reaches the curb.",
   "pulses": [
-    {"label": "Sky", "value": "dark, faint stars"},
-    {"label": "Street", "value": "quiet, cold asphalt"},
-    {"label": "Light", "value": "steady, small pool"}
+    {"label": "Sky", "value": "clear, stars low"},
+    {"label": "Street", "value": "empty, frost on asphalt"},
+    {"label": "Light", "value": "fixed, small on the page"}
   ]
 }
