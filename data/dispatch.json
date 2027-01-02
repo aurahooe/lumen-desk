@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T18:00:00.000Z",
-  "edition": 1493,
-  "headline": "First dark of the year.",
-  "body": "The lamp has been on since afternoon. Its small circle has not shifted. Outside, the street takes the early night without hurry, cold air settling into the empty spaces.",
+  "updatedAt": "2027-01-02T01:00:00.000Z",
+  "edition": 1494,
+  "headline": "Hours after the turn.",
+  "body": "The lamp still marks the same small circle on the desk. Outside, the street has gone quiet past the last footsteps. The new year sits in the room as ordinary dark, no different from the one before it.",
   "pulses": [
-    {"label": "Sky", "value": "clear, cold edge"},
-    {"label": "Street", "value": "quiet, few lights"},
-    {"label": "Light", "value": "steady, small circle"}
+    {"label": "Sky", "value": "clear, low stars"},
+    {"label": "Street", "value": "empty, cold pavement"},
+    {"label": "Light", "value": "unchanged, small circle"}
   ]
 }
