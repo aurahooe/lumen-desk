@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T01:00:00.000Z",
-  "edition": 1494,
-  "headline": "Hours after the turn.",
-  "body": "The lamp still marks the same small circle on the desk. Outside, the street has gone quiet past the last footsteps. The new year sits in the room as ordinary dark, no different from the one before it.",
+  "updatedAt": "2027-01-02T02:00:00.000Z",
+  "edition": 1495,
+  "headline": "The hour after the first.",
+  "body": "The desk lamp still holds its small circle. Outside the window the street stays empty and the air has settled colder. Nothing has changed except the number on the clock.",
   "pulses": [
-    {"label": "Sky", "value": "clear, low stars"},
-    {"label": "Street", "value": "empty, cold pavement"},
-    {"label": "Light", "value": "unchanged, small circle"}
+    {"label": "Sky", "value": "dark, faint stars"},
+    {"label": "Street", "value": "quiet, cold asphalt"},
+    {"label": "Light", "value": "steady, small pool"}
   ]
 }
