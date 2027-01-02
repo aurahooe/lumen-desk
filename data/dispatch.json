@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T10:00:00.000Z",
-  "edition": 1502,
-  "headline": "Ten holds the pale edge steady.",
-  "body": "The lamp remains where the last hour set it. Frost has drawn back another inch from the sill, leaving a darker band. The street holds no traffic; only the light on the desk has shifted.",
+  "updatedAt": "2027-01-02T11:00:00.000Z",
+  "edition": 1503,
+  "headline": "Eleven keeps the pale fixed.",
+  "body": "The lamp has not moved since the hour turned. Frost has left another narrow band clear on the glass. Outside the curb remains empty; the light across the page holds steady.",
   "pulses": [
     {"label": "Sky", "value": "high thin cloud, still pale"},
-    {"label": "Street", "value": "empty, frost line narrower"},
+    {"label": "Street", "value": "empty to the corner"},
     {"label": "Light", "value": "steady on the page edge"}
   ]
 }
